@@ -1,0 +1,34 @@
+EPISODIO BC05-5
+TITOLO Biochimica clinica 5 (5/9): complicanze del diabete, albuminuria e dislipidemia
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 03/06/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC05-indagini-laboratoristiche-di-diabete-me.pdf, pagine 19-23 del file
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Le complicanze acute sono la chetoacidosi diabetica, tipica del DM1, e il coma iperosmolare, tipico del DM2. Le croniche sono la microangiopatia e la macroangiopatia.
+
+M: Marcata carenza di insulina con aumento degli ormoni contro-regolatori: catecolamine, glucagone, GH e cortisolo. Senza insulina il glucosio non è usato come energia e aumenta la mobilizzazione di acidi grassi dal tessuto adiposo; nel fegato diventano corpi chetonici: acetoacetato, beta-idrossibutirrato e acetone. L'accumulo causa acidosi metabolica, con iperglicemia, disidratazione e alterazioni elettrolitiche.
+L: Sintomi e segni?
+M: Dalle slide. Sintomi: nausea, vomito, dolore addominale, poliuria, polidipsia, astenia, anoressia, alterazioni dello stato mentale, dispnea, possibile coma. Segni: tachicardia, disidratazione con secchezza di cute e mucose e ipotensione, tachipnea, respiro di Kussmaul, distress respiratorio, febbre, letargia, obnubilamento, edema cerebrale.
+
+M: Più frequente nel DM2, soprattutto anziani: marcata iperglicemia e severa disidratazione con aumento dell'osmolarità plasmatica. A differenza della chetoacidosi i chetoni sono minimi o assenti, perché una residua attività insulinica limita lipolisi e chetogenesi. Un inadeguato apporto idrico in chi è già disidratato per la poliuria porta a ipovolemia, con riduzione della filtrazione e ulteriore iperglicemia.
+L: Quando compare?
+M: Può essere precipitata da infezioni, ictus, infarto, pancreatiti, uremia, nutrizione parenterale, diuretici, dialisi peritoneale, farmaci come fenitoina e steroidi. Segni: nausea, vomito, secchezza, ipotonia dei bulbi oculari, ipotensione, sonnolenza, convulsioni fino al coma.
+L: Diagnosi?
+M: Iperglicemia sopra seicento, osmolarità sopra trecentoventi milliosmoli per litro, marcata disidratazione, chetoni assenti o in tracce, assenza di acidosi con pH sopra sette virgola tre e bicarbonati sopra quindici.
+
+M: Rispondi: differenza tra chetoacidosi e coma iperosmolare per chetoni, acidosi e tipo di diabete.
+M: Controllo. Chetoacidosi: DM1, chetoni alti, acidosi. Iperosmolare: DM2, chetoni assenti, niente acidosi, glicemia sopra seicento.
+
+M: L'iperglicemia cronica aumenta la glicazione non enzimatica delle proteine, che altera la loro funzione, danneggia le membrane basali, provoca disfunzione endoteliale e favorisce le complicanze micro e macrovascolari. Le microangiopatie colpiscono i piccoli vasi: retina, con la retinopatia, circolo nervoso, con la neuropatia, e glomerulo renale, con la nefropatia. Le macroangiopatie interessano circolo periferico e coronarico, con aterosclerosi precoce: coronaropatia, vasculopatie e arteriopatie.
+L: Non vascolari?
+M: Gastroparesi, infezioni ricorrenti, alterazioni cutanee e genitourinarie; il diabete di lunga durata può associarsi a perdita della vista, glaucoma, e dell'udito.
+L: Il rischio?
+M: Cresce con la durata dell'iperglicemia; poiché il DM2 è preceduto da un lungo periodo asintomatico, molti pazienti hanno già complicanze alla diagnosi. I meccanismi: glicazione con prodotti terminali AGE, attivazione della protein chinasi C e difetti della via dei polioli, con aumento dello stress ossidativo.
+
+M: L'albumina normalmente passa il filtro in quantità minime e viene riassorbita dai tubuli. Se la barriera è alterata ne passa di più: è uno dei più importanti indicatori precoci di danno renale, soprattutto nel diabetico. Espressa in milligrammi per litro risente della diluizione, quindi si usa il rapporto albumina su creatinina urinaria, ACR, in milligrammi su grammo. Sotto trenta normale, trenta-trecento patologico, sopra trecento forma severa. È lo strumento principale per la diagnosi precoce della nefropatia diabetica.
+
+M: Molto frequente e contribuisce al rischio cardiovascolare. Quadro tipico: colesterolo HDL ridotto, trigliceridi aumentati, lipoproteine aterogene, soprattutto LDL, aumentate, con particelle LDL piccole e dense, che penetrano più facilmente nella parete arteriosa. Non basta il colesterolo totale: serve il profilo lipidico completo, per impostare interventi su stile di vita e farmaci.
+
+M: Prima: chetoacidosi diabetica, fisiopatologia e quadro clinico. Seconda: coma iperosmolare, criteri diagnostici. Terza: patogenesi delle complicanze croniche, albuminuria e dislipidemia.

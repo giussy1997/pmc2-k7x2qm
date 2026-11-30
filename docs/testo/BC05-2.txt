@@ -1,0 +1,34 @@
+EPISODIO BC05-2
+TITOLO Biochimica clinica 5 (2/9): tipi di diabete, criteri diagnostici, glicemia e curva da carico
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 03/06/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC05-indagini-laboratoristiche-di-diabete-me.pdf, pagine 5-9 del file (tabella dei criteri diagnostici)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Il diabete mellito è un gruppo eterogeneo di malattie croniche con alterato metabolismo del glucosio e di altri substrati; il segno biochimico è l'iperglicemia da deficit relativo o assoluto di insulina. Il tipo uno è dovuto a un'insufficienza di produzione di insulina per distruzione autoimmune delle isole pancreatiche, con la variante LADA, a decorso lento, nell'adulto. Il tipo due è da insensibilità periferica all'insulina, multifattoriale, e può andare da prevalentemente insulino-resistente a prevalentemente insulino-deficiente.
+L: Più nel dettaglio il tipo uno?
+M: Distruzione autoimmune delle cellule beta delle isole di Langerhans, carenza assoluta di insulina, in soggetti geneticamente predisposti con autoanticorpi contro antigeni beta-cellulari. Insulina assente o molto ridotta, frequente chetoacidosi, terapia insulinica sostitutiva.
+L: Il tipo due?
+M: È di gran lunga il più diffuso, in età medio-alta, con difetto parziale di secrezione per insulino-resistenza periferica, innescata per esempio da infiammazione o eccesso di acidi grassi liberi. Nelle fasi iniziali c'è un aumento compensatorio dell'insulina; poi l'esaurimento delle cellule beta riduce la produzione. Fattori favorenti: predisposizione genetica, età, sovrappeso e obesità, sedentarietà, alimentazione scorretta. Rara la chetoacidosi, frequente la sindrome metabolica, risponde agli ipoglicemizzanti orali.
+L: Gestazionale e altre forme?
+M: Il gestazionale è diagnosticato per la prima volta in gravidanza, di solito tra secondo e terzo trimestre, con difetti simili al tipo due, regredisce dopo il parto e spesso ricompare anni dopo come tipo due. Altre forme: difetti genetici delle cellule beta come il MODY, difetti genetici dell'azione insulinica, malattie del pancreas esocrino, endocrinopatie, farmaci e sostanze chimiche, infezioni, rare forme immuno-mediate, sindromi genetiche.
+
+M: Il laboratorio fa diagnosi con glicemia a digiuno o casuale, curva da carico orale OGTT, o emoglobina glicata. Criteri: uno, con sintomi tipici come poliuria, polidipsia o calo ponderale, una glicemia casuale sopra o uguale a duecento milligrammi per decilitro, cioè undici virgola uno millimoli per litro. Due, senza sintomi, il riscontro confermato in almeno due occasioni di glicemia a digiuno sopra o uguale a centoventisei, con digiuno di almeno otto ore; oppure glicemia sopra o uguale a duecento due ore dopo carico di settantacinque grammi; oppure HbA1c sopra o uguale a quarantotto millimoli per mole, cioè sei virgola cinque per cento.
+L: Cosa non serve per la diagnosi?
+M: Glicemia postprandiale, profilo glicemico giornaliero, insulina basale o dopo carico, peptide C, autoanticorpi.
+L: E le zone grigie?
+M: Glicemia a digiuno tra cento e centoventicinque: alterata glicemia a digiuno, IFG. Glicemia a due ore tra centoquaranta e centonovantanove: ridotta tolleranza al glucosio, IGT. HbA1c tra quarantadue e quarantotto, cioè sei virgola zero zero e sei virgola quarantanove per cento. Sono stati di disglicemia a rischio di diabete e malattie cardiovascolari. Con IFG, IGT o valori francamente patologici, per diagnosticare il diabete bisogna confermare con almeno altri due prelievi nei giorni successivi.
+
+M: Rispondi: i quattro criteri diagnostici del diabete con le soglie.
+M: Controllo. Casuale sopra duecento con sintomi; a digiuno sopra centoventisei; a due ore dal carico sopra duecento; HbA1c sopra quarantotto millimoli per mole.
+
+M: Prelievo al mattino a digiuno, almeno otto ore, venoso senza stasi prolungata. Il plasma va separato entro sessanta minuti oppure trattato con fluoruro di sodio, che inibisce la glicolisi. Il campione non deve avere alti livelli di acido ascorbico, acido urico e bilirubina, che interferiscono. Il TAT, tempo tra arrivo in laboratorio e risultato, deve essere uguale o inferiore a trenta minuti in caso di ipo o iperglicemia.
+L: Variabilità?
+M: Coefficiente di variabilità circa tre per cento, per cui secondo il professore in futuro perderà validità e sarà sostituita da altre strategie. La glicemia capillare è comoda ma serve per monitoraggio o screening di popolazione; per la diagnosi ci sono emoglobina glicata o glicemia a digiuno su siero o plasma.
+L: Una nota sul TAT?
+M: Il turnaround time è l'ora del referto meno l'ora di ricezione del campione, un indicatore chiave di prestazione: per gli esami di routine in giornata o entro ventiquattro-quarantotto ore, per le urgenze come la troponina meno di sessanta minuti, più lungo per colture e anatomia patologica.
+
+M: Abbassando la soglia diagnostica si è ridotto il numero di curve, che un tempo si misuravano ogni trenta minuti. Oggi: prelievo basale, settantacinque grammi di glucosio in circa trecento millilitri d'acqua, nuovo prelievo dopo centoventi minuti; nelle gravide si fa ogni sessanta minuti. Il paziente deve avere dieta normale nei tre giorni precedenti, normale attività fisica, digiuno di almeno otto ore e non fumare durante il test.
+
+M: Prima: classificazione del diabete. Seconda: criteri diagnostici e stati di disglicemia. Terza: preparazione e interpretazione di glicemia e OGTT.

@@ -1,0 +1,38 @@
+EPISODIO BC05-7
+TITOLO Biochimica clinica 5 (7/9): gonadi maschili, testosterone e ipogonadismo
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 03/06/2026
+DURATA_STIMATA 9 minuti
+PDF_ORIGINALE BC05-indagini-laboratoristiche-di-diabete-me.pdf, pagine 30-37 del file (formula di Vermeulen, algoritmo dell'ipogonadismo)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Le gonadi maschili e femminili sono controllate dall'asse ipotalamo-ipofisi-gonadi: meccanismi simili, effetti molto diversi. L'ipofisi produce FSH e LH. Nell'uomo l'LH stimola le cellule di Leydig a produrre testosterone; l'FSH agisce sulle cellule del Sertoli, favorendo la spermatogenesi e la produzione di inibina. FSH e LH sono glicoproteine con due subunità: alfa, comune a TSH e hCG, e beta, specifica e responsabile dell'attività biologica.
+L: L'inibina?
+M: Inibina A e B. L'inibina B indica la funzione delle cellule del Sertoli e la spermatogenesi, utile nella fertilità maschile, ed esercita feedback negativo sull'FSH.
+
+M: Il testicolo è la principale fonte di testosterone, che dà feedback negativo su GnRH, FSH e LH. Funzioni: differenziamento sessuale maschile fetale, caratteri sessuali secondari, libido, tono dell'umore, eritropoiesi, massa muscolare, densità ossea, spermatogenesi.
+L: E il diidrotestosterone?
+M: Una parte del testosterone è convertita dalla 5 alfa reduttasi in DHT, più potente: differenziamento dei genitali esterni, peli, sebo, sviluppo della prostata. È legato a ipertrofia prostatica benigna e ad alcune forme di alopecia androgenetica.
+L: C'era un fuori tema?
+M: Sì, sul declino della fertilità maschile: negli ultimi decenni sono diminuiti concentrazione, motilità e qualità del seme. Cause non chiarite: inquinanti ambientali, interferenti endocrini, stress cronico, obesità, sedentarietà, fattori nutrizionali, esposizioni professionali.
+
+M: L'ipogonadismo è ridotta produzione di testosterone, spesso con alterata spermatogenesi, congenito o acquisito, primario o secondario. Nel primario il testicolo è l'organo colpito: testosterone ridotto e LH e FSH aumentati, perché manca il feedback sul GnRH, con spermatogenesi compromessa: ipogonadismo ipergonadotropo. La forma congenita più frequente è la sindrome di Klinefelter, cariotipo quarantasette XXY, con disgenesia del tubulo seminifero. Poi forme acquisite e secondarie a patologie sistemiche.
+L: Alterazione isolata della spermatogenesi?
+M: FSH elevato, LH e testosterone normali: prevale il danno della spermatogenesi, con funzione endocrina conservata.
+
+M: Congenito, raro, o acquisito; il difetto è in ipofisi o ipotalamo: testosterone basso, LH e FSH bassi o inappropriatamente normali, spermatogenesi ridotta. Valori normali di gonadotropine con testosterone basso non sono davvero normali: ci si aspetterebbe un aumento compensatorio. È molto più frequente di quanto si pensi e si associa a insufficienza renale cronica, diabete, obesità, cardiopatie croniche, stress cronico, malattie sistemiche e disturbi nutrizionali: il calo del testosterone è spesso conseguenza della malattia di base.
+
+M: Rispondi: profilo ormonale dell'ipogonadismo primario e del secondario.
+M: Controllo. Primario: testosterone basso, LH e FSH alti. Secondario: testosterone basso, LH e FSH bassi o inappropriatamente normali.
+
+M: Late-Onset Hypogonadism, o andropausa: riduzione progressiva degli androgeni, con o senza ridotta sensibilità recettoriale. Dai trent'anni il testosterone totale cala fisiologicamente dell'uno per cento l'anno, per aumento della SHBG, che riduce la quota libera, e per ridotta secrezione di GnRH, con LH che stimola meno il testicolo. Progressione lenta, che può aumentare con malattie croniche o farmaci.
+L: Sintomi?
+M: Riduzione di massa muscolare e forza, osteopenia e osteoporosi, calo della libido e delle prestazioni sessuali, peggioramento della qualità di vita, alterazioni dell'umore, possibile declino cognitivo.
+
+M: Primo livello: LH, FSH, testosterone totale, prolattina. Il testosterone circola per circa il quaranta per cento legato a SHBG, cinquantotto all'albumina, due per cento libero, la quota più attiva. Il dosaggio del libero è complesso, con riferimento la spettrometria di massa isotopica; quindi si misura il totale e si stima il libero con la formula di Vermeulen. Il prelievo è venoso tra le otto e le dieci del mattino; con l'età il ritmo circadiano si attenua e questa finestra perde significato.
+L: Esami aggiuntivi?
+M: SHBG: un testosterone totale normale potrebbe nascondere un libero ridotto con SHBG alta; prolattina: l'iperprolattinemia, una delle cause più frequenti di ipogonadismo secondario, inibisce il GnRH; inibina, nei problemi di fertilità.
+L: L'algoritmo?
+M: Uno, gonadotropine e androgeni. Due, testosterone totale: normale, ipogonadismo significativo poco probabile; ridotto, approfondire. Tre, SHBG per stimare il libero. Quattro, LH e FSH: alti, primario; bassi o inappropriatamente normali, secondario. Cinque, nel secondario: prolattina, altri ormoni ipofisari e funzione ipotalamo-ipofisaria. Sei, risonanza dell'encefalo con studio ipotalamo-ipofisario per adenomi o lesioni infiltrative.
+
+M: Prima: asse ipotalamo-ipofisi-testicolo, azioni di testosterone e DHT. Seconda: ipogonadismo primario e secondario. Terza: algoritmo diagnostico.

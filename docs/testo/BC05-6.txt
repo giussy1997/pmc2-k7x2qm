@@ -1,0 +1,44 @@
+EPISODIO BC05-6
+TITOLO Biochimica clinica 5 (6/9): ipoglicemia, cause, diagnosi e test del digiuno
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 03/06/2026
+DURATA_STIMATA 10 minuti
+PDF_ORIGINALE BC05-indagini-laboratoristiche-di-diabete-me.pdf, pagine 23-30 del file (triade di Whipple, algoritmo diagnostico)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Ipoglicemia è una riduzione significativa della glicemia che induce segni o sintomi come alterazione dello stato mentale o stimolazione del sistema simpatico. Nell'adulto sano a digiuno il limite inferiore è settanta milligrammi per decilitro, tre virgola nove millimoli per litro. Sotto cinquantacinque iniziano le manifestazioni cliniche; sotto quaranta possono comparire sintomi neurologici importanti fino all'emergenza. Il cervello usa il glucosio come principale fonte di energia.
+
+M: Ipoglicemie da digiuno, spesso da eccesso di insulina o ridotta produzione di glucosio: eccesso di insulina, uso scorretto di farmaci secretagoghi, farmaci che interferiscono con il metabolismo glucidico, intossicazione da alcol. Ipoglicemie post-prandiali o reattive: alimentari, nei pazienti con interventi chirurgici sullo stomaco, deficienze enzimatiche congenite, idiopatiche. Altre cause: insufficienza epatica, renale, cardiaca grave, surrenalica, ipopituitarismo e altre endocrinopatie.
+
+M: Il criterio diagnostico: uno, segni e sintomi compatibili; due, glucosio plasmatico ridotto; tre, scomparsa dei sintomi dopo correzione con glucosio.
+
+M: È una complicanza relativamente frequente proprio nei diabetici. Nel DM1 dipende dall'insulina: dose eccessiva, poco carboidrato, attività fisica intensa; con lunga storia si alterano i meccanismi di controregolazione. Nel DM2 per errori terapeutici o farmaci che aumentano la secrezione. È rara in chi non è in trattamento.
+L: Come si misura?
+M: Con un metodo di laboratorio affidabile. Un valore basso senza sintomi può essere una pseudoipoglicemia, artefatto del metabolismo del glucosio in vitro da parte degli elementi del sangue, se la provetta non ha inibitori della glicolisi o la separazione del plasma è ritardata, soprattutto con eritrocitosi, leucocitosi o trombocitosi. In un non diabetico, una glicemia inequivocabilmente normale, sopra settanta, durante l'episodio indica che i sintomi non sono ipoglicemia.
+
+M: Neurogenici, o autonomici, tipici delle fasi iniziali. Da attivazione adrenergica: tachicardia, pallore, tremori, agitazione. Da attivazione colinergica: sudorazione, fame intensa, parestesie. Neuroglicopenici, con ulteriore riduzione: cefalea, stanchezza, vertigini, difficoltà di concentrazione, confusione, visione offuscata, diplopia, alterazioni del comportamento. Nei casi gravi perdita di coscienza, convulsioni, coma ipoglicemico, danni neurologici permanenti.
+
+M: Rispondi: la triade di Whipple e la differenza tra sintomi neurogenici e neuroglicopenici.
+M: Controllo. Sintomi compatibili, glucosio basso, risoluzione con glucosio. Neurogenici: adrenergici e colinergici, iniziali. Neuroglicopenici: sofferenza del sistema nervoso centrale, più tardivi.
+
+M: Dalle slide. L'ipoglicemia nel diabetico è l'interazione tra eccesso di insulina esogena e difesa compromessa. La risposta fisiologica: riduzione dell'insulina, aumento del glucagone, aumento dell'adrenalina. La difesa comportamentale è mangiare, guidata dai sintomi neurogenici. Nel DM1 conclamato l'insulina circolante non cala e le cellule alfa non producono glucagone: i pazienti dipendono dall'adrenalina. Se anche questa è attenuata si ha la sindrome da deficit di contro-regolazione, e la risposta simpatica attenuata causa l'ipoglicemia inconsapevole, senza sintomi di allarme, con un rischio sei volte maggiore di ipoglicemia severa.
+L: Fattori di rischio?
+M: Dose eccessiva di insulina o secretagoghi, riduzione dell'apporto di glucosio con il digiuno, aumentato uso con l'esercizio, ridotta produzione per l'alcol, aumentata sensibilità all'insulina per calo di peso o miglior controllo, ridotta clearance dell'insulina per insufficienza renale cronica. Per l'insufficienza autonomica: deficit assoluto di insulina endogena, storia di ipoglicemia severa o inconsapevole, esercizio, terapia glicemica.
+
+M: La Endocrine Society classifica secondo lo stato di salute. Farmaci: la causa più frequente, soprattutto anziani con comorbidità o pazienti ospedalizzati con insulina o secretagoghi quando si sospende la nutrizione parenterale o si interrompe una terapia steroidea. L'alcol inibisce la gluconeogenesi: ipoglicemia dopo alcuni giorni di abuso con poco cibo.
+L: Malattie?
+M: Insufficienza renale ed epatica e sepsi. Nell'epatica, il fegato è il principale sito di sintesi del glucosio; nella renale, ridotta clearance dell'insulina e dei precursori della gluconeogenesi; nella sepsi, citochine che aumentano l'utilizzo di glucosio. Deficit ormonali: GH e cortisolo, con meno substrati gluconeogenetici e più utilizzo periferico. Tumori non insulari: grandi tumori mesenchimali o epiteliali con iperproduzione di IGF-2.
+L: Iperinsulinismo endogeno?
+M: L'insulinoma, raro tumore delle beta-cellule, novanta per cento benigno, è la principale causa: ipoglicemia iperinsulinemica soprattutto a digiuno. La sindrome ipoglicemica pancreatica non da insulinoma dà neuroglicopenia post-prandiale con ipertrofia e iperplasia delle beta-cellule. L'ipoglicemia autoimmune ha anticorpi anti-insulina, raramente anti-recettore. L'ipoglicemia post-prandiale dopo chirurgia bariatrica: aumento di GLP-uno, soppressione del glucagone, più insulina, e maggiore espressione dei recettori di IGF-1 e IGF-2.
+L: Factitia?
+M: Intenzionale, come nell'insulin tolerance test; accidentale, per errore di farmacia; o per uso di insulina come anabolizzante negli atleti.
+
+M: La glicemia è semplice e utile: con sintomi vaghi come stanchezza, vertigini, cefalea, sudorazione, alterazioni mentali va misurata. La diagnosi non si basa solo sul POCT: la conferma si fa in laboratorio. Sul piano medico-legale, gli esami di laboratorio sono sotto la responsabilità del servizio di medicina di laboratorio, i POCT dell'operatore e della struttura.
+L: Come si procede?
+M: Prima domanda: è diabetico? Se sì, la causa è quasi sempre la terapia. Se no, dopo la correzione acuta, anamnesi, esame obiettivo e esami. In un apparentemente sano senza farmaci né patologie si dosano insulina, peptide C, proinsulina e si fa screening tossicologico per gli ipoglicemizzanti orali.
+L: Interpretazione?
+M: Insulina, peptide C e proinsulina elevati: insulinoma, con iperinsulinemia endogena; diagnosi con TAC e risonanza, ecoendoscopia, campionamento venoso dopo stimolazione arteriosa; la PET con 18F-DOPA è il gold standard nei bambini. Insulina elevata con peptide C ridotto o assente e proinsulina ridotta: insulina esogena, perché l'insulina farmacologica non fa aumentare il peptide C. Insulina, peptide C e proinsulina elevati con evidenza di ipoglicemizzanti orali: ipoglicemia iatrogena da farmaci secretagoghi.
+
+M: La priorità è correggere l'ipoglicemia con glucosio, e solo dopo approfondire. Per l'iperinsulinismo endogeno si può fare il test del digiuno prolungato: digiuno sorvegliato, con controllo periodico di glicemia, insulina, peptide C, proinsulina e altri parametri, fino a quarantotto-settantadue ore. Si interrompe se la glicemia scende sotto circa quarantacinque, se compaiono sintomi o se sono soddisfatti i criteri diagnostici.
+
+M: Prima: cause di ipoglicemia e triade di Whipple. Seconda: ipoglicemia nel diabetico e ipoglicemia inconsapevole. Terza: interpretazione di insulina, peptide C e proinsulina.

@@ -1,0 +1,36 @@
+EPISODIO BC05-9
+TITOLO Biochimica clinica 5 (9/9): tiroide, paratiroidi, PTH, calcio e vitamina D
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 03/06/2026 (parte integrata dalla sbobina dell'anno precedente)
+DURATA_STIMATA 9 minuti
+PDF_ORIGINALE BC05-indagini-laboratoristiche-di-diabete-me.pdf, pagine 44-48 del file
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: A fine lezione il professore dice che per la tiroide non serve approfondire cose complesse, già trattate nel corso, ma si aspettano i concetti fondamentali sulla funzione tiroidea e la diagnostica di laboratorio. Per le paratiroidi bisogna conoscere soprattutto il paratormone, le funzioni fisiologiche, il ruolo nella regolazione della calcemia, i meccanismi di omeostasi di calcio e fosforo e, a grandi linee, cause e iter diagnostico di ipercalcemia e ipocalcemia. Meglio i principi fisiologici e i principali esami che i dettagli specialistici. Il materiale che segue non è della lezione di quest'anno ma della sbobina dell'anno precedente.
+
+M: La funzione tiroidea si valuta soprattutto con il TSH, test di riferimento per screening e diagnosi. I metodi di terza generazione sono molto sensibili e specifici e danno il risultato rapidamente anche in urgenza, per esempio in infarto, sepsi o ictus con sospetta crisi tiroidea. Gli esami comprendono TSH, fT4, fT3, autoanticorpi, tireoglobulina e in casi selezionati calcitonina.
+L: Perché il TSH è il cardine?
+M: C'è una relazione inversa log-lineare con l'fT4: piccole variazioni ormonali producono grandi variazioni del TSH. Per questo si usa il TSH reflex: si dosa il TSH e solo se alterato si dosa l'fT4, per individuare precocemente le disfunzioni iniziali e limitare esami inutili.
+L: Indicazioni e valori?
+M: Screening di popolazione, pazienti con sintomi, malattie autoimmuni, monitoraggio dopo tiroidectomia, categorie a rischio. Valori: TSH zero virgola quattro-quattro milliunità per litro, fT4 zero virgola otto-uno virgola otto nanogrammi per decilitro, fT3 due virgola cinque-quattro virgola cinque nanogrammi per litro. Con sintomi nonostante TSH normale, approfondire con altri test o test dinamici.
+
+M: Utili nelle tiroiditi autoimmuni: anti-tireoperossidasi, anti-TPO, fortemente associati all'ipotiroidismo; anti-tireoglobulina; anticorpi anti-recettore del TSH. Gli anti-TPO sono i più usati e nell'ipotiroidismo subclinico la positività aumenta il rischio di progressione verso la forma manifesta.
+
+M: L'ipotiroidismo può essere primario o centrale. Nella forma conclamata TSH alto e fT4 ridotto; nel subclinico il TSH è aumentato, in genere tra quattro e dieci, con fT4 normale. Il TSH sale prima della riduzione degli ormoni, quindi è il miglior parametro per l'identificazione precoce. Nel subclinico si monitora il TSH; il T3 non è indicato per diagnosi e follow-up.
+L: Ipertiroidismo?
+M: Eccessiva produzione di ormoni da morbo di Graves, noduli ipersecernenti o tiroiditi. Tireotossicosi: fT3 e fT4 elevati e TSH praticamente non dosabile. Ipertiroidismo lieve: T3 aumentato, T4 normale e TSH sotto zero virgola zero uno. Ipertiroidismo subclinico: ormoni ancora normali ma TSH ridotto.
+
+M: Il TSH varia con l'età: nei neonati è molto più alto. Nella popolazione sana la distribuzione ha una coda verso valori alti, forse per disfunzioni non diagnosticate, e negli ultimi anni si discute di ridurre il limite superiore. Richiedono controllo periodico: tiroidite post-partum, con rivalutazione annuale e prima di altre gravidanze; DM1 e altre malattie autoimmuni; sindromi cromosomiche come Down e Turner; trattamenti con litio o amiodarone.
+
+M: Rispondi: cos'è il TSH reflex e il profilo dell'ipotiroidismo subclinico.
+M: Controllo. Si dosa il TSH e solo se alterato l'fT4. Subclinico: TSH tra quattro e dieci con fT4 normale.
+
+M: Le paratiroidi sono generalmente quattro, dietro i lobi tiroidei, con cellule principali che sintetizzano il PTH, fondamentale per l'omeostasi calcio-fosforo. Il PTH è un polipeptide di ottantaquattro aminoacidi, sintetizzato come pre-pro-PTH, poi pro-PTH e forma attiva; l'attività è nel frammento N-terminale uno-trentaquattro. Emivita cinque-dieci minuti, metabolismo epatico e renale. La secrezione è regolata dal calcio ionizzato tramite il recettore sensibile al calcio, il CaSR: se la calcemia sale, inibisce la secrezione; se scende, la secrezione aumenta rapidamente. Feedback negativo molto sensibile.
+L: Azioni?
+M: È il principale ormone ipercalcemizzante. Rene: aumenta il riassorbimento di calcio nel tubulo distale, riduce il riassorbimento dei fosfati nel prossimale con fosfaturia, stimola la 1 alfa idrossilasi che converte calcidiolo in calcitriolo. Osso: agisce sugli osteoblasti, non direttamente sugli osteoclasti, che producono mediatori che attivano gli osteoclasti, con riassorbimento osseo e liberazione di calcio e fosfato. Intestino: effetto indiretto, tramite calcitriolo, con più assorbimento di calcio e fosforo.
+
+M: Circa il novantanove per cento del calcio è nello scheletro come idrossiapatite. Nel liquido extracellulare va mantenuto tra otto virgola cinque e dieci virgola due milligrammi per decilitro. Nel plasma: cinquantacinque per cento ionizzato, biologicamente attivo; quaranta per cento legato a proteine, soprattutto albumina; cinque per cento complessato con anioni. Con ipoalbuminemia la calcemia totale può risultare falsamente ridotta con quota ionizzata normale.
+L: Vitamina D?
+M: Deriva dalla sintesi cutanea dal 7-deidrocolesterolo sotto i raggi UV o dall'alimentazione. Prima idrossilazione epatica, calcidiolo; seconda renale, calcitriolo, forma attiva. Aumenta l'assorbimento intestinale di calcio e fosforo, favorisce il riassorbimento renale di calcio e fosforo, e stimola il riassorbimento osseo con il sistema RANK-RANKL.
+
+M: Prima: TSH, fT4, anticorpi e interpretazione. Seconda: sintesi, regolazione e azioni del PTH. Terza: omeostasi del calcio e vitamina D.

@@ -1,0 +1,32 @@
+EPISODIO BC05-3
+TITOLO Biochimica clinica 5 (3/9): emoglobina glicata, fruttosamina, screening e test di secondo livello
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 03/06/2026
+DURATA_STIMATA 9 minuti
+PDF_ORIGINALE BC05-indagini-laboratoristiche-di-diabete-me.pdf, pagine 9-14 del file (formule HbA1c, tabella riassuntiva dei criteri diagnostici)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Deriva dalla glicazione non enzimatica della catena beta dell'emoglobina. Dipende da glicemia media, durata dell'esposizione al glucosio e vita media degli eritrociti. Riflette la glicemia media delle precedenti sei-dodici settimane, con relazione pressoché lineare con la glicemia media: è un indicatore affidabile del controllo a lungo termine.
+L: Come si esprime?
+M: In percentuale dell'emoglobina totale o in millimoli per mole. La conversione: HbA1c in millimoli per mole è uguale a HbA1c in percentuale meno due virgola quindici, per dieci virgola novecentoventinove. Il metodo di riferimento storico è la cromatografia a scambio ionico; oggi si diffonde l'elettroforesi capillare, molto precisa; esistono metodi immunochimici e immunoenzimatici automatizzati, più costosi, usati nei laboratori piccoli. Tutti sono standardizzati secondo riferimenti internazionali. In Lombardia e in gran parte d'Italia la percentuale è in disuso nei referti.
+L: La glicemia media?
+M: Dalla HbA1c si stima la glicemia media, eAG: ventotto virgola sette per HbA1c in percentuale meno quarantasei virgola sette. Con HbA1c al sette per cento si ha circa centocinquantaquattro milligrammi per decilitro, un controllo non ottimale.
+
+M: Vantaggi: riflette il lungo periodo, è meno influenzata dalle variazioni giornaliere, non richiede il digiuno, è stabile nel campione e non risente di stress o infezioni acute.
+L: Svantaggi?
+M: L'interpretazione cambia se è alterato il turnover eritrocitario: anemie emolitiche, carenza marziale, gravidanza, emoglobinopatie, insufficienza renale cronica, variabilità stagionale. Dà una media e non le oscillazioni giornaliere. Può essere meno sensibile della glicemia: se una persona ha glicemia a digiuno sopra centoventisei ma HbA1c sotto quarantotto, va comunque classificata come diabetica. Interferiscono emoglobinopatie, talassemie, emolisi, insufficienza renale, campioni mal conservati e in alcuni metodi l'ipertrigliceridemia.
+
+M: Con queste interferenze, o per esempio con problemi epatici, si dosa la fruttosamina, prodotto della glicazione delle proteine plasmatiche, soprattutto dell'albumina. Indica il controllo a breve termine, le ultime due-quattro settimane, perché l'emivita dell'albumina è circa venti giorni, contro i due-tre mesi dell'HbA1c. È utile per monitorare rapidamente l'effetto di una modifica terapeutica. Un monitoraggio più ravvicinato può aiutare a personalizzare la terapia insulinica.
+
+M: Rispondi: quale periodo copre l'HbA1c, quale la fruttosamina, e una condizione che altera l'HbA1c.
+M: Controllo. HbA1c sei-dodici settimane, fruttosamina due-quattro. Per esempio anemia emolitica o emoglobinopatie.
+
+M: Si fa con la glicemia a digiuno ogni tre anni in tutti gli adulti sopra i quarantacinque anni; sotto questa età e con cadenza più ravvicinata se ci sono: obesità, sopra centoventi per cento del peso desiderabile o BMI sopra ventisette; parente di primo grado diabetico; gruppo etnico ad alto rischio, afroamericani, ispano-americani, nativi americani, asio-americani; precedente diabete gestazionale o neonato sopra quattro virgola uno chili; ipertensione; HDL sotto trentacinque; trigliceridi sopra duecento; precedenti IGT o IFG.
+
+M: Marcatori genetici: nel tipo uno, la suscettibilità genetica, alcuni aplotipi HLA, più fattori ambientali come infezioni e tossine. Nel MODY, un gruppo di forme non autoimmuni con difetto di proteine che compromettono la secrezione di insulina, ereditarietà autosomica dominante, iperglicemia familiare. Le più comuni, il settantacinque-novanta per cento, sono il MODY due, con mutazioni della glucochinasi, e il MODY tre, con mutazioni del gene HNF1A.
+L: Marcatori immunologici?
+M: Nel tipo uno si cercano autoanticorpi contro le beta-cellule: ICA, anti-GAD cioè glutammato decarbossilasi, IA due, IAA, anti-insulina, e ZnT otto, trasportatore dello zinco. La loro presenza supporta la natura autoimmune.
+L: Il peptide C?
+M: Deriva dalla scissione della proinsulina, secreto in quantità equimolare all'insulina, con emivita più lunga: affidabile per la secrezione endogena. Si misura dopo un pasto o dopo stimolo con glucagone, a digiuno: prelievo basale e uno dopo sei minuti da un milligrammo di glucagone endovena. Valori sotto zero virgola due nanomoli per litro al basale o sotto zero virgola sei dopo stimolo indicano grave deficit e necessità di insulina. Con glicemia sopra centottanta il test è controindicato, perché l'iperstimolazione farebbe sovrastimare la secrezione. Il dosaggio è utile nella diagnosi di una malattia specifica, l'insulinoma.
+
+M: Prima: HbA1c, metodi, vantaggi e limiti. Seconda: fruttosamina e quando serve. Terza: screening del diabete e test di secondo livello.

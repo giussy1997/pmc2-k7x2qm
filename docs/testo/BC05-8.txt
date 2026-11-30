@@ -1,0 +1,40 @@
+EPISODIO BC05-8
+TITOLO Biochimica clinica 5 (8/9): gonadi femminili, ciclo ovarico, amenorrea, PMOS e iperandrogenismo
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 03/06/2026
+DURATA_STIMATA 10 minuti
+PDF_ORIGINALE BC05-indagini-laboratoristiche-di-diabete-me.pdf, pagine 37-44 del file (grafico del ciclo ovarico, algoritmi dell'amenorrea)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Anche nella donna c'è un asse ipotalamo-ipofisi-ovaio: FSH e LH regolano estrogeni e progesterone e il ciclo mestruale. Il ciclo si ripete in media ogni ventotto giorni, in tre momenti: fase follicolare, ovulazione, fase luteale.
+L: Fase follicolare?
+M: Prima metà del ciclo, inizia con la mestruazione. L'FSH stimola molti follicoli, ma di solito uno solo diventa dominante. L'FSH stimola l'aromatasi nelle cellule follicolari, che converte gli androgeni in estrogeni: sale l'estradiolo, il principale estrogeno dell'età fertile.
+L: Ovulazione?
+M: Quando l'estradiolo è abbastanza alto e a lungo, il suo effetto cambia: di solito gli estrogeni danno feedback negativo, ma vicino all'ovulazione danno feedback positivo, con una brusca liberazione di gonadotropine: un importante picco di LH e un aumento più modesto di FSH. Il picco di LH rompe il follicolo e libera l'ovocita, a metà ciclo.
+L: Fase luteale?
+M: Il follicolo diventa corpo luteo, struttura endocrina temporanea che produce progesterone. FSH e LH calano, gli estrogeni scendono rispetto al picco e il progesterone sale molto, con massimo nella parte centrale della fase; prepara l'endometrio all'impianto.
+L: Se non c'è fecondazione?
+M: Il corpo luteo regredisce, calano progesterone ed estrogeni, c'è la desquamazione dell'endometrio, cioè la mestruazione, e viene tolto il feedback su ipotalamo e ipofisi: ricominciano FSH e LH e un nuovo ciclo.
+
+M: Rispondi: perché c'è il picco di LH e cosa fa il corpo luteo.
+M: Controllo. Feedback positivo dell'estradiolo alto. Il corpo luteo produce progesterone.
+
+M: Assenza di mestruazioni. Primaria: mancata comparsa del menarca entro sedici anni, relativamente rara, da anomalie congenite dell'apparato genitale, alterazioni cromosomiche come la sindrome di Turner, difetti della steroidogenesi o altre endocrinopatie. Secondaria: assenza di mestruazioni per almeno tre mesi in una donna con cicli regolari, molto più frequente; la prima causa da escludere è la gravidanza, poi allattamento e menopausa fisiologici.
+L: Cause endocrine?
+M: Ipogonadismo primario: difetto ovarico, estrogeni insufficienti, FSH elevato, LH elevato, estradiolo ridotto, per insufficienza ovarica primaria, disgenesia ovarica, anomalie genetiche o dei recettori. Ipogonadismo secondario: ipotalamo o ipofisi, FSH e LH bassi o inappropriatamente normali, estradiolo ridotto; cause: adenomi ipofisari, patologie infiltrative, alterazioni ipotalamiche, stress fisico o psicologico intenso, malnutrizione, malattie sistemiche.
+
+M: La sindrome ovarica poliendocrino-metabolica, fino a poco tempo fa sindrome dell'ovaio policistico, è una delle più frequenti nelle donne fertili: combinazione variabile di anovulazione cronica, iperandrogenismo e alterazioni morfologiche delle ovaie. Si hanno oligomenorrea o amenorrea, difficoltà ad avere una gravidanza, irsutismo, acne, sovrappeso. In laboratorio può esserci un rapporto LH su FSH aumentato, spesso sopra due, ma non è costante né sufficiente per la diagnosi.
+
+M: Anamnesi ed esame obiettivo, guardando i caratteri sessuali secondari. Se presenti, c'è stata esposizione agli estrogeni: si valuta l'anatomia con visita ginecologica, ecografia pelvica, sviluppo di utero e ovaie, e cariotipo se indicato. Se assenti, si sospetta un difetto dello sviluppo puberale e si dosano FSH e LH.
+L: Interpretazione?
+M: FSH e LH alti: ipogonadismo ipergonadotropo, problema ovarico, con ecografia pelvica e cariotipo. FSH e LH bassi o inappropriatamente normali: ipogonadismo ipogonadotropo, possibile alterazione dell'asse ipotalamo-ipofisario, con ricerca di cause funzionali o organiche.
+
+M: Regola fondamentale: prima escludere la gravidanza, con la beta-hCG. Poi beta-hCG, estradiolo, FSH e LH, e secondo livello in base ai risultati.
+L: Perché il professore insiste sul test di gravidanza?
+M: Ha enorme importanza diagnostica e medico-legale. Una donna in età fertile può presentarsi in pronto soccorso per motivi indipendenti dalla gravidanza ed essere nelle prime settimane senza saperlo. Prima di esami con radiazioni ionizzanti, come radiografie, TAC torace, TAC addome o total body, anche se il rischio è minimo, bisogna conoscere lo stato gravidico. La beta-hCG è uno degli esami più richiesti e utili.
+
+M: Si possono dosare testosterone, androstenedione, DHEA e DHEA solfato; nessuno è diagnostico da solo, e possono essere normali nonostante evidenti manifestazioni cliniche. Particolarmente importante è il 17-idrossi-progesterone, per il deficit di 21-idrossilasi, la causa più frequente di iperplasia surrenalica congenita: se aumentato orienta a una causa surrenalica.
+L: Irsutismo?
+M: Crescita eccessiva di peli in sedi maschili, come mento, labbro superiore, torace, addome: la manifestazione più frequente dell'eccesso di androgeni nella donna. Nei casi severi: alopecia androgenetica, acne severa, abbassamento della voce e regressione di alcuni caratteri sessuali femminili.
+
+M: Prima: ciclo ovarico e picco di LH. Seconda: amenorrea primaria e secondaria, approccio e profilo ormonale. Terza: PMOS e iperandrogenismo.

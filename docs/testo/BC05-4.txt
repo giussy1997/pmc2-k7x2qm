@@ -1,0 +1,40 @@
+EPISODIO BC05-4
+TITOLO Biochimica clinica 5 (4/9): diabete gestazionale, monitoraggio, POCT e terapia
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 03/06/2026
+DURATA_STIMATA 9 minuti
+PDF_ORIGINALE BC05-indagini-laboratoristiche-di-diabete-me.pdf, pagine 14-19 del file (tabella dei valori soglia della OGTT in gravidanza)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: È un'alterazione del metabolismo glucidico diagnosticata per la prima volta in gravidanza. Alla prima visita si fa la glicemia a digiuno: sopra o uguale a centoventisei, diabete manifesto; tra novantadue e centoventicinque, diabete gestazionale; sotto novantadue, si valutano i fattori di rischio per la OGTT.
+L: Quando si fa la OGTT?
+M: Con rischio moderato tra la ventiquattresima e la ventottesima settimana. Con rischio elevato tra la sedicesima e la diciottesima, e se negativa si ripete tra la ventiquattresima e la ventottesima.
+L: Fattori di rischio?
+M: Moderato: familiarità di primo grado, pregresso diabete gestazionale anche con screening normale a sedici-diciotto settimane, macrosomia fetale in gravidanze precedenti, sovrappeso o obesità con BMI sopra o uguale a venticinque, età sopra o uguale a trentacinque anni, etnie a elevato rischio, cioè Asia meridionale, Medio Oriente, Caraibi. Elevato: obesità con BMI sopra o uguale a trenta, pregresso diabete gestazionale, glicemia a digiuno tra cento e centoventicinque all'inizio della gravidanza o in passato.
+L: Come si fa la diagnosi?
+M: Con OGTT da settantacinque grammi, con glicemie a digiuno, a sessanta e a centoventi minuti. Basta un valore alterato. I valori soglia sono in tabella: novantadue a digiuno, centottanta a un'ora, centocinquantatré a due ore.
+L: Dopo il parto?
+M: Screening del tipo due con OGTT classica da settantacinque grammi dopo sei settimane ed entro sei mesi dal parto. Se negativo, ripetizione ogni tre anni; se c'è IFG o IGT, ogni anno.
+
+M: Dopo la diagnosi, visita completa con anamnesi familiare, fisiologica, patologica remota e prossima, esame obiettivo, e esami: profilo lipidico a digiuno con colesterolo totale, HDL, trigliceridi e LDL; test di funzione epatica; albumina urinaria in tutti i DM2 e nei DM1 da più di cinque anni; creatininemia e stima della filtrazione glomerulare.
+
+M: Nel paziente ben compensato, almeno una volta all'anno: analisi delle urine con glicosuria, che compare con glicemia sopra centottanta, e chetonuria, frequente nel DM1 scompensato; albuminuria sopra trenta milligrammi al giorno o ACR sopra trenta milligrammi su grammo, indice di nefropatia diabetica e rischio cardiovascolare, da dosare in chimica clinica e non con stick; eGFR; profilo lipidico; HbA1c, il gold standard, almeno due volte all'anno se stabile e più spesso se instabile; albumina glicata per il medio termine; peptide C per la capacità secretoria residua; insulina, soprattutto nel DM2, dopo stimolo: la risposta sarà ritardata e persistente.
+L: Obiettivi?
+M: HbA1c sotto sette per cento, cioè cinquantatré millimoli per mole. Sopra otto per cento, sessantaquattro, il controllo è insufficiente e va rivista la terapia o le abitudini alimentari.
+
+M: Rispondi: valori della glicemia a digiuno che distinguono diabete manifesto e gestazionale in gravidanza.
+M: Controllo. Sopra o uguale a centoventisei, manifesto; novantadue-centoventicinque, gestazionale.
+
+M: I sistemi Point-of-Care Testing eseguono esami vicino al paziente, come i glucometri. Vantaggio: rapidità, risultato in pochi minuti. Ma l'uso deve essere appropriato: nella maggior parte dei casi il laboratorio dà il risultato in tempi brevi, con qualità analitica superiore, maggiore accuratezza, costi inferiori e miglior tracciabilità. I POCT vanno riservati ai casi in cui la rapidità ha un vantaggio reale; fanno eccezione terapia intensiva, rianimazione e pronto soccorso.
+L: Limiti?
+M: Storicamente la tracciabilità: il dato misurato poteva non essere registrato. I sistemi recenti integrano i risultati nel sistema informativo di laboratorio e nel fascicolo sanitario elettronico. In ospedale l'uso indiscriminato dei glucometri non è sempre giustificato: se il paziente fa già esami in laboratorio, la misura aggiuntiva è ridondante. Il riferimento analitico è la glicemia di laboratorio con metodo enzimatico all'esochinasi.
+L: Costi?
+M: Una glicemia di laboratorio costa circa sette centesimi, con il glucometro venticinque-ventotto centesimi, circa quattro volte di più.
+
+M: Dalle slide: obiettivi per DM1 e DM2: HbA1c sotto cinquantatré millimoli per mole, glicemia a digiuno e pre-prandiale settanta-centotrenta, postprandiale sotto centosessanta. L'HbA1c è l'obiettivo principale per la relazione con le complicanze micro e macroangiopatiche. Terapia: alimentazione, attività fisica e, se serve, farmaci.
+L: Per tipo?
+M: DM1: insulina esogena, con bilanciamento tra calorie e insulina e monitoraggio della glicemia; limitare l'aumento di peso; trapianto di pancreas o di isole di Langerhans per ridurre il bisogno di insulina ed eliminare manifestazioni pericolose come l'ipoglicemia. DM2: stile di vita, ipoglicemizzanti orali e, se serve, insulina; prima scelta metformina; se non basta, terapia combinata; se il controllo resta insufficiente, insulina.
+L: In gravidanza?
+M: Obiettivi: glicemia a digiuno sotto novantadue, a un'ora dai pasti sotto centoquaranta, a due ore sotto centoventi, HbA1c sotto quarantadue millimoli per mole, cioè sei per cento. La terapia è prima di tutto nutrizionale, senza chetonuria o chetonemia; se gli obiettivi non sono raggiunti dopo due settimane di dieta corretta, insulina. Gli ipoglicemizzanti orali non sono raccomandati in gravidanza. Dopo la diagnosi, autocontrollo glicemico quotidiano.
+
+M: Prima: diagnosi e screening del diabete gestazionale. Seconda: esami di monitoraggio nel paziente diabetico. Terza: ruolo e limiti del POCT.
