@@ -1,0 +1,42 @@
+EPISODIO BC01-2
+TITOLO Biochimica clinica 1 (2/7): fattori che modificano gli enzimi nel sangue e criteri di scelta
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 20/05/2026
+DURATA_STIMATA 7-8 minuti
+PDF_ORIGINALE BC01-enzimologia-clinica-e-introduzione-allit.pdf, pagine 5-7 del file (tabella degli enzimi principali)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Quanto enzima troviamo nel siero è il bilancio dinamico tra due processi. Uno: la velocità di ingresso in circolo, che dipende da quanto rilasciano le cellule e da come avviene l'efflusso. Due: la velocità di eliminazione, cioè la clearance, determinata dal passaggio verso il compartimento extracellulare, dalla filtrazione d'organo e dall'inattivazione o rimozione biologica.
+L: Quali sono i fattori?
+M: La sbobina nota che le slide ne indicano quattro, ma il professore ha unito rilascio ed efflusso, quindi nella spiegazione sono tre: rilascio ed efflusso dalle cellule danneggiate, produzione alterata e clearance.
+
+M: Normalmente l'integrità della membrana, fatta di fosfolipidi, colesterolo e proteine, impedisce la fuga degli enzimi, e questa barriera dipende dall'ATP prodotto dalla catena respiratoria dei mitocondri. Con ipossia o anossia l'ATP cala, i meccanismi di trasporto cedono e la membrana perde funzionalità.
+L: Il rilascio è immediato?
+M: No, dipende da precise variabili. Il gradiente di concentrazione: la spinta in uscita è proporzionale alla differenza tra interno ed esterno. Il peso molecolare: se la permeabilità è alterata, le molecole piccole e le proteine solubili leggere compaiono fuori prima delle macromolecole o dei complessi voluminosi. La localizzazione intracellulare.
+L: Cioè?
+M: Gli enzimi citosolici, solubili, sono gli indicatori più precoci e sensibili: con un danno anche lieve o reversibile, come in una infezione virale epatica acuta, le molecole libere nel citosol escono subito, come l'acqua da un palloncino forato. Gli enzimi di membrana, ancorati, richiedono una parziale disgregazione della superficie e vengono liberati più lentamente. Gli enzimi degli organelli, per esempio mitocondriali, sono protetti da una doppia membrana: servono un danno severo e irreversibile, una necrosi strutturale, e il loro riscontro nel siero attesta una distruzione profonda della cellula.
+L: E il percorso verso il sangue?
+M: La via di transito tissutale: le proteine passano dal fluido interstiziale al sangue o direttamente attraverso la parete dei capillari o, molto spesso, con un drenaggio più lento attraverso il sistema linfatico, a seconda dell'istologia del tessuto.
+
+M: Non tutti gli aumenti implicano rottura della membrana. La fosfatasi alcalina, ALP, sugli epatociti è un ectoenzima, cioè sta sulla superficie esterna della cellula. Nella colestasi, cioè il ristagno di bile, l'accumulo locale di sali biliari ha un'azione tensioattiva che la scalza dalla membrana e la riversa nel sangue.
+L: Che conseguenza ha?
+M: Spiega perché nelle epatopatie l'andamento della ALP correla poco con quello delle transaminasi, AST e ALT, che invece richiedono una vera citolisi per aumentare.
+
+M: Nella persona sana i bassi livelli di enzimi intracellulari nel plasma derivano dal turnover fisiologico delle cellule o da minime escrezioni basali. Le oscillazioni di questa quota dipendono da anomalie della produzione.
+L: Che tipi ci sono?
+M: Diminuzione: per un deficit genetico, come l'ipofosfatasia per la ALP o il gene silente della colinesterasi sierica, oppure per una malattia cronica d'organo che ne abbatte la sintesi, come il calo della colinesterasi nelle gravi insufficienze epatiche. Aumento: quando uno stimolo patologico o fisiologico incrementa numero o attività delle cellule d'origine, per esempio l'iperattività degli osteoblasti nelle malattie ossee, che alza la frazione ossea della ALP. Induzione enzimatica, farmacologica o tossica: sostanze che stimolano la cellula a produrre più copie di un enzima. Esempio classico: la gamma-GT sale con l'assunzione cronica di alcol o di farmaci induttori come barbiturici e fenitoina.
+
+M: Una volta in circolo, la permanenza degli enzimi dipende dai sistemi di rimozione. La filtrazione renale riguarda pochissimi enzimi a basso peso molecolare che passano la barriera glomerulare, come la lipasi pancreatica, circa quarantotto chilodalton. Con insufficienza renale la clearance rallenta e le concentrazioni salgono in modo artificiale, senza un nuovo danno d'organo.
+L: E per gli enzimi grandi?
+M: Endocitosi mediata da recettore, nel sistema reticoloendoteliale, la via d'elezione per gli enzimi voluminosi. Il fegato è il principale organo emuntorio: le cellule di Kupffer riconoscono motivi chimici sulle proteine, come i residui di lisina sulla creatinchinasi o sull'aspartato aminotransferasi, le captano per via recettoriale e le degradano.
+
+M: Prova a rispondere: perché un enzima citosolico compare prima di uno mitocondriale, e cosa succede alla ALP nella colestasi.
+M: Controllo. Il citosolico esce con un danno lieve, il mitocondriale solo con necrosi severa. La ALP, ectoenzima, viene staccata dalla membrana dai sali biliari senza rottura cellulare.
+
+M: Per interpretare i test e decidere quali enzimi dosare in un sospetto, il medico considera tre parametri. Uno: specificità diagnostica e distribuzione tissutale: l'enzima è tanto più utile quanto più è ristretto a un organo.
+L: Gli altri?
+M: Due: estensione del danno e massa dell'organo: c'è una proporzionalità diretta tra la quota di tessuto lesionato e le unità per litro nel siero. Con la LDH, enzima ubiquitario, un'emolisi massiva dà livelli molto più alti di una modesta. Tre: il gradiente cellula-sangue: la sensibilità dipende da quante molecole sono stipate nella cellula. Per l'ALT il gradiente è così alto che il danno di una sola cellula epatica su settecentocinquanta produce un aumento plasmatico clinicamente misurabile.
+L: Il professore commenta la tabella degli enzimi?
+M: No: durante la lezione si limita a leggere la slide con gli enzimi principali, quindi va studiata sul materiale.
+
+M: Prima: da cosa dipende la concentrazione di un enzima nel siero e quali fattori la modificano. Seconda: differenza di rilascio tra enzimi citosolici, di membrana e mitocondriali. Terza: i tre criteri di scelta degli enzimi da dosare.

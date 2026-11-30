@@ -1,0 +1,40 @@
+EPISODIO BC01-6
+TITOLO Biochimica clinica 1 (6/7): lipasi, amilasi e colinesterasi
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 20/05/2026
+DURATA_STIMATA 6-7 minuti
+PDF_ORIGINALE BC01-enzimologia-clinica-e-introduzione-allit.pdf, pagine 16-17 del file (grafici di lipasi e amilasi)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: La lipasi è una glicoproteina a catena singola, di piccole dimensioni, prodotta dalle cellule acinose del pancreas. Idrolizza gli esteri del glicerolo, cioè gli acidi grassi a catena lunga, ed è essenziale per la digestione e l'assorbimento dei lipidi.
+L: Perché è un buon marcatore?
+M: Il pancreas ha una concentrazione di lipasi circa cinquemila volte superiore a quella degli altri tessuti, con un gradiente pancreas-siero di circa ventimila volte. Viene filtrata liberamente dal glomerulo e completamente riassorbita nel tubulo, quindi non ci sono problemi di ricircolo.
+L: Cosa si diagnostica con la lipasi?
+M: È l'esame di elezione raccomandato per la diagnosi di pancreatite acuta, con sensibilità e specificità tra l'ottanta e il cento per cento. In assenza di insufficienza renale, un aumento pari o superiore a tre volte l'ULN è diagnostico.
+L: E la cinetica?
+M: Dopo l'insulto acuto la lipasi aumenta entro quattro-otto ore, raggiunge il picco a ventiquattro ore e torna ai livelli basali in sette-quattordici giorni. Se i valori restano alti o non scendono, si sta andando verso la cronicizzazione del danno. I valori di riferimento dipendono dal metodo, perché si misura la capacità dell'enzima di idrolizzare specifici substrati lipidici, e non differiscono per sesso o età.
+L: C'è un'avvertenza?
+M: Nota della sbobina: la lipasi si elimina per via renale, quindi aumenti patologici possono verificarsi anche in presenza di danni strutturali del rene.
+
+M: L'amilasi è prodotta dal pancreas e anche dalle ghiandole salivari: esiste in forma pancreatica e salivare in molti liquidi biologici. L'amilasi totale aumenta nella pancreatite acuta, ma la specificità è estremamente bassa. Il dosaggio dell'amilasi pancreatica la migliora, ma resta nettamente inferiore a quello della lipasi.
+L: Cosa dicono le linee guida?
+M: Di sostituire l'amilasi con la lipasi nei protocolli ospedalieri. La resistenza è spesso economica: una determinazione della lipasi costa circa quattro volte più di quella dell'amilasi.
+L: L'amilasi serve ancora?
+M: Solo in alcuni contesti, per esempio come marcatore di infiammazione salivare o, in misura limitata, di alterazioni peritoneali. Ma in queste è poco specifica perché può aumentare per torsioni ovariche, ostruzioni intestinali o infezioni pelviche.
+
+M: Rispondi: perché la lipasi è preferita all'amilasi e quale valore è diagnostico di pancreatite acuta.
+M: Controllo. La lipasi è molto più specifica, con un enorme gradiente pancreas-siero. Tre volte l'ULN, in assenza di insufficienza renale, è diagnostico.
+
+M: Sono due enzimi correlati che idrolizzano l'acetilcolina. L'acetilcolinesterasi, la colinesterasi vera, sta negli eritrociti, nei polmoni, nella milza e nelle terminazioni nervose: idrolizza l'acetilcolina ed è direttamente responsabile della fine dell'impulso nervoso mediato da acetilcolina.
+L: E l'altra?
+M: L'acilcolina acilidrolasi, detta pseudocolinesterasi, colinesterasi sierica o butirril-colinesterasi. È prodotta dal fegato ed escreta nel siero, e il suo ruolo biologico esatto è poco noto.
+L: A cosa serve nella pratica?
+M: Tre usi. La valutazione della funzione sintetica epatica. La diagnosi di avvelenamento da pesticidi organofosforici, che la inibiscono. E l'identificazione di varianti genetiche atipiche associate a una ridotta capacità di metabolizzare i miorilassanti.
+
+M: Sul cromosoma tre c'è il gene della pseudocolinesterasi, BCHE, con varianti normali, dette usual, o atipiche. Persone con fenotipi atipici, per esempio AA, AS, FF, FS, SS, AF e UA, metabolizzano male la succinilcolina, un miorilassante usato in anestesia e rianimazione. Dopo la somministrazione hanno un blocco neuromuscolare prolungato con apnea.
+L: Si fa screening prima dell'intervento?
+M: Lo screening preoperatorio non è raccomandato in modo uniforme in tutti i Paesi. Per questo, e per le alternative disponibili, la succinilcolina oggi si usa molto meno. I valori di riferimento dipendono dal metodo.
+
+M: Il professore ricorda che in Regione Lombardia i valori di riferimento degli enzimi e di molti altri parametri sono codificati in modo univoco. Le metodiche enzimatiche sono altamente standardizzate e i valori non cambiano con il fornitore dei reagenti, per esempio Roche o Siemens.
+
+M: Prima: la lipasi, perché è il marcatore d'elezione della pancreatite acuta e la sua cinetica. Seconda: confronto tra lipasi e amilasi. Terza: acetilcolinesterasi e pseudocolinesterasi, e il problema della succinilcolina.

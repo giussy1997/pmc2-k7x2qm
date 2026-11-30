@@ -1,0 +1,48 @@
+EPISODIO BC01-4
+TITOLO Biochimica clinica 1 (4/7): fosfatasi alcalina e gamma-glutamil transferasi
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 20/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC01-enzimologia-clinica-e-introduzione-allit.pdf, pagine 11-13 del file
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: La fosfatasi alcalina, ALP, catalizza l'idrolisi alcalina di molti substrati. Strutturalmente è un ectoenzima ancorato alla membrana cellulare. Esiste in più isoforme con peso molecolare tra settanta e centoventi chilodalton.
+L: Dove si trova?
+M: In molti tipi cellulari: fegato, osso, soprattutto negli osteoblasti, rene nel tubulo, intestino tenue e placenta. Le isoforme ossea, epatica e renale hanno la stessa struttura primaria, codificata dallo stesso locus genico, e differiscono per il contenuto di carboidrati.
+L: Che cosa fa?
+M: Effettua reazioni di defosforilazione, cioè toglie gruppi fosfato da varie molecole. Il ruolo fisiologico preciso non è del tutto definito. A livello intestinale si pensa che partecipi al metabolismo e al trasporto dei lipidi, staccando i fosfati dai fosfolipidi e facilitandone il passaggio nelle membrane, quindi il riassorbimento negli enterociti. Nell'osso favorisce la mineralizzazione: idrolizza il pirofosfato, che inibisce la deposizione di calcio, e aumenta il fosfato libero necessario ai cristalli di idrossiapatite. La defosforilazione, insomma, modifica le proprietà delle molecole e ne facilita trasporto, utilizzo o deposito. Nota della sbobina: questo paragrafo è integrato da internet perché la spiegazione del professore era poco chiara.
+L: Cosa misuriamo nel siero?
+M: Prevalentemente la quota epatica, il resto è soprattutto osso. I contributi variano con l'età e con la crescita: nell'adulto e nell'anziano la quota ossea è minore.
+
+M: L'aumento si associa fondamentalmente a due condizioni: patologie epatobiliari, soprattutto la colestasi, e patologie ossee con attività osteoblastica.
+L: Partiamo dalla colestasi.
+M: Un'ostruzione meccanica dell'albero biliare, per esempio un calcolo nel coledoco o un tumore della testa del pancreas, induce un aumento della sintesi di ALP da parte degli epatociti. Nelle ostruzioni extraepatiche gli aumenti sono più marcati: sopra quattro volte il limite superiore della norma, l'ULN, fino a dieci-dodici volte secondo la gravità. Nelle ostruzioni intraepatiche, per esempio da epatiti, l'aumento è più modesto. I valori tornano alla norma quando si rimuove l'ostruzione.
+L: Altre situazioni?
+M: Nella cirrosi biliare primitiva l'aumento di ALP è un indice prognostico: un valore oltre due volte l'ULN tende a correlare con una prognosi infausta. Nelle malattie del parenchima epatico, epatiti o epatopatie alcoliche, l'aumento è in genere modesto, sotto le tre volte l'ULN.
+
+M: Nel terzo trimestre di gravidanza aumenta l'isoforma placentare. Per questo la ALP totale è poco utile per diagnosticare la colestasi gravidica, una condizione insidiosa, spesso diagnosticata tardi, che può causare danni fetali. Si preferisce il dosaggio ultrasensibile di specifici acidi biliari con spettrometria di massa.
+L: I valori?
+M: Donne da trentatré a novantotto unità per litro, con un aumento progressivo in menopausa. Uomini da quarantatré a centoquindici. Cambiano con l'età, perché durante la crescita l'attività enzimatica segue lo sviluppo osseo.
+
+M: Rispondi: perché la ALP aumenta nella colestasi, quando è prognostica e perché in gravidanza non serve a diagnosticare la colestasi.
+M: Controllo. Nella colestasi aumenta la sintesi epatica e l'enzima viene scalzato dalla membrana. Nella cirrosi biliare primitiva oltre due volte l'ULN è prognosi infausta. In gravidanza sale la quota placentare.
+
+M: La gamma-glutamil transferasi è un enzima microsomiale: trasferisce il gruppo gamma-glutamile dall'estremità carbossi-terminale dei peptidi ad altri composti, come aminoacidi o dipeptidi. È presente nel tubulo prossimale renale, nel fegato, nel pancreas e nell'intestino.
+L: A cosa serve?
+M: La funzione principale, non del tutto chiarita, è legata alla formazione e al mantenimento del glutatione ridotto, un importante antiossidante che controlla lo stress ossidativo.
+L: Se la concentrazione maggiore è nel rene, perché è un enzima epatico?
+M: Perché la quota misurabile nel plasma è principalmente di origine epatica. Nel fegato sta nel citoplasma, nel reticolo endoplasmatico liscio e soprattutto nel polo biliare degli epatociti.
+
+M: È un indicatore di malattia epatobiliare molto sensibile ma totalmente aspecifico: segnala una sofferenza epatica senza chiarirne l'origine, meccanica, infettiva o tossica. Nell'epatopatia alcolica è il marcatore classico dell'abuso cronico di etanolo. Nell'ostruzione biliare aumenta notevolmente, come la ALP, sia nelle ostruzioni intraepatiche sia extraepatiche. Nelle neoplasie epatiche primitive o nelle metastasi aumenta in modo marcato.
+L: Altre cause?
+M: Aumenti modesti nelle epatiti infettive, nelle pancreatiti, nell'obesità e in oltre il cinquanta per cento delle NAFLD. Con i farmaci: gli anticonvulsivanti, come fenitoina e fenobarbital, possono indurre aumenti.
+L: Valori di riferimento?
+M: Donne sotto quaranta unità per litro, uomini sotto sessantotto. Nei neonati sono fisiologicamente più elevati.
+
+M: Il professore fa una digressione. Ci sono studi secondo cui un consumo modesto di etanolo può avere effetti benefici sul tono vascolare e sulla funzione endoteliale, ma comporta comunque un carico metabolico per il fegato.
+L: E in Italia?
+M: Il problema è spesso sottovalutato per il consumo sociale. Esiste la falsa percezione che l'alcolismo sia prerogativa dei Paesi anglosassoni o scandinavi, con il binge drinking del fine settimana. Ma Italia, Spagna e Francia registrano tra i più alti consumi pro capite di etanolo anidro, cioè alcol etilico puro, al novantanove virgola cinque, cento per cento, senza acqua, anche con meno superalcolici.
+L: Come si manifesta?
+M: Molti italiani bevono grandi quantità frazionate durante la giornata, iniziando al mattino e superando a fine giornata il litro, litro e mezzo di vino, senza apparire ubriachi e senza piena consapevolezza. Per questo l'anamnesi deve usare domande mirate e intelligenti per capire il consumo reale.
+
+M: Prima: fosfatasi alcalina, struttura, localizzazione e quando aumenta. Seconda: gamma-GT, funzione e significato clinico. Terza: perché ALP e gamma-GT si alzano nella colestasi mentre le transaminasi no.

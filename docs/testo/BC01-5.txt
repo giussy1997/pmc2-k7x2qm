@@ -1,0 +1,42 @@
+EPISODIO BC01-5
+TITOLO Biochimica clinica 1 (5/7): enzimi ossei, creatinchinasi e lattato deidrogenasi
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 20/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC01-enzimologia-clinica-e-introduzione-allit.pdf, pagine 13-15 del file (tabella riassuntiva dei valori di riferimento)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Gli enzimi ossei sono legati all'attività degli osteoblasti o degli osteoclasti. Il primo è la fosfatasi alcalina ossea, che viene rilasciata dagli osteoblasti e aumenta nelle patologie ad alto turnover osseo, in cui l'attività osteoblastica è compensatoriamente aumentata: morbo di Paget, cioè l'osteite deformante, rachitismo e carenza di vitamina D.
+L: E l'altro?
+M: La fosfatasi acida tartrato-resistente, la TRAP, che è di origine osteoclastica ed è localizzata nei lisosomi. Se aumenta nel siero riflette più attività degli osteoclasti: è un marcatore di riassorbimento osseo o di osteolisi.
+L: C'è un legame con il rene?
+M: Sì, tra il metabolismo della matrice minerale dell'osso e la funzione renale, mediato dal paratormone, il PTH. Le linee guida internazionali KDIGO raccomandano di monitorare regolarmente PTH, calcio e fosfatasi alcalina in tutti i pazienti con un iniziale calo della funzione renale, cioè della filtrazione glomerulare.
+L: Malattie ossee comuni?
+M: L'osteoporosi, diffusa soprattutto nelle donne in post-menopausa, con marcatori diagnostici limitati ma di rilievo in una popolazione sempre più anziana. E l'osteopenia, una riduzione della densità ossea. Studi recenti mostrano che l'osso non è solo sostegno: ha un ruolo metabolico cruciale e interagisce strettamente con il muscolo.
+
+M: La creatinchinasi, CK o CPK, è l'enzima cardine del metabolismo energetico muscolare: catalizza la fosforilazione reversibile della creatina in fosfocreatina, che accumula fosfati ad alta energia da trasferire all'ADP per rigenerare rapidamente ATP durante la contrazione.
+L: Come è fatta?
+M: È un dimero di due subunità, M di muscle e B di brain. Si generano tre isoforme. CK-MM, quasi esclusivamente nel muscolo scheletrico. CK-MB, nel cuore, dove è circa il venti per cento della CK totale. CK-BB, solo nel cervello.
+
+M: In passato si misurava la CK-MB come marcatore di danno miocardico. Prima con metodi enzimatici che inibivano la subunità M per stimare indirettamente la quota B cardiaca, ma con limitata specificità. Poi con metodi immunologici basati su anticorpi diretti contro la CK-MB, molto più accurati perché misuravano la quantità e non solo l'attività.
+L: E oggi?
+M: Oggi il dosaggio delle troponine ha quasi completamente sostituito la CK-MB nella diagnosi di danno miocardico, per sensibilità e specificità superiori.
+
+M: La CK totale resta fondamentale nel sospetto di patologie muscolari. Nelle miopatie, nelle miositi infiammatorie e polimiositi, nei traumi e nella rabdomiolisi, la distruzione estesa delle fibre libera enormi quantità di CK, con livelli fino a centinaia di volte sopra la norma.
+L: Altre cause di aumento?
+M: Sforzi fisici intensi, insufficienza renale cronica o acuta, per alterazione del metabolismo muscolare e ridotta eliminazione renale, e farmaci come statine, fibrati e alcuni antiretrovirali.
+L: Nei sani?
+M: Eventuali aumenti della CK totale sono legati solo alla frazione CK-MM. I livelli tendono a ridursi con l'età per la perdita di massa muscolare. Valori nella popolazione caucasica: uomini da quarantasei a centosettantuno unità per litro, donne da trentaquattro a centoquarantacinque.
+
+M: Rispondi: cosa indica TRAP rispetto alla ALP ossea, e perché oggi la CK-MB non si usa più per l'infarto.
+M: Controllo. La ALP ossea indica attività osteoblastica, la TRAP osteoclastica, quindi riassorbimento. La CK-MB è stata sostituita dalle troponine, più sensibili e specifiche.
+
+M: La LDH è un enzima ubiquitario che catalizza la conversione reversibile del lattato in piruvato. È lo snodo tra la glicolisi anaerobia e il ciclo di Krebs e produce una piccola quota di energia cellulare: i globuli rossi, privi di mitocondri, dipendono esclusivamente dalla LDH per produrre ATP.
+L: Come è fatta?
+M: È un tetramero formato da combinazioni di subunità H, heart, e M, muscle, con cinque isoenzimi da LDH uno a LDH cinque. LDH uno e due sono espressi soprattutto nel miocardio e nei globuli rossi; LDH tre, quattro e cinque in fegato, muscolo e cervello. I due omotetrameri principali: LDH uno, quattro subunità H, tipica di cuore, globuli rossi e cellule germinali, aumenta nelle anemie emolitiche e nell'infarto. LDH cinque, quattro subunità M, soprattutto fegato e muscolo scheletrico, aumenta nelle patologie muscolari.
+
+M: Oggi gli isoenzimi non si isolano più nella pratica corrente, ma la LDH totale resta uno dei marcatori più sensibili di danno cellulare. Essendo però totalmente aspecifica, il suo uso clinico principale è in ematologia e oncologia.
+L: In quali casi aumenta?
+M: Nelle anemie emolitiche, dove si usa insieme all'aptoglobina. Nelle anemie megaloblastiche, da carenza di acido folico o vitamina B dodici: con la terapia vitaminica la LDH cala rapidamente fino a normalizzarsi. Nelle malattie linfoproliferative, leucemie, linfoma di Hodgkin e linfomi non-Hodgkin, dosata insieme all'emocromo. Nelle neoplasie solide e nelle metastasi diffuse. Nelle lesioni muscolari ed epatiche. E nella pancreatite, con incrementi significativi negli episodi acuti. Valori di riferimento: da centoventicinque a duecentoventi unità per litro.
+
+M: Prima: struttura e isoforme della creatinchinasi e uso clinico oggi. Seconda: struttura e isoenzimi della LDH e quando aumenta. Terza: enzimi ossei e loro significato.

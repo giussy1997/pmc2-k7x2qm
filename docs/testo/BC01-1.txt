@@ -1,0 +1,60 @@
+EPISODIO BC01-1
+TITOLO Biochimica clinica 1 (1/7): esame, ruolo del laboratorio, principi di enzimologia clinica
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 20/05/2026
+DURATA_STIMATA 8-9 minuti
+PDF_ORIGINALE BC01-enzimologia-clinica-e-introduzione-allit.pdf, pagine 1-5 del file (grafico dei marcatori precoce, intermedio e tardivo)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Cominciamo con Biochimica clinica. Il corso fa parte del corso integrato di PMC2 e si articola in sei lezioni complessive.
+L: E all'esame come funziona?
+M: L'esame finale è un colloquio orale con i docenti di tutti e quattro i moduli presenti insieme. Per la parte di Biochimica clinica la valutazione si basa su tre domande specifiche, focalizzate esclusivamente sul materiale didattico fornito. E un'avvertenza, dalla sbobina dell'anno scorso: generalmente una delle tre domande riguarda un enzima.
+L: Quindi gli enzimi vanno saputi bene.
+M: Sì. Sulla frequenza: c'è il foglio firme, ma il professore la considera una scelta libera dello studente e la firma non ha alcuna influenza sulla valutazione finale.
+L: Qualcosa sul laboratorio del professor Leoni?
+M: È il centro di riferimento territoriale della Brianza per la tossicologia, anche a valenza medico-legale. Fa ricerca con progetti finanziati di metabolomica e lipidomica applicate all'invecchiamento e alla degenerazione cellulare: malattie neurodegenerative come Alzheimer e Parkinson e patologie neuromuscolari. Il professore è disponibile ad accogliere in reparto chi vuole fare una tesi sperimentale su questi temi.
+
+M: Il concetto cardine della premessa è che la medicina di laboratorio è uno strumento imprescindibile per qualsiasi medico, qualunque specializzazione scelga.
+L: Ci sono numeri da ricordare?
+M: Le indagini di patologia clinica costituiscono l'ottanta per cento dell'intera diagnostica di laboratorio e muovono volumi di lavoro tre o quattro volte superiori a quelli di tutti gli altri laboratori messi insieme. In Brianza l'attività ambulatoriale di patologia clinica assorbe circa il venticinque per cento del flusso regionale chiamato 28 SAN, relativo ai rimborsi delle prestazioni dei livelli essenziali di assistenza, richieste con impegnativa dematerializzata.
+L: Cos'è il 28 SAN?
+M: Una nota della sbobina lo spiega: è il flusso informativo regionale che rendiconta le prestazioni di assistenza specialistica ambulatoriale di ospedali pubblici e centri privati accreditati.
+L: E l'esempio del professore?
+M: L'emocromo: costa meno di un euro da produrre e dà una quantità di informazioni sullo stato ematologico che nessun esame strumentale eguaglia. Gli esami di laboratorio sono un presidio semplice, economico e ad altissimo rendimento informativo. L'obiettivo delle lezioni è insegnare il significato clinico dei test, ma anche come e perché richiederli e come interpretarne i limiti.
+
+M: L'enzimologia clinica analizza e dosa l'attività di particolari enzimi quando si trovano fuori dal loro ambiente cellulare e si riversano nei liquidi biologici. Di solito si usa il siero, cioè la parte liquida del sangue dopo la coagulazione, ma si può usare anche l'urina o altri fluidi.
+L: Come si misura?
+M: Con la spettrofotometria, che monitora la velocità della reazione chimica, non conta le molecole di enzima. Si misura la velocità con cui scompare il substrato di partenza, oppure la velocità con cui si accumula il prodotto finale.
+
+M: Questa è una distinzione cruciale per l'esame. I test enzimatici classici misurano l'attività dell'enzima, espressa in unità per litro. Dice quanto l'enzima è attivo dal punto di vista catalitico, non quanta proteina c'è.
+L: E gli altri?
+M: I test immunometrici misurano la quantità, cioè la massa. Usano anticorpi per pesare la proteina, in quantità per unità di volume o in concentrazione molare, a prescindere dal fatto che l'enzima funzioni. Esempi: la proteina C reattiva e i vecchi dosaggi di massa, come la CK-MB.
+
+M: In condizioni normali gli enzimi lavorano racchiusi nei compartimenti cellulari. Trovarli nel sangue ad alti livelli è quasi sempre l'effetto di un danno cellulare o tissutale.
+L: Cosa succede alla cellula?
+M: Con un insulto ischemico, infiammatorio o tossico la membrana perde continuità e capacità di regolare gli scambi. La cellula di fatto si rompe e gli enzimi vengono liberati in circolo, diventando indicatori di lesione. Possono anche essere misurati dentro un tessuto, per identificare anomalie o assenza di un enzima che può essere alla base di una malattia.
+L: Qual è il problema?
+M: La specificità d'organo. Un marcatore ideale sarebbe espresso in un solo tessuto, così se sale sai subito quale organo è malato. Nella pratica la maggior parte degli enzimi è ubiquitaria o condivisa: AST e ALT, per esempio, sono presenti sia nel fegato sia nei muscoli, quindi un aumento isolato è spesso aspecifico.
+
+M: Due strategie. La prima: marcatori unici d'organo, e l'esempio lampante è la lipasi, pressoché specifica del pancreas. Un suo picco indica in modo quasi inequivocabile un danno infiammatorio acuto della ghiandola e permette di diagnosticare con accuratezza la pancreatite acuta.
+L: La seconda?
+M: Lo studio delle isoforme, o isoenzimi: molti enzimi non specifici esistono in varianti molecolari diverse a seconda del tessuto. Con tecniche avanzate si distinguono e si identifica il tessuto d'origine.
+L: Perché l'aumento nel plasma è un indicatore sensibile?
+M: Per due motivi. Primo, il gradiente: le concentrazioni intracellulari degli enzimi sono da mille a centomila volte superiori a quelle dei fluidi extracellulari. Secondo, l'elevata sensibilità analitica: i sistemi riescono a rilevare quantità infinitesimali di proteina misurando l'effetto amplificato della sua attività catalitica.
+
+M: Fermati e rispondi: differenza tra attività e massa, perché gli enzimi sono marcatori di danno, e due strategie per superare la scarsa specificità.
+M: Controllo. Attività misurata in unità per litro, massa con anticorpi. Gli enzimi salgono nel sangue perché la cellula si rompe. Strategie: marcatori unici d'organo come la lipasi, e isoforme.
+
+M: Ogni biomarcatore di lesione acuta ha una cinetica temporale. La finestra diagnostica è l'intervallo dopo un episodio acuto in cui le concentrazioni plasmatiche sono aumentate, dimostrando la lesione. Dopo l'insulto c'è una fase di immissione rapida, un picco massimo, poi una discesa progressiva per clearance.
+L: Come si classificano?
+M: In tre categorie. Marcatore precoce: entra subito nel sangue, picco in poche ore, sotto le dieci-dodici ore, ed è fondamentale in urgenza, al Pronto Soccorso. Intermedio: picco a circa ventiquattro ore, utile per confermare e monitorare l'evoluzione acuta. Tardivo: viene rilasciato o eliminato lentamente, picco dai due giorni in avanti, essenziale per la diagnosi retrospettiva, quando il paziente arriva giorni dopo.
+L: Che conseguenza ha sull'interpretazione?
+M: Un valore normale di un marcatore precoce dosato dopo tre giorni non esclude il danno: significa solo che la finestra è passata e l'enzima è già stato smaltito.
+
+M: Le curve di clearance, per esempio di troponine o CK-MB di massa dopo infarto, hanno un profilo tipico. Ma ci sono situazioni che lo alterano. Dopo riperfusione, per esempio un'angioplastica, si può avere un picco in più per il washout, cioè il lavaggio, del tessuto ischemico che immette in circolo i marcatori residui.
+L: E se la curva risale?
+M: Se dopo una parziale discesa la curva ricomincia bruscamente a salire, il dato depone per un nuovo insulto: un re-infarto che si sovrappone al primo.
+L: Qualcosa di storico?
+M: Dalla sbobina dell'anno scorso: fino agli anni novanta la diagnosi di infarto si basava sugli enzimi cardiaci, transaminasi, CK, CK-MB e LDH. L'LDH è poco specifica ma tardiva, le transaminasi sono intermedie. Con le troponine tutto è cambiato: troponina T e troponina I sono i principali marcatori di danno miocardico. La T ha un metodo prodotto da un solo produttore; la I ha molti più metodi.
+
+M: Prima: differenza tra attività enzimatica e massa. Seconda: perché la specificità d'organo è un problema e come si supera. Terza: cos'è la finestra diagnostica e come si classificano i marcatori.

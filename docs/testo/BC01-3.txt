@@ -1,0 +1,56 @@
+EPISODIO BC01-3
+TITOLO Biochimica clinica 1 (3/7): transaminasi ALT e AST, e gli errori del laboratorio
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 20/05/2026
+DURATA_STIMATA 10 minuti
+PDF_ORIGINALE BC01-enzimologia-clinica-e-introduzione-allit.pdf, pagine 8-11 del file
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: ALT, AST, ALP e gamma-GT si chiamano comunemente enzimi epatici, ma il professore insiste: non sono marcatori di funzionalità epatica. Non misurano la capacità di sintesi proteica del fegato né la sua funzione di smaltimento. Sono esclusivamente marcatori di danno: dicono che qualcosa sta danneggiando le cellule epatiche, non quanto il fegato funziona.
+L: Come si dividono i meccanismi di danno?
+M: Danno epatocellulare, con aumento delle transaminasi ALT e AST. Colestasi, con aumento di ALP e gamma-GT. E la sofferenza di tipo tossico da farmaci o molecole simili, come l'etanolo, in cui sale soprattutto la gamma-GT.
+
+M: Le transaminasi catalizzano la conversione degli aminoacidi in chetoacidi trasferendo il gruppo amminico. L'AST è presente in cuore, fegato, muscolo scheletrico e rene. L'ALT è presente principalmente nel fegato e, in quantità minori, in rene e cuore.
+L: Con quale conseguenza?
+M: L'ALT è l'enzima più epato-specifico: aumenti significativi si vedono raramente fuori dalle malattie del parenchima epatico. L'AST può salire anche in patologie muscolari, cardiache e renali. Perciò è appropriato usare l'ALT come esame di primo livello e chiedere l'AST solo come test riflesso quando l'ALT è alterata, calcolando anche il rapporto AST su ALT, che dà informazioni diagnostiche e prognostiche in più.
+L: I valori di riferimento?
+M: AST sotto trentaquattro unità per litro, uguale nei due sessi. ALT sotto cinquantanove nei maschi e sotto quarantuno nelle femmine. Nota pediatrica: l'ALT non cambia con l'età nell'infanzia, mentre l'AST nei neonati e nei bambini sotto i tre anni è circa il doppio dell'adulto e si normalizza con la pubertà.
+
+M: Nelle epatopatie con danno cellulare acuto salgono entrambe, con alcune caratteristiche. L'aumento precede la comparsa dell'ittero, quindi sono un marcatore precoce. I valori possono superare cento volte il limite superiore di riferimento, l'LSR, anche se sono più frequenti aumenti da dieci a quaranta volte.
+L: C'è un valore decisionale?
+M: Sì, sette volte l'LSR, con sensibilità e specificità superiori al novantacinque per cento. Esempio: se l'LSR dell'ALT è cinquanta unità per litro, il valore decisionale è trecentocinquanta. Nell'epatite virale acuta il picco è tra il settimo e il dodicesimo giorno dall'esordio e la normalizzazione avviene in circa tre-quattro settimane se non ci sono complicanze.
+L: Il picco dice qualcosa sulla prognosi?
+M: Nulla: un paziente può guarire completamente con valori altissimi o non guarire con valori moderati. Nelle fasi più gravi le concentrazioni possono perfino diminuire per la perdita massiva di epatociti funzionanti.
+
+M: Se l'ALT resta alta oltre sei mesi da un episodio acuto, è criterio di cronicizzazione. Nell'epatite cronica le transaminasi superano raramente sette volte l'LSR, e stanno tipicamente tra cento e duecento. Nell'epatite C cronica l'ALT può essere persistentemente normale nel quindici-cinquanta per cento dei pazienti, e serve un monitoraggio periodico.
+L: Il rapporto AST su ALT?
+M: Nella maggior parte delle epatopatie l'ALT supera l'AST. Le eccezioni in cui l'AST supera l'ALT, secondo la sbobina, sono epatite alcolica, cirrosi, neoplasie epatiche ed epatiti virali. Un rapporto maggiore o uguale a uno ha un valore predittivo positivo di circa il novanta per cento per fibrosi avanzata nelle malattie croniche del fegato, e la sua entità può riflettere il grado di fibrosi.
+L: Perché?
+M: Perché la fibrosi riduce la produzione di ALT nel fegato danneggiato e riduce la clearance dell'AST.
+
+M: Rispondi: perché l'ALT si usa come primo livello, qual è il valore decisionale nell'epatite acuta e cosa significa un rapporto AST su ALT maggiore di uno.
+M: Controllo. L'ALT è più epato-specifica. Il valore decisionale è sette volte l'LSR. Un rapporto maggiore o uguale a uno suggerisce fibrosi avanzata.
+
+M: Dopo le epatiti virali e alcoliche, la NAFLD, la steatosi epatica non alcolica, è la causa più comune di aumento delle transaminasi. Va dalla semplice steatosi alla steatoepatite non alcolica, la NASH, fino a fibrosi e cirrosi. È una manifestazione epatica della sindrome metabolica: l'aumento si associa a BMI elevato, ipertrigliceridemia, iperinsulinemia a digiuno e HDL ridotto.
+L: Nella cirrosi?
+M: Nell'epatite cronica cirrotica le transaminasi oscillano da valori vicini alla norma fino a quattro-cinque volte l'LSR, con rapporto AST su ALT tipicamente maggiore di uno. Nel carcinoma epatico, primitivo o metastatico, si vedono aumenti di due-cinque volte di entrambe, con AST maggiore di ALT. Ma nelle fasi iniziali di infiltrazione maligna possono essere normali: la normalità delle transaminasi non esclude una lesione infiltrante del fegato.
+
+M: Cause extraepatiche di aumento: i farmaci, come FANS, antibiotici, antiepilettici, statine, oppiacei e fitoterapici, con aumento modesto di ALT o AST. Distrofia muscolare e dermatomiosite, con AST fino a otto volte l'LSR. E la macro-AST.
+L: Cos'è la macro-AST?
+M: Una condizione benigna in cui l'AST è persistentemente elevata in una persona asintomatica, con ALT normale e nessuna malattia d'organo, dovuta a ridotta clearance di un immunocomplesso AST-IgG.
+L: E se le transaminasi restano alte senza causa?
+M: Se i marcatori virali sono negativi e l'anamnesi per alcol e farmaci è negativa, vanno escluse le cause meno comuni: emocromatosi, malattia di Wilson, epatiti autoimmuni, cirrosi biliare primitiva, colangite sclerosante, celiachia e deficit di alfa uno antitripsina.
+
+M: In ospedale c'è una leggenda: quando i risultati non tornano, la colpa è del laboratorio. Il professore la smonta. L'errore del laboratorio esiste, ma nella stragrande maggioranza dei casi è un errore della fase preanalitica, tutto ciò che avviene prima che il campione arrivi alla porta del laboratorio.
+L: Un esempio?
+M: Se il campione di Mario Bianchi arriva con l'etichetta di Giovanni Rossi, il laboratorio lo processa come Giovanni Rossi: dall'interno non c'è modo di verificarlo. La regola sulla responsabilità: la giurisdizione del laboratorio inizia quando il campione è accettato e il codice a barre è letto e termina quando il referto è emesso. Tutto ciò che sta prima e dopo è responsabilità clinica.
+L: E la precisione analitica?
+M: Elevatissima. Il coefficiente di variazione per l'emoglobina è dello zero virgola cinque per cento: con un valore di novanta, i risultati ripetuti oscillano tra ottantanove e novantuno. Se un paziente che si aspettava un'emoglobina di centotrenta risulta ottanta, le spiegazioni più probabili sono due: ha perso sangue oppure è stato prelevato il paziente sbagliato. Non è un errore del laboratorio.
+
+M: Altro esempio del professore: le troponine in Pronto Soccorso. Si parla spesso di troponiniti: il paziente ha una troponina sopra il novantesimo percentile ma l'ECG è normale e si svaluta il dato di laboratorio.
+L: Perché è sbagliato?
+M: Perché la definizione internazionale di infarto del miocardio si basa sul dosaggio delle troponine, non sull'ECG. Una troponina elevata, in assenza di cause alternative come insufficienza renale, tamponamento cardiaco o dissezione aortica, indica una sofferenza miocardica. Punto. Controllare un marcatore gold standard con l'ECG, che per definizione non mostra alterazioni nel cinquanta per cento degli infarti, per esempio gli NSTEMI senza sopraslivellamento, è metodologicamente incoerente.
+L: E la precisione?
+M: Al novantesimo percentile l'errore accettato è inferiore al dieci per cento: se il risultato non torna, il clinico deve chiedersi perché, non dare la colpa al laboratorio.
+
+M: Prima: transaminasi, localizzazione, valori di riferimento e perché l'ALT è il test di primo livello. Seconda: transaminasi nell'epatite acuta e cronica, valore decisionale, picco e prognosi. Terza: rapporto AST su ALT e cause extraepatiche di aumento.

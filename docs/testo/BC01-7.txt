@@ -1,0 +1,40 @@
+EPISODIO BC01-7
+TITOLO Biochimica clinica 1 (7/7): metabolismo della bilirubina, tipi di ittero, sindromi congenite
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 20/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC01-enzimologia-clinica-e-introduzione-allit.pdf, pagine 18-20 del file (schema del metabolismo della bilirubina e tabella dei tre tipi di ittero)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Con ittero si intende la colorazione giallastra di cute, mucose e sclere, dove compare precocemente, causata dall'accumulo di bilirubina nei tessuti.
+L: Quanta bilirubina produciamo?
+M: Un adulto ne produce circa duecentocinquanta-quattrocento milligrammi al giorno. Il settanta per cento deriva dal catabolismo dell'emoglobina dei globuli rossi senescenti, distrutti in milza o fegato: è la quota emocateretica. Il trenta per cento deriva dall'eritropoiesi inefficace nel midollo osseo: la quota eritropoietica.
+
+M: Primo passaggio: l'emoglobina, per azione dell'eme-ossigenasi, perde l'atomo di ferro dal gruppo eme e diventa biliverdina. Secondo: la biliverdina reduttasi converte la biliverdina in bilirubina indiretta, o non coniugata.
+L: Com'è la bilirubina indiretta?
+M: Liposolubile. Circola nel sangue legata a proteine vettrici, soprattutto l'albumina e le lipoproteine ad alta densità, le HDL. Essendo liposolubile, la forma libera attraversa le membrane biologiche ed è responsabile degli effetti tossici sistemici.
+L: E nel fegato?
+M: Terzo: arriva al fegato, viene captata e portata nel citoplasma da trasportatori specifici: difetti genetici di questi trasportatori causano iperbilirubinemia. Poi, perché non torni nel sangue, viene legata dall'enzima citosolico glutatione S-transferasi, che la porta al reticolo endoplasmatico liscio. Quarto: lì l'enzima UGT uno A uno, uridindifosfato-glucuroniltransferasi, la coniuga con acido glucuronico e la trasforma in bilirubina diretta, o coniugata, idrosolubile. Quinto: la bilirubina coniugata è escreta nella bile, convertita in stercobilinogeno e urobilinogeno ed eliminata con feci e urine.
+
+M: Bilirubina totale normale sotto un milligrammo per decilitro. Di questa, l'indiretta, non coniugata, sotto zero virgola otto, e la diretta, coniugata, sotto zero virgola tre. Sub-ittero: bilirubina totale tra due e tre milligrammi per decilitro. Ittero manifesto: sopra tre.
+L: Mi ricordi l'ordine di grandezza?
+M: Normale sotto uno, sub-ittero due-tre, ittero manifesto sopra tre.
+
+M: Rispondi: perché la bilirubina indiretta è tossica e cosa fa l'UGT uno A uno.
+M: Controllo. L'indiretta è liposolubile, attraversa le membrane. L'UGT uno A uno la coniuga con acido glucuronico e la rende idrosolubile.
+
+M: Ittero pre-epatico: eccessiva distruzione di globuli rossi, per emolisi intravascolare o extravascolare, con più produzione di bilirubina di quanta il fegato riesca a coniugare. Prevale la bilirubina indiretta. Cause tipiche: anemie emolitiche ed ematomi massivi.
+L: Epatocellulare?
+M: Danno primitivo al parenchima epatico, con compromissione di captazione, coniugazione ed escrezione. L'aumento è misto, indiretta e diretta. Cause tipiche: epatiti, epatopatie tossiche o infettive.
+L: Post-epatico?
+M: Un ostacolo meccanico al deflusso della bile nelle vie biliari, cioè colestasi. Prevale la bilirubina diretta. Cause: calcolosi del coledoco e tumore della testa del pancreas.
+
+M: Alcuni difetti genetici alterano il metabolismo della bilirubina: la sindrome di Gilbert e la sindrome di Crigler-Najjar, entrambe con mutazioni dell'enzima UGT uno A uno. Sono la principale causa degli itteri congeniti non emolitici.
+L: Parto da Gilbert.
+M: È comune, a trasmissione autosomica dominante, per un'alterazione del gene che codifica UGT uno A uno. Ha un duplice difetto: riduzione parziale dell'attività dell'enzima e difetto nella captazione epatica della bilirubina. Il fegato è istologicamente indenne. Si vedono modesti aumenti isolati di bilirubina non coniugata, in genere sotto tre milligrammi per decilitro. È benigna, ma stress, digiuno o febbre possono peggiorare temporaneamente l'ittero. Il fenobarbital induce l'enzima e riduce nettamente la bilirubina.
+L: Crigler-Najjar?
+M: Rara, autosomica recessiva, di due tipi. Il tipo uno: difetto severo, assenza totale di attività dell'UGT uno A uno, bilirubina non coniugata oltre venti milligrammi per decilitro, rischio elevatissimo di kernittero, cioè deposito di bilirubina nei nuclei della base con danni neurologici e neuromotori gravi e irreversibili, soprattutto nel neonato. Non risponde al fenobarbital.
+L: E il tipo due?
+M: È la sindrome di Arias: difetto parziale, bilirubina non coniugata intermedia, di solito tra sei e venti, rischio raro di kernittero, in generale forma benigna. La trattazione degli itteri continua nella prossima lezione.
+
+M: Prima: metabolismo della bilirubina, passaggi e valori di riferimento. Seconda: i tre tipi di ittero e il profilo della bilirubina in ciascuno. Terza: confronto tra sindrome di Gilbert e Crigler-Najjar.
