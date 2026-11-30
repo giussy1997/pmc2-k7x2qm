@@ -1,0 +1,36 @@
+EPISODIO BC03-3
+TITOLO Biochimica clinica 3 (3/5): biomarcatori di alcolismo e codice della strada
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 27/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC03-indagini-laboratoristiche-delle-epatopat.pdf, pagine 10-13 del file (grafico delle finestre diagnostiche e tabella riassuntiva)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: I biomarcatori di alcolismo sono diversi: alcuni specifici, altri legati all'effetto dell'etanolo, come transaminasi, gamma-GT o MCV. La cosa più importante è la finestra temporale, che distingue l'uso dall'abuso. In base al quesito clinico bisogna sapere quale esame richiedere, così da distinguere un'intossicazione acuta da un consumo cronico.
+L: Quali sono le finestre?
+M: L'etanolo ematico dice il consumo di qualche ora. L'etanolo urinario, circa ventiquattro ore. L'etilglucuronide urinario, EtG, un consumo moderato-elevato nelle ultime quarantotto-settantadue ore, e resta alto anche dopo settantadue ore in un forte bevitore. La transferrina carboidrato-carente, CDT, nell'ordine di alcune settimane, circa dieci-venti giorni. L'etilglucuronide nel capello arriva a tre-quattro mesi.
+
+M: L'etanolo ematico ha un picco tra trenta e sessanta minuti, poi scende e sparisce in poche ore. Un soggetto può quindi non risultare positivo in un dato momento anche se è un abusatore cronico. Lo stesso vale per cocaina, morfina, cannabis e le altre sostanze: il sangue non dà una dimostrazione storicizzata, a differenza di urine o capello.
+L: Cosa c'entra il codice della strada?
+M: Il rilievo di etanolo ematico e di principi attivi di sostanze d'abuso è negli articoli centottantasei e centottantasette. Anche il rifiuto di sottoporsi al test è considerato un reato grave, equiparato alle violazioni più severe.
+L: Dettagli sulla riforma?
+M: Nel duemilaventiquattro, con la riforma, si era creata una dicotomia: per l'alcol bisognava documentare lo stato di ebrezza al momento della guida, mentre per gli stupefacenti la positività al test comportava l'immediato ritiro della patente, anche se non riguarda specificamente il momento della guida. Per questo ci sono stati molti ricorsi in Cassazione che hanno portato alla modifica del decreto. Il professore ribadisce che il guidatore è responsabile delle proprie azioni e non deve guidare sotto abuso o intossicazione.
+
+M: L'etanolo si metabolizza lentamente e permane circa ventiquattro ore nelle urine. I livelli urinari sono molto più alti di quelli plasmatici per un fenomeno di concentrazione. L'alcol nelle urine si chiama alcoluria, serve soprattutto dal punto di vista clinico e può essere rilevata fino a una o due ore in più rispetto al sangue, perché l'urina resta per un po' nella vescica. Un'alcoluria molto alta può indicare abuso alcolico.
+
+M: L'etilglucuronide è un metabolita dell'etanolo che si forma per reazione con l'acido glucuronico attivato, l'UDPGA, mediata dalla UDP glucuroniltransferasi. È presente nei biofluidi, nei tessuti e nei capelli. Nelle urine indica un abuso moderato, con finestra di ventiquattro, quarantotto, settantadue ore.
+L: E nel capello?
+M: Si usa molto nei pazienti in disintossicazione, nella famosa idoneità per la patente. Il test del capello permette di misurare il consumo moderato-alto e monitorarlo per tre-quattro mesi, considerando che il capello cresce circa un centimetro al mese. Nel capello l'EtG è molto stabile e insieme all'etilsolfato, EtS, dà l'indice del consumo degli ultimi tre mesi.
+L: Se il paziente non ha capelli?
+M: Non è escluso dal test: si può usare il pelo pubico. Se il paziente è completamente glabro, il medico può refertare che il campione non è prelevabile, e la commissione patente lo considera come una positività.
+
+M: Rispondi: quale marcatore copre le ultime settimane, quale gli ultimi tre mesi e quale solo le ultime ore.
+M: Controllo. CDT, qualche settimana. EtG nel capello, tre-quattro mesi. Etanolo ematico, poche ore.
+
+M: La transferrina carboidrato-carente è una glicoproteina con una singola catena peptidica legata a due catene di carboidrati ramificate che terminano con acido sialico. La transferrina trasporta il ferro nel plasma e ne regola la biodisponibilità. Esistono sei forme secondo il numero di acidi sialici: asialo, mono, di, tri, tetra e penta-sialotransferrina.
+L: Cosa cambia nell'alcolista?
+M: Nell'abuso cronico, circa sessanta grammi al giorno per almeno sette giorni, aumentano le isoforme con non più di due residui di acido sialico. Si dosa con HPLC o con elettroforesi capillare, e il professore dice che a Desio si fa questa metodica.
+L: Quale è meglio?
+M: Rispetto alla CDT, l'EtG nel capello ha una finestra molto più lunga e non risente di varianti genetiche o carenza di ferro, per cui sta sostituendo la CDT. Nel laboratorio del professore fanno circa lo stesso numero di EtG nel capello e di CDT, mentre l'EtG nelle urine si fa ancora più spesso.
+
+M: Prima: finestre diagnostiche dei marcatori di alcol. Seconda: l'etilglucuronide, dove si misura e perché è usato. Terza: la CDT e i suoi limiti rispetto all'EtG.

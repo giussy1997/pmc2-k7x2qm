@@ -1,0 +1,44 @@
+EPISODIO BC04-4
+TITOLO Biochimica clinica 4 (4/7): surrene, steroidogenesi, metabolismo e regolazione
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 28/05/2026
+DURATA_STIMATA 9 minuti
+PDF_ORIGINALE BC04-indagini-laboratoristiche-delle-patolog.pdf, pagine 16-20 del file (schema della biosintesi degli steroidi e del sistema renina-angiotensina)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Il surrene è una ghiandola pari, retroperitoneale, soprarenale, parenchimatosa, divisa in corticale e midollare. La corticale è circa il novanta per cento e circonda la midollare. Ha tre zone istologiche: glomerulare, fascicolata e reticolare, ciascuna deputata alla sintesi di diversi steroidi.
+
+M: Gli steroidi surrenalici condividono la struttura del ciclopentanoperidrofenantrene, o sterano, quattro anelli, derivano dal colesterolo e hanno diciannove o ventuno atomi di carbonio. Mineralcorticoidi, C ventuno, con l'aldosterone principale. Glucocorticoidi, C ventuno, con il cortisolo principale. Androgeni, C diciannove, con il DHEA, deidroepiandrosterone, principale.
+L: Da dove parte la sintesi?
+M: Il colesterolo è captato dalle cellule della corticale tramite il recettore per le LDL, che riconosce ApoB cento e ApoE. Si trasforma nel precursore comune, il pregnenolone, e la maggior parte dei passaggi è catalizzata da enzimi della famiglia citocromo P quattrocentocinquanta.
+L: Cosa si dosa in laboratorio?
+M: Guardando lo schema si capisce perché si dosano pregnenolone, 17-idrossi-pregnenolone, 17-idrossi-progesterone, cortisolo, aldosterone, DHEA, DHEA solfato, estrone, testosterone ed estradiolo. Il professore precisa che molti ormoni si chiedono "un po' alla garibaldina" e che fare diagnosi nel sistema corticosteroideo è tutt'altro che facile.
+
+M: Dipende dalla distribuzione dei recettori per l'ACTH e degli enzimi. La zona glomerulare non ha la 17 alfa idrossilasi, quindi non sintetizza cortisolo e androgeni. Le zone fascicolata e reticolare non hanno la 18-idrossilasi, quindi non sintetizzano aldosterone. Tutte e tre possono sintetizzare desossicorticosterone, perché le fasi iniziali sono comuni.
+
+M: Quasi tutto il testosterone e il cortisolo, il novantotto per cento, circola legato a proteine. Il sessanta-sessantacinque per cento dell'aldosterone è legato a proteine aspecifiche: quindici-venti per cento globuline leganti i corticosteroidi, la CBG, e quaranta-cinquanta per cento albumina.
+L: Il testosterone?
+M: Si lega con alta affinità alla SHBG, globulina legante gli ormoni sessuali, e con bassa affinità all'albumina. Per il cortisolo la proteina con maggiore affinità è la CBG, una alfa globulina che lega fino a duecentocinquanta microgrammi per litro: oltre, la quota eccedente va in parte all'albumina e in parte aumenta la frazione libera. L'equilibrio tra steroidi e proteine influenza la frazione libera, che indica la reale azione sui tessuti.
+
+M: Rispondi: perché la zona glomerulare non produce cortisolo e quale proteina lega di più il cortisolo.
+M: Controllo. Non ha la 17 alfa idrossilasi. La CBG.
+
+M: Il cortisolo: venticinque-trenta milligrammi al giorno, con ritmo circadiano, picco al mattino e minimo di notte. Il metabolismo dipende dalla 11 beta idrossisteroido deidrogenasi, con due forme: epatica, la uno, che converte cortisone in cortisolo, e renale, la due, che fa l'inverso. Nel fegato cortisolo e cortisone sono coniugati con acido glucuronico, il novantacinque per cento, o solforico, ed escreti dal rene.
+L: L'aldosterone?
+M: Secrezione media cento-duecento microgrammi al giorno, circa il settanta per cento legato a proteine. Subisce un importante primo passaggio epatico che ne riduce la concentrazione del settantacinque per cento, poi escrezione renale, circa cinquanta-duecentocinquanta microgrammi al giorno con dieta normosodica.
+L: Gli androgeni?
+M: Secreti come DHEA e DHEA solfato, quindici-trenta milligrammi al giorno, più piccole quantità di androstenedione.
+
+M: Asse ipotalamo-ipofisi-surrene: il CRH stimola l'ACTH, che stimola il cortisolo. Il cortisolo dà feedback negativo su CRH e ACTH, quindi cortisolo e ACTH sono inversamente proporzionali. Stimoli: stress, ipoglicemia, interventi chirurgici, infiammazione, ipotensione e vasopressina.
+L: Come funziona il feedback?
+M: Rapido, tramite i recettori dei glucocorticoidi, e ritardato, con soppressione della sintesi del precursore, la pro-opiomelanocortina, POMC, che è anche precursore di MSH e di oppioidi endogeni. Il CRH esercita controllo anche sul sistema simpatico tramite il locus coeruleus, inibito dal cortisolo.
+L: Effetti del cortisolo?
+M: Contro-insulare: iperglicemia, catabolismo proteico e lipidico, lipolisi con aumento degli acidi grassi liberi, gluconeogenesi e accumulo di glicogeno epatico. Immunomodulatore: riduce citochine infiammatorie e regola la permeabilità capillare, da cui l'uso come antinfiammatori. Favorisce il riassorbimento osseo, ha azione psicomodulante nel sistema nervoso centrale e stimola molto l'appetito.
+
+M: L'aldosterone dipende dal sistema renina-angiotensina. Stimoli alla renina: ipovolemia, chemocettori della macula densa sensibili al sodio, ortostatismo e peptidi natriuretici atriali, che però la riducono. La renina, secreta dalle cellule iuxtaglomerulari attorno all'arteriola afferente, trasforma l'angiotensinogeno epatico in angiotensina uno, che l'ACE converte in angiotensina due.
+L: Effetti?
+M: L'angiotensina due è un potente vasocostrittore e stimola sintesi e rilascio di aldosterone dalla zona glomerulare; in misura minore agiscono potassio e ACTH. L'aldosterone agisce sulla trascrizione di geni per i canali del sodio: riassorbimento di sodio e acqua passiva, escrezione di potassio e idrogenioni, anche in ghiandole sudoripare, salivari e gastrointestinali. Aumentano volemia e pressione.
+L: Gli androgeni?
+M: Responsabili dei caratteri sessuali secondari nell'uomo e della virilizzazione nella donna. Quelli surrenalici sono androgeni deboli: DHEA, DHEA solfato e 11 beta idrossiandrostenedione hanno attività molto inferiore al testosterone.
+
+M: Prima: biosintesi degli ormoni surrenalici e specificità delle zone. Seconda: regolazione di cortisolo e aldosterone. Terza: proteine di trasporto e significato della frazione libera.

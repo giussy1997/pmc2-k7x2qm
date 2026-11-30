@@ -1,0 +1,40 @@
+EPISODIO BC04-7
+TITOLO Biochimica clinica 4 (7/7): midollare del surrene, feocromocitoma, incidentaloma
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 28/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC04-indagini-laboratoristiche-delle-patolog.pdf, pagine 31-35 del file (algoritmo diagnostico del feocromocitoma, incidentaloma)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: L'adrenalina è il principale prodotto della midollare ed è l'unica catecolamina sintetizzata esclusivamente nel surrene. In circolo è legata all'albumina o ad altre proteine a bassa affinità. I recettori adrenergici sono alfa uno, alfa due, beta uno, beta due e beta tre, e gli effetti dipendono dal recettore. Le catecolamine sono gli ormoni della risposta lotta o fuga.
+L: Effetti?
+M: Modulano il tono nervoso, hanno azione inotropa e cronotropa positiva, stimolano la glicogenolisi epatica, aumentano la lipolisi periferica, rallentano la motilità intestinale e possono causare contrazione o rilassamento dell'utero.
+
+M: Adrenalina e noradrenalina sono metabolizzate dalle monoammino ossidasi, MAO, e dalla catecol-O-metiltransferasi, COMT. Si formano metanefrine, normetanefrina e acido vanilmandelico, quindi il dosaggio di acido vanilmandelico, metanefrina e normetanefrina valuta la produzione complessiva di catecolamine. La dopamina è metabolizzata da COMT e MAO, e porta all'acido omovanillico, il suo principale catabolita.
+
+M: Tumori neuroendocrini relativamente rari. Circa l'ottantacinque per cento origina dalla midollare ed è un feocromocitoma; il quindici per cento sono paragangliomi extra-surrenalici, nei paragangli simpatici, soprattutto retroperitoneo e torace. Possono essere sporadici o parte di sindromi genetiche. Più frequenti tra la quarta e la quinta decade, rari nei bambini. Circa il dieci per cento è bilaterale e il venticinque per cento ereditario.
+L: Cosa producono?
+M: Per lo più noradrenalina; alcuni anche adrenalina; più rari quelli con solo adrenalina o dopamina.
+L: Clinica?
+M: Estrema variabilità. Triade classica: cefalea, sudorazione, palpitazioni. La caratteristica più rilevante è l'ipertensione, persistente nel cinquanta per cento e parossistica nel quarantacinque. Triade più ipertensione dà forte sospetto. Può restare asintomatico per anni e crescere molto.
+
+M: Rispondi: qual è la percentuale di feocromocitomi bilaterali e quale la triade classica.
+M: Controllo. Circa dieci per cento. Cefalea, sudorazione, palpitazioni.
+
+M: Si dosano catecolamine libere e metaboliti nel plasma o nelle urine delle ventiquattro ore. Le catecolamine hanno emivita brevissima e sono influenzate dallo stress, quindi il dosaggio plasmatico è poco affidabile. Si preferiscono le metanefrine, prodotte più costantemente dalle cellule tumorali, con emivita più lunga, e la loro concentrazione plasmatica correla con dimensioni e attività del tumore.
+L: Interferenze?
+M: Farmaci come antidepressivi triciclici, alfa-bloccanti, beta-bloccanti e calcio-antagonisti. Stress psicologico, esercizio intenso, pasto iperproteico e cibi ricchi di catecolamine: banana, caffè, agrumi, cacao, noci, vaniglia, ananas. Il prelievo si fa al mattino, a digiuno da otto-dodici ore, in clinostatismo.
+L: Le urine?
+M: Il dosaggio urinario nelle ventiquattro ore riduce l'influenza dello stress quotidiano; le metanefrine urinarie sono stabili circa tre giorni a quattro gradi. Si usano cromatografia e spettrometria di massa, con la creatinina per verificare la raccolta.
+L: Algoritmo?
+M: Le metanefrine plasmatiche libere sono l'esame con maggiore sensibilità e specificità. Si dosano le metanefrine frazionate. Se normali, il tumore è altamente improbabile. Se oltre quattro volte il limite, è altamente probabile e si fa imaging, TAC, risonanza o scintigrafia. Se aumentate di tre-quattro volte, si escludono interferenze farmacologiche: dopo la sospensione, se si normalizzano il tumore è improbabile, se restano elevate si fa il test di soppressione con clonidina. Dopo la diagnosi, consulenza genetica: MEN 2A, MEN 2B e neurofibromatosi di tipo uno si associano a queste neoplasie.
+L: E la cromogranina A?
+M: È una proteina dosabile con metodo immunometrico, aumentata nelle neoplasie della midollare; nel feocromocitoma correla con la massa tumorale, ma la sensibilità non è molto alta.
+
+M: Massa surrenalica scoperta per caso con TAC, risonanza o ecografia, senza sintomi specifici. Nella maggior parte dei casi, ottantacinque per cento, è un adenoma corticale benigno non secernente. Nel cinque per cento è un feocromocitoma con manifestazioni lievi. Talvolta è un tumore maligno primitivo o metastatico, o nasconde una lieve ipersecrezione. Queste forme più rare vanno riconosciute perché richiedono trattamento.
+L: Che esami?
+M: Si valuta sempre l'ipersecrezione: test al desametasone per il cortisolo autonomo, metanefrine plasmatiche libere o urinarie per il feocromocitoma. Per la natura benigna o maligna, imaging: una massa omogenea, ricca di lipidi, a margini regolari e sotto quattro centimetri indica benignità.
+L: Terapia?
+M: Surrenectomia per feocromocitoma e adenomi ormono-secernenti. La secrezione autonoma di cortisolo è condizione ad alto rischio per Cushing manifesto: si fa screening per ipertensione e diabete di tipo due, e per la secrezione autonoma conclamata si considera un approccio personalizzato per l'intervento secondo età, grado di eccesso, benessere, comorbilità e preferenze. Con massa indeterminata che non si opera si ripete TAC o risonanza dopo sei-dodici mesi: se la lesione cresce oltre il venti per cento si consiglia la chirurgia.
+
+M: Prima: feocromocitoma, clinica e diagnosi di laboratorio. Seconda: perché si preferiscono le metanefrine e le interferenze. Terza: incidentaloma, che esami e quale terapia.

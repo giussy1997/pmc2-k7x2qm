@@ -1,0 +1,44 @@
+EPISODIO BC02-1
+TITOLO Biochimica clinica 2 (1/6): classificazione dell'ittero e diagnosi di laboratorio
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 21/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC02-ittero-parte-2-ed-epatopatie.pdf, pagine 1-4 del file (tabelle delle cause di ittero e degli esami da richiedere)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Riprendiamo dalla lezione precedente. L'ittero si classifica in pre-epatico, epatico, post-epatico e neonatale. L'ittero pre-epatico, o emolitico, nasce da una iperproduzione di bilirubina, di solito non coniugata, cioè indiretta, che supera la capacità del fegato di captarla e coniugarla. Le cause tipiche sono emolisi intravascolare o extravascolare, anemie emolitiche, riassorbimento di grossi ematomi ed eritropoiesi inefficace.
+L: E l'ittero epatico?
+M: Si divide in tre forme. Ittero da alterata captazione o coniugazione, per esempio sindrome di Gilbert e sindrome di Crigler-Najjar. Ittero epatocellulare, da danno degli epatociti: epatiti, tossine, farmaci, cirrosi, ischemia epatica, infiltrazione neoplastica. E ittero colestatico intraepatico. Poi c'è l'ittero post-epatico, detto anche colestatico extraepatico o ostruttivo, e l'ittero neonatale.
+
+M: È abbastanza frequente ed è legato a un'ostruzione dei dotti biliari, intraepatica o post-epatica. Il fegato produce normalmente bilirubina coniugata, ma non viene escreta regolarmente e si accumula la bilirubina diretta, che passa nel sangue. Essendo idrosolubile, la diretta viene filtrata dal glomerulo e finisce nelle urine. Quindi in queste forme si trova iperbilirubinemia diretta e bilirubinuria.
+L: Cause della colestasi intraepatica?
+M: Danno epatico acuto: epatite virale, steatosi e epatite alcolica e non alcolica, intossicazioni da farmaci. Danno cronico: colangite sclerosante primitiva, colangite biliare primitiva, farmaci, epatiti croniche virali, tossiche, alcoliche e autoimmuni, cirrosi. Altre cause: ipotensione, ipossiemia o scompenso cardiaco, cioè condizioni in cui il difetto della pompa cardiaca causa accumulo di sangue nel fegato, e la sindrome di Budd-Chiari. Poi le patologie infiltrative, come sarcoidosi, granulomi, tubercolosi, amiloidosi, le forme multifattoriali, ereditarie o endocrine.
+L: E per la colestasi extraepatica?
+M: Colangiopatie: colelitiasi, stenosi biliare dopo una procedura invasiva, colangiocarcinoma, colangite sclerosante primitiva, infezioni. E cause estrinseche: pancreatiti acute e croniche, carcinoma pancreatico, adenopatia portale da metastasi, carcinoma periampollare e diverticolo periampollare.
+
+M: È molto frequente. Subito dopo la nascita l'espressione dei citocromi e degli enzimi del catabolismo dell'eme non è ancora ottimale. Succede che aumenta la produzione di bilirubina per il maggior turnover degli eritrociti, il fegato non riesce a metabolizzarla ed escretarla abbastanza e la flora intestinale è alterata. Il risultato è un aumento della bilirubina non coniugata, liposolubile.
+L: Numeri?
+M: Nei neonati a termine caucasici e afroamericani il picco medio di bilirubina totale è di sette-nove milligrammi per decilitro, tra le quarantotto e le novantasei ore di vita. Una iperbilirubinemia severa, sopra venticinque, espone al rischio di disfunzione neurologica indotta dalla bilirubina, perché la bilirubina indiretta passa la barriera ematoencefalica.
+
+M: Rispondi: perché nell'ittero colestatico c'è bilirubina nelle urine e nel pre-epatico no.
+M: Controllo. Nel colestatico la bilirubina diretta è idrosolubile e viene filtrata dal glomerulo. Nel pre-epatico prevale l'indiretta, che è legata all'albumina e non passa nell'urina.
+
+M: La diagnosi si basa su anamnesi, esame obiettivo e dati di laboratorio. Il laboratorio è fondamentale soprattutto per riconoscere il sub-ittero, con bilirubina tra due e tre milligrammi per decilitro. La valutazione di solito non è urgente, ma a volte l'ittero è un'emergenza medica, per esempio nella colangite ascendente o nell'insufficienza epatica fulminante.
+L: Cosa si dosa all'inizio?
+M: Bilirubina totale, bilirubina coniugata, fosfatasi alcalina, aminotransferasi, tempo di protrombina e albumina. Le transaminasi sono marcatori di danno epatico acuto, la fosfatasi alcalina dice se c'è colestasi. Albumina e tempo di protrombina sono marcatori di funzionalità epatica, cioè della capacità di sintesi proteica, perché albumina e la maggior parte dei fattori della coagulazione sono prodotti dal fegato.
+L: Mi dicono tutto sul fegato?
+M: No. Non dicono se il fegato funziona come organo emuntorio, cioè di eliminazione di xenobiotici e prodotti di scarto tramite citocromi e glucuronazioni.
+
+M: Si usa un test reflex: prima la bilirubina totale, e solo se è sopra un virgola due milligrammi per decilitro si dosa la diretta. L'indiretta si ricava per differenza: totale meno diretta.
+L: E gli altri esami cosa dicono?
+M: Le aminotransferasi sono di solito normali nell'ittero pre-epatico, aumentano nel post-epatico e soprattutto nell'epatico, generalmente da epatite acuta. Il pattern orienta la causa: l'epatite alcolica ha un aumento dell'AST sproporzionato rispetto all'ALT, con rapporto AST su ALT maggiore di due. La fosfatasi alcalina è normale nel pre-epatico e aumenta nell'epatico e post-epatico. Una ALP alta con transaminasi normali o poco alte suggerisce ostruzione biliare o colestasi intraepatica.
+L: E se la ALP viene dall'osso?
+M: L'aumento può venire da un rilascio extraepatico, osseo. I disordini extraepatici non causano ittero, salvo rari casi come tumori ossei metastatici al fegato. Per confermare l'origine epatica si dosa la gamma-GT, enzima canalicolare.
+
+M: Il tempo di protrombina valuta la via estrinseca e la via comune della coagulazione. Poiché la maggior parte dei fattori è sintetizzata dal fegato, una drastica riduzione non legata a malattie della coagulazione indica un'alterata capacità di sintesi.
+L: E l'albumina?
+M: Si dosa con metodi colorimetrici o immunometrici con anticorpi monoclonali. Una albumina ridotta indica danno d'organo con ridotta sintesi proteica. Il professore raccomanda di non chiedere l'elettroforesi delle sieroproteine per dosare l'albumina: è un metodo superato e una richiesta inappropriata.
+L: Altri consigli sugli esami?
+M: Non chiedere il D-dimero, a meno che si sospetti una trombosi venosa profonda: altrimenti è uno spreco di risorse. E non dimenticare gli esami tossicologici, perché l'abuso di alcol e sostanze è sempre più diffuso.
+
+M: Prima: classificazione dell'ittero con il profilo della bilirubina. Seconda: esami di primo livello nel paziente itterico e cosa indica ciascuno. Terza: ittero neonatale, meccanismi e valori.

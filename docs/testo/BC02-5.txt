@@ -1,0 +1,52 @@
+EPISODIO BC02-5
+TITOLO Biochimica clinica 2 (5/6): epatite D, epatite E, epatiti da farmaci
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 21/05/2026
+DURATA_STIMATA 9 minuti
+PDF_ORIGINALE BC02-ittero-parte-2-ed-epatopatie.pdf, pagine 14-20 del file (schemi sierologici HDV e HEV)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Il virus dell'epatite D è un virus a RNA difettivo: per replicarsi e manifestarsi clinicamente ha bisogno della coinfezione con l'epatite B. Anche se può replicarsi da solo, per assemblare e secernere virioni completi serve la presenza contemporanea dell'HBV. Per meccanismi di interferenza non ben compresi, nella maggior parte degli infetti da HDV la replicazione dell'HBV è soppressa.
+L: Com'è in Italia?
+M: Secondo i dati del SEIEVA, negli ultimi trent'anni l'incidenza dell'epatite delta è diminuita e negli ultimi anni si segnalano solo casi sporadici, anche grazie alla vaccinazione contro l'epatite B.
+
+M: L'HDV ha un tasso di replicazione molto elevato negli epatociti e dà due tipi di infezione. La superinfezione acuta: avviene in un paziente già infetto da HBV, che si sovrainfetta con HDV. Può presentarsi come epatite acuta grave in un portatore non riconosciuto oppure come esacerbazione di un'epatite cronica B preesistente. Quasi tutti i pazienti evolvono verso l'infezione cronica da HDV.
+L: E la coinfezione?
+M: Si ha in chi si infetta contemporaneamente con i due virus. Provoca un'epatite B più D acuta, clinicamente indistinguibile dall'epatite B acuta classica, di solito transitoria e autolimitata, con basso rischio di cronicizzazione. In generale l'infezione da HDV si associa a quadri clinici più severi e a più rischio di epatopatia grave.
+
+M: Si può diagnosticare epatite D solo nei pazienti HBsAg positivi, perché la presenza di HBsAg è necessaria. Le IgM anti-HBc sono necessarie per diagnosticare la coinfezione acuta. I tempi e i livelli di HDV-RNA, antigene HDV e anticorpi anti-HDV distinguono tre condizioni: coinfezione acuta, con HBsAg positivo e IgM anti-HBc; superinfezione acuta, con HBsAg positivo, assenza iniziale di anti-HDV e antigene HDV rilevabile precocemente; e infezione cronica.
+L: Dettagli sui marcatori?
+M: L'antigene HDV compare presto ma ha una emivita brevissima e può sfuggire se non si fanno test ripetuti. Gli anti-HDV totali, IgM e IgG, compaiono di solito dopo quattro settimane. Nell'infezione cronica gli anti-HDV sono ad alto titolo e le IgG correlano con la replicazione in corso. Le IgM anti-HDV sono transitorie e ritardate nell'infezione acuta autolimitata, ma possono essere l'unico marcatore di infezione acuta; nella cronica sono ad alto titolo e correlano con la gravità. L'RNA nel siero si rileva con RT-PCR.
+L: Come si distingue coinfezione da superinfezione?
+M: Con le IgM anti-HBc ad alto titolo, presenti nella coinfezione.
+
+M: Sempre HBsAg positivo, che il professore chiama antigene Australia. Gli anti-HBc IgM positivi nella coinfezione ma negativi nella cronica o nella superinfezione. Gli antigeni sono precoci nell'infezione acuta e transitori nella superinfezione. La ricerca dell'RNA è un marcatore precoce, positivo in quasi tutte le forme. Il titolo di anti-HDV totale è tardivo nella coinfezione e molto alto nella cronica. Le IgM indicano l'infezione acuta, superinfezione o coinfezione.
+L: Fermiamoci.
+M: Ripeti a voce la differenza tra coinfezione e superinfezione.
+M: Controllo. Coinfezione: infezione simultanea, spesso autolimitata, IgM anti-HBc positive. Superinfezione: HDV su un portatore cronico di HBV, quasi sempre cronicizza.
+
+M: È un virus a RNA della famiglia Hepeviridae, a trasmissione oro-fecale. La patogenesi non è del tutto chiarita, ma l'infezione è generalmente acuta e autolimitante, di durata media tra quindici e sessanta giorni. La stragrande maggioranza è asintomatica o lievemente sintomatica; nei sintomatici l'ittero si accompagna a malessere, anoressia, nausea, vomito, dolore addominale, febbre ed epatomegalia, e meno comunemente diarrea, artralgia, prurito e rash orticarioide.
+L: Cronicizza?
+M: Quasi solo nei pazienti immunosoppressi, per esempio con HIV o dopo trapianto di organo solido o di midollo. Lì l'epatite cronica porta a infiammazione e fibrosi progressiva fino alla cirrosi. La maggior parte elimina spontaneamente il virus, ma possono esserci complicanze: insufficienza epatica acuta, epatite colestatica o infezione cronica.
+L: Esami?
+M: Aumento di transaminasi e bilirubina, poi clearance virale e guarigione con immunità protettiva. La diagnosi si fa con l'RNA virale o con la sierologia: IgM anti-HEV sono il marcatore di infezione acuta o precoce, le IgG compaiono più tardi e indicano infezione pregressa. L'infezione cronica è definita da HEV-RNA nel siero o nelle feci per più di sei mesi. Le IgG sono poco utili per diagnosticare la cronica, perché indicano esposizione recente o pregressa e il titolo cala col tempo.
+
+M: Il danno epatico da farmaci rappresenta circa il dieci per cento di tutte le cause di epatite acuta ed è uno dei motivi più frequenti di ritiro dei farmaci dal commercio. L'incidenza annuale stimata è tra dieci e quindici casi ogni diecimila-centomila persone con prescrizione. In teoria qualsiasi sostanza a dosi elevate può danneggiare il fegato.
+L: Esempi?
+M: Il paracetamolo, a dosi sovraterapeutiche, con epatotossicità dose-dipendente. Il professore cita indicazioni ministeriali recenti sul monitoraggio del paracetamolo, soprattutto nei giovani, anche per usi inappropriati o combinazione con alcol: l'associazione di dosi elevate con alcol è un fattore di rischio importante per danno acuto, con possibile insufficienza epatica. Il farmaco più comunemente implicato è il paracetamolo, seguito dagli antibiotici, e in particolare l'amoxicillina-clavulanato.
+
+M: Il fegato assorbe selettivamente, concentra, metabolizza ed escreta la maggior parte di farmaci e tossine. In genere non è il farmaco ma sono i suoi metaboliti a causare il danno. Ogni farmaco ha la sua biotrasformazione con uno o più sistemi enzimatici, e fattori che alterano l'attività di un enzima possono aumentare la tossicità o ridurre l'efficacia terapeutica.
+L: Chi è più a rischio?
+M: Adulti e sesso femminile. Fattori predisponenti: scarsa monitorizzazione terapeutica, abuso di alcol, polimorfismi genetici dei sistemi del citocromo P quattrocentocinquanta, alimenti che alterano gli enzimi, associazione di più farmaci, età, neonati con enzimi immaturi, etnia, malattie epatiche sottostanti e dose per le epatotossine intrinseche.
+L: Cosa dice sull'alcol in anamnesi?
+M: In Italia il consumo alcolico è spesso sottostimato perché percepito come sociale, e va indagato con anamnesi accurata. Il professore aggiunge che prodotti erboristici e integratori naturali non sono esenti da tossicità: l'idea che naturale significhi sicuro non ha fondamento scientifico.
+
+M: Meccanismi: disfunzione mitocondriale, inibizione del flusso biliare con colestasi intraepatica, danno lisosomiale, metaboliti reattivi con stress ossidativo e modificazione di proteine, stress del reticolo endoplasmatico e meccanismi immunomediati, innati, adattativi o da infiammazione. Il danno può avere le caratteristiche di un'epatite, di una colestasi o misto.
+L: Come si presenta?
+M: Dalla lieve alterazione biochimica senza sintomi a colestasi con prurito, epatite acuta con ittero simile a una virale, fino all'insufficienza epatica acuta. Il danno cronico somiglia a epatite autoimmune, cirrosi biliare primitiva o colangite sclerosante e può portare a cirrosi.
+L: Diagnosi?
+M: Si basa su transaminasi, fosfatasi alcalina e gamma-GT. Con colestasi si fa imaging per escludere l'ostruzione. Se le cause alternative sono negative e c'è esposizione a un farmaco noto, in genere non si fa biopsia; si fa se la diagnosi resta incerta, soprattutto nell'insufficienza epatica acuta, o se c'è epatopatia cronica. La sierologia serve a escludere o confermare cause virali. In casi selezionati si fa screening tossicologico.
+L: Criteri di attribuzione?
+M: Esposizione al farmaco prima del danno, esclusione di una malattia epatica sottostante, miglioramento dopo la sospensione, recidiva rapida e severa se si riespone, e farmaco già associato a possibile danno epatico.
+
+M: Prima: epatite D, superinfezione e coinfezione e come si diagnosticano. Seconda: epatite E, decorso e gruppi a rischio di cronicizzazione. Terza: epatiti da farmaci, meccanismi, fattori di rischio e criteri diagnostici.

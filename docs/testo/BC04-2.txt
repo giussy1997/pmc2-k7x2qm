@@ -1,0 +1,36 @@
+EPISODIO BC04-2
+TITOLO Biochimica clinica 4 (2/7): neuroipofisi, ADH, diabete insipido e polidipsia primaria
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 28/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC04-indagini-laboratoristiche-delle-patolog.pdf, pagine 4-9 del file (tabelle delle cause di diabete insipido)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: La neuroipofisi è un'estensione dell'ipotalamo, fatta di prolungamenti di assoni con corpi cellulari nei nuclei sopraottico e paraventricolare. Secerne due ormoni. L'ossitocina è un nonapeptide che stimola la secrezione di latte in risposta alla suzione e le contrazioni della muscolatura liscia uterina, contribuendo all'inizio del travaglio. Ha effetti su respiratorio, metabolico, cardiovascolare, e un effetto antinfiammatorio: inibisce citochine come interleuchina uno, due, sei e TNF e la migrazione dei neutrofili, aumenta la sintesi di anticorpi, favorisce la differenziazione dei linfociti T nel timo e nella milza.
+L: E l'altro ormone?
+M: L'arginina-vasopressina, o ADH, anch'essa un nonapeptide, sintetizzata dai neuroni magnocellulari dei nuclei sopraottico e paraventricolare. Mantiene l'equilibrio idro-elettrolitico regolando il riassorbimento renale di acqua e sodio.
+
+M: Tre recettori. V1a sulla muscolatura liscia vasale, con vasocostrizione mediata dal calcio. V2 sulle cellule dei dotti collettori e un po' sull'endotelio. V1b, o V3, sulle cellule corticotrope dell'adenoipofisi, dove modula il rilascio di ACTH.
+L: Emivita?
+M: Circa dieci minuti; eliminato soprattutto dal rene e in parte dal fegato. La secrezione è stimolata da iperosmolarità, riduzione dell'attività dei recettori atriali, angiotensina due e stimolazione simpatica. V1 dà vasocostrizione e aumento delle resistenze, V2 dà riassorbimento di fluidi e aumento del volume ematico: entrambi aumentano la pressione.
+L: Patologie?
+M: Non si conoscono condizioni legate all'ossitocina. Per l'ADH: ridotta secrezione o ridotta sensibilità periferica, diabete insipido; eccesso, SIADH.
+
+M: Il diabete insipido è una sindrome con poliuria e polidipsia. La forma ipofisaria, detta anche ipotalamica, neurogenica o centrale, è la più comune, da ridotta sintesi o secrezione di ADH. Il tipo più comune è legato ad agenesia o distruzione irreversibile della neuroipofisi, ma circa il cinquanta per cento è idiopatico. Senza ADH l'acqua non viene riassorbita, quindi tante urine poco concentrate; l'osmolarità plasmatica sale e stimola gli osmocettori della sete, causando polidipsia.
+L: Cause acquisite?
+M: Traumi cranici; neoplasie primitive come craniofaringioma, adenoma ipofisario, disgerminoma e meningioma; metastasi, soprattutto di polmone e mammella; cause ematologiche come linfomi e leucemie; granulomi, cioè neurosarcoidosi, istiocitosi, xantomi diffusi; infezioni come meningite batterica, meningoencefaliti virali, toxoplasmosi; malattie infiammatorie, cioè neuroipofisiti linfocitarie, granulomatosi, LES, sclerodermia; cause vascolari, tra cui la sindrome di Sheehan, necrosi ischemica dell'ipofisi per emorragia peri o post-parto, l'aneurisma della carotide interna, il bypass aorto-coronarico e l'encefalopatia ipossica; tossine come la tetrodotossina e il veleno di alcuni serpenti; malformazioni congenite come displasia setto-ottica, difetti craniofacciali e oloprosencefalia.
+L: Genetiche?
+M: Molto rare: difetto autosomico dominante del gene ADH, forme autosomiche recessive di tipo A e B nel gene ADH e di tipo C nel gene WFS-1, e una forma recessiva legata all'X, Xq28.
+
+M: La polidipsia primaria è una soppressione dell'ADH dovuta a un'eccessiva introduzione di liquidi, oltre tre litri al giorno. Cause: sete inappropriata per riduzione del set point dei meccanismi di osmoregolazione, sete psicogena in malattie psichiatriche croniche, somministrazione eccessiva di liquidi, tipicamente iatrogena. La fisiopatologia: più liquidi, lieve calo dell'osmolarità plasmatica, ridotto ADH, urine più diluite e voluminose, escrezione compensatoria di acqua.
+L: E il gestazionale?
+M: È dovuto a un'incrementata degradazione dell'ADH da parte di un enzima placentare, l'amminopeptidasi N-terminale. Compare al terzo-quarto mese e si risolve quattro-sei settimane dopo il parto. Le alterazioni sono simili a quelle del diabete insipido ipofisario; l'osmolarità plasmatica è nel range di una gravida, circa tre-quattro per cento più bassa del normale.
+
+M: Rispondi: perché nel diabete insipido centrale c'è polidipsia e quanti sono i casi idiopatici.
+M: Controllo. Per la perdita di acqua aumenta l'osmolarità plasmatica e la sete. Idiopatici circa il cinquanta per cento.
+
+M: È una perdita totale o parziale di sensibilità del rene all'ADH, genetica o acquisita: incapacità di concentrare le urine, poliuria, aumento dell'osmolarità plasmatica e polidipsia. L'ADH plasmatico è normale o aumentato. La gravità varia: in alcuni la diuresi arriva a dieci-quindici litri al giorno.
+L: Cause?
+M: Forme idiopatiche; genetiche, con difetto autosomico dominante o recessivo dell'acquaporina due e recessivo legato all'X per il recettore due dell'ADH. Forme acquisite: farmaci, che il professore dice di ricordare, cioè litio, metossiflurano, amfotericina B, aminoglicosidi, cisplatino, rifampicina, foscarnet; alterazioni metaboliche come ipercalcemia, ipercalciuria e ipokaliemia; cause vascolari come anemia falciforme e ischemia con necrosi tubulare acuta; granulomi e sarcoidosi; neoplasie come il sarcoma; amiloidosi renale; gravidanza.
+
+M: Prima: ossitocina e ADH, funzioni e recettori. Seconda: cause di diabete insipido ipofisario. Terza: differenza tra diabete insipido nefrogenico, gestazionale e polidipsia primaria.

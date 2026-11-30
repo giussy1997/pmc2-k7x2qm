@@ -1,0 +1,40 @@
+EPISODIO BC03-2
+TITOLO Biochimica clinica 3 (2/5): neoplasie epatiche, alfa-fetoproteina, metabolismo dell'etanolo
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 27/05/2026
+DURATA_STIMATA 7 minuti
+PDF_ORIGINALE BC03-indagini-laboratoristiche-delle-epatopat.pdf, pagine 6-10 del file (schema del metabolismo dell'etanolo)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Le neoplasie primitive possono essere benigne o maligne e derivano dalle cellule del parenchima. Epatocarcinoma, se origina dagli epatociti. Colangiocarcinoma e cistoadenocarcinoma biliare, dai colangiociti. Angiosarcoma ed emangioendotelioma, dalle cellule endoteliali. Epatoblastoma, dalle cellule mesenchimali.
+L: Qual è la più frequente?
+M: L'epatocarcinoma. Le forme benigne sono circa il venti per cento. Spesso sono multifocali ma metastatizzano raramente. Il fegato è invece molto frequentemente sede di metastasi di tumori primitivi di altre sedi, tanto che spesso portano indirettamente a scoprire il tumore primario.
+L: Numeri sull'epatocarcinoma?
+M: Circa dodicimila nuovi casi all'anno, il tre per cento di tutti i tumori, con prevalenza maschile due a uno.
+
+M: Si considerano i fattori di rischio, come epatiti, cirrosi e altre patologie epatiche croniche, integrati con laboratorio, imaging e istologia. Marcatori diretti, come l'alfa-fetoproteina, e indiretti di funzione epatica: ALP, gamma-GT, albumina, INR.
+L: Cos'è l'AFP?
+M: Una glicoproteina prodotta in gestazione dal fegato fetale e dal sacco vitellino. Nel liquido amniotico raggiunge il picco tra la dodicesima e la sedicesima settimana e alterazioni possono indicare malformazioni o difetti di crescita. Nell'adulto i livelli sono molto bassi, normalmente da zero a dieci nanogrammi per millilitro, e aumentano nell'epatocarcinoma, soprattutto avanzato.
+L: È un buon marcatore?
+M: Ha buona specificità ma poca sensibilità. I valori non correlano con le caratteristiche cliniche, né con dimensioni o vascolarizzazione, e non tutti gli epatocarcinomi la secernono: è negativa nel quaranta per cento. Sopra quattrocento nanogrammi per millilitro è diagnostica, con specificità del novantacinque per cento, ma meno del venti per cento dei pazienti arriva a quei valori.
+L: Quando sale in altre situazioni?
+M: In alcune epatopatie croniche, in gravidanza, in alcuni tumori germinali e non, come quello del testicolo. Per questi motivi non è più nelle linee guida per la diagnosi, anche se resta fondamentale nel monitoraggio nel tempo. È normale nelle neoplasie benigne come l'angioadenoma o l'iperplasia nodulare focale. Nel colangiocarcinoma sono più specifici il CA diciannove nove e l'antigene carcino-embrionale, il CEA.
+
+M: Rispondi: perché l'AFP non si usa più per la diagnosi e quale soglia è diagnostica.
+M: Controllo. Poco sensibile e non specifica in assoluto, negativa nel quaranta per cento. Diagnostica sopra quattrocento nanogrammi per millilitro.
+
+M: L'etanolo è facilmente solubile in acqua e viene assorbito nel tratto gastrointestinale; i vapori possono essere assorbiti anche dai polmoni. In minime quantità è prodotto dalla fermentazione intestinale e dalla flora microbica, e alcuni tessuti, compreso il cervello, lo producono. Ha un contenuto energetico di sette chilocalorie per grammo, a metà tra glucidi e lipidi: una specie di super zucchero. Viene metabolizzato oppure eliminato con urine e respiro.
+L: L'alcolismo cronico?
+M: È l'ingestione eccessiva e costante di etanolo e riguarda fegato, apparato digerente, sistema respiratorio e sistema nervoso centrale.
+
+M: L'etanolo si assorbe per diffusione passiva, compare nel sangue dopo pochi minuti e ha il picco tra trenta e novanta minuti. Si metabolizza soprattutto per via ossidativa con cinetica di ordine zero, circa cento milligrammi per chilo all'ora: i tempi dipendono da quanto ne è stato assorbito. La maggior parte nel fegato, il resto in rene, polmone, stomaco, intestino e cervello. Si elimina in acqua e anidride carbonica, e con urine e sudore.
+L: Quali enzimi?
+M: L'alcol deidrogenasi, il sistema microsomiale di ossidazione dell'etanolo, MEOS, e il sistema delle catalasi convertono l'etanolo in acetaldeide; poi l'aldeide deidrogenasi forma l'acetato. L'alcol deidrogenasi è prodotta da sette loci genici diversi, e questo spiega perché l'espressione varia tra popolazioni. Il sistema delle ossigenasi è nel reticolo endoplasmatico liscio. L'acetato diventa acetil-CoA ed entra nel ciclo di Krebs o nella biosintesi degli acidi grassi, con aumento anche del lattato.
+L: Cosa succede alla chimica della cellula?
+M: Aumentano NADH e il rapporto NADH su NAD. Questo spiega l'acidosi lattica e l'ipoglicemia, e inibisce la beta-ossidazione degli acidi grassi, con aumento degli acidi grassi liberi e tendenza al deposito epatico. Una nota spiega: più NADH trasforma il piruvato in lattato, con acidosi lattica; l'ossalacetato con NADH forma malato, e si consumano i substrati della gluconeogenesi, da cui l'ipoglicemia.
+L: E l'acetaldeide?
+M: È l'intermedio tossico: attiva a livello basale, libera prostaciclina, danneggia i microtubuli, aumenta la perossidazione di membrana e forma addotti proteici tossici.
+
+M: L'uso di alcol è complesso: ci sono le forme acute fino all'ubriachezza, ma soprattutto le forme croniche, l'uso più subdolo e pericoloso, perché il paziente difficilmente si rende conto di essere ubriaco e continua a lungo, anche a dosi molto elevate, senza raggiungere consapevolezza.
+
+M: Prima: classificazione delle neoplasie epatiche e valore dell'AFP. Seconda: metabolismo dell'etanolo e enzimi coinvolti. Terza: perché l'alcol causa acidosi lattica, ipoglicemia e steatosi.

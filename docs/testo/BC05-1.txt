@@ -1,0 +1,32 @@
+EPISODIO BC05-1
+TITOLO Biochimica clinica 5 (1/9): metabolismo del glucosio, insulina e glucagone
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 03/06/2026
+DURATA_STIMATA 7 minuti
+PDF_ORIGINALE BC05-indagini-laboratoristiche-di-diabete-me.pdf, pagine 1-5 del file (sintesi dell'insulina, recettore insulinico)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Il glucosio è un monosaccaride a sei atomi di carbonio con un gruppo aldeidico, un aldoesoso. È la principale fonte di energia delle cellule e l'unica per le cellule del sistema nervoso centrale e per gli eritrociti. Deriva soprattutto dalla dieta, sia come monosaccaride sia come carboidrati complessi come l'amido, e in piccola quota dalla sintesi endogena, la gluconeogenesi. Circola libero e i livelli restano in un intervallo ristretto, settanta-cento milligrammi per decilitro, grazie a insulina e glucagone.
+L: Come entra nelle cellule?
+M: Per diffusione facilitata con i trasportatori GLUT. Il GLUT due è il sensore della glicemia nelle cellule beta del pancreas; il GLUT quattro è nei tessuti insulino-dipendenti, adiposo e muscolare, e la sua espressione è indotta dall'insulina. Appena entrato, il glucosio viene fosforilato a glucosio sei fosfato, che non può più uscire. La fosforilazione è fatta dalle esochinasi, quattro isoforme. L'esochinasi quattro, o glucochinasi, è solo epatica e non è inibita dal prodotto: fosforila anche con tanto glucosio, ed è importante perché il fegato è il principale organo di deposito.
+L: A cosa serve il glucosio fosforilato?
+M: È substrato per glicogenosintesi, glicolisi, via dei pentoso fosfati e glicazione delle proteine.
+
+M: Il periodo post-assorbitivo, sei-dodici ore dopo il pasto, ha una progressiva accentuazione della glicogenolisi epatica. Nel digiuno breve, come quello notturno, il glucosio viene dal fegato, per glicogenolisi e gluconeogenesi, cioè sintesi da precursori non zuccherini. Nel digiuno prolungato, oltre quindici giorni, il glucosio viene dal fegato e in parte dal rene, dove si attiva la gluconeogenesi. Finito il glicogeno si mobilizzano gli acidi grassi liberi, fonte principale per fegato e muscolo; cervello e tessuti anaerobici usano il glucosio della gluconeogenesi, e il fegato forma corpi chetonici da acetil-CoA, usati anche dal sistema nervoso come fonte alternativa.
+
+M: Aumenta l'ingresso del glucosio nelle cellule, stimola glicolisi e glicogenosintesi, favorisce la lipogenesi e inibisce la gluconeogenesi. È un peptide sintetizzato come preproinsulina, cioè peptide segnale, insulina e peptide C, poi proinsulina, insulina più peptide C, e infine insulina matura per scissione del peptide C. Il dosaggio del peptide C è un indice della produzione endogena di insulina.
+L: Come viene secreta?
+M: Lo stimolo principale è l'iperglicemia. La secrezione è bifasica: una fase precoce dal rilascio dell'insulina già immagazzinata nei granuli, una fase tardiva sostenuta dalla neosintesi. L'emivita è circa sei minuti, con degradazione soprattutto epatica, circa il cinquanta per cento al primo passaggio, poi renale.
+L: Il recettore?
+M: Un eterodimero con subunità alfa e beta legate da ponti disolfuro, entrambe glicosilate. La alfa è extracellulare e lega l'insulina; la beta ha una parte transmembrana e una citoplasmatica che trasduce il segnale. L'emivita del recettore è sette-dodici ore senza insulina, due-tre ore in sua presenza.
+
+M: Rispondi: quale esochinasi è solo epatica e perché è importante, e perché il peptide C è utile.
+M: Controllo. La quattro, la glucochinasi, non è inibita dal prodotto e il fegato deposita il glucosio. Il peptide C è prodotto insieme all'insulina endogena e ne indica la secrezione.
+
+M: L'insulina è l'ormone anabolico e anticatabolico principale: promuove la captazione di glucosio e aminoacidi e la sintesi di glicogeno, acidi grassi e proteine; inibisce la lipasi ormone-sensibile e la beta-ossidazione. Nel fegato aumenta glicogenosintesi e lipogenesi, riduce glicogenolisi e gluconeogenesi. Nel tessuto adiposo aumenta captazione ed esterificazione degli acidi grassi e riduce la lipolisi. Nel muscolo aumenta captazione di aminoacidi, sintesi proteica e glicogenosintesi, e riduce il catabolismo proteico.
+L: E il glucagone?
+M: È un ormone proteico sintetizzato dalle cellule alfa del pancreas in risposta, per esempio, all'ipoglicemia: l'ormone dell'emergenza energetica. Antagonista dell'insulina: stimola glicogenolisi e gluconeogenesi e aumenta la glicemia.
+L: Altri ormoni?
+M: Adrenalina, che stimola glicogenolisi e lipolisi; cortisolo, che aumenta la gluconeogenesi; GH e tiroxina.
+
+M: Prima: regolazione del glucosio nel digiuno breve e prolungato. Seconda: sintesi, secrezione ed effetti dell'insulina. Terza: azioni del glucagone e degli altri ormoni iperglicemizzanti.

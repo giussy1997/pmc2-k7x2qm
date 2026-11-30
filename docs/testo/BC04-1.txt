@@ -1,0 +1,40 @@
+EPISODIO BC04-1
+TITOLO Biochimica clinica 4 (1/7): prolattina e iperprolattinemia
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 28/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC04-indagini-laboratoristiche-delle-patolog.pdf, pagine 1-4 del file (ritmo circadiano della PRL, tabella delle cause di iperprolattinemia)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: La prolattina è un ormone peptidico sintetizzato dalle cellule lattotrope, circa il venti per cento dell'ipofisi anteriore. La secrezione è pulsatile e con ritmo circadiano: più alta durante il sonno, più bassa al mattino, soprattutto due-tre ore dopo il risveglio. Il picco massimo è tra le quattro e le sei del mattino. L'emivita è di circa cinquanta minuti, con metabolismo epatico e renale.
+L: Cosa la fa aumentare?
+M: Aumenti transitori con esercizio fisico, pasti, rapporti sessuali, piccoli interventi chirurgici, anestesia generale, infarto acuto del miocardio e altre forme di stress acuto: è un ormone stress-correlato. Negli ultimi due trimestri di gravidanza e nei primi mesi di lattazione c'è iperplasia marcata delle cellule lattotrope con ipersecrezione, e la suzione dà un aumento di trenta-quarantacinque minuti.
+L: Chi la regola?
+M: La dopamina la inibisce. La stimolano TRH, VIP cioè il peptide intestinale vasoattivo, estradiolo, ossitocina e vasopressina.
+
+M: Agisce soprattutto sulla mammella: sviluppo del tessuto mammario e lattazione. Altri effetti su tessuto adiposo e osseo. Inibisce la capacità riproduttiva in due modi. Indirettamente, sopprimendo la sintesi e secrezione di GnRH nell'ipotalamo, quindi riducendo LH e FSH e di conseguenza gli ormoni sessuali come il testosterone. Direttamente, riducendo la sensibilità dei recettori di LH e FSH nelle gonadi.
+L: A che scopo?
+M: Crea anovulazione, che mantiene la lattazione evitando che sia interrotta da una nuova gravidanza. Ha anche un effetto luteolitico, con fase luteale accorciata o inadeguata. Il recettore appartiene ai recettori per le citochine di tipo uno, come quelli del GH e dell'interleuchina sei.
+
+M: È un aumento della prolattina circolante da ipersecrezione ipofisaria, associato a problemi riproduttivi in entrambi i sessi. Si classifica in organica e funzionale, oppure in fisiologica, patologica, per lo più dell'adenoipofisi, e farmacologica.
+L: Le cause funzionali?
+M: La più comune è l'assunzione di farmaci che riducono la dopamina ipotalamica o la sua azione sull'ipofisi: antipsicotici e antidepressivi, quindi si trova nei pazienti psichiatrici. Poi gravidanza, insufficienza renale cronica per ridotta clearance, sindrome dell'ovaio policistico, ora PMOS, per l'iperestrogenismo, e ipotiroidismo primario per aumentato TRH.
+L: Le organiche?
+M: Lesioni della regione ipotalamo-ipofisaria che compromettono sintesi o trasporto della dopamina o la risposta delle lattotrope: adenomi ipofisari, cioè prolattinoma e adenomi misti GH-PRL e ACTH-PRL, tumori ipotalamici, condizioni infiltrative come sarcoidosi, craniofaringioma, metastasi, malformazioni vascolari e sella vuota.
+
+M: È il tumore ipofisario più frequente, cento casi per milione. Microadenomi sotto un centimetro, che di solito non invadono le regioni parasellari, e macroadenomi sopra un centimetro, che possono invadere e comprimere. La dimensione correla con i livelli di PRL. I microprolattinomi sono frequenti nelle femmine, con rapporto maschi su femmine uno a venti; con i macroprolattinomi diventa uno a uno.
+L: Clinica?
+M: Amenorrea, galattorrea, infertilità nella donna; impotenza, calo della libido e infertilità nell'uomo, nel quale i sintomi compaiono più tardi perché servono valori molto alti. Con adenoma, in entrambi i sessi, i sintomi della lesione occupante spazio: cefalea e deficit visivo.
+
+M: Rispondi: causa più comune di iperprolattinemia funzionale e differenza tra micro e macroprolattinoma.
+M: Controllo. Farmaci antidopaminergici, come antipsicotici e antidepressivi. Micro sotto un centimetro, macro sopra, con rapporto maschi su femmine uno a venti contro uno a uno.
+
+M: Il prelievo va fatto al mattino, a digiuno, a paziente sveglio da almeno due ore. Poiché la secrezione è pulsatile, una sola determinazione non basta: servono almeno due prelievi a distanza di trenta-sessanta minuti, meglio con ago-cannula lasciato in sede, perché anche la puntura è uno stress che aumenta la prolattina. In alternativa, tre prelievi in tre giorni diversi.
+L: Valori normali?
+M: Donna dieci-venticinque nanogrammi per millilitro, uomo dieci-venti.
+L: Problemi analitici?
+M: Con prolattina molto elevata, sopra mille, può esserci un falso negativo per effetto hook, o effetto uncino: tipico dei metodi immunometrici, la saturazione completa degli anticorpi dà valori apparentemente normali. Si diluisce il campione per riportarlo nel range di calibrazione. La curva di calibrazione non è mai perfettamente lineare, ha una forma sigmoide.
+L: Diagnosi?
+M: Sopra venticinque nanogrammi c'è iperprolattinemia. Esclusa quella fisiologica e farmacologica, il sospetto di prolattinoma si pone con valori sopra cento. Poi risonanza o TAC. Terapia secondo l'eziologia, con dopamino-agonisti; nei pazienti asintomatici o con microprolattinoma non serve trattamento.
+
+M: Prima: regolazione e azioni della prolattina. Seconda: cause di iperprolattinemia. Terza: come si fa il prelievo, l'effetto hook e la diagnosi di prolattinoma.

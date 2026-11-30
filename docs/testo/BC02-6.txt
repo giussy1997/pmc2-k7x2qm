@@ -1,0 +1,46 @@
+EPISODIO BC02-6
+TITOLO Biochimica clinica 2 (6/6): steatosi, NAFLD e NASH, epatopatia alcolica
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 21/05/2026
+DURATA_STIMATA 10 minuti
+PDF_ORIGINALE BC02-ittero-parte-2-ed-epatopatie.pdf, pagine 20-26 del file
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: La steatosi epatica è l'accumulo di lipidi negli epatociti, e la steatoepatite è una complicanza necro-infiammatoria di una steatosi persistente. È una condizione estremamente frequente negli adulti dei Paesi occidentali, legata a dieta ipercalorica e ricca di grassi, sedentarietà, obesità e sindrome metabolica.
+L: Come si distingue istologicamente?
+M: Forme macrovescicolari, con un grosso accumulo di lipidi, e microvescicolari, con piccoli accumuli. Le microvescicolari si associano a steatosi acuta gravidica, sindrome di Reye, malattie metaboliche ereditarie come i difetti del ciclo dell'urea o dell'ossidazione degli acidi grassi, e a tossicità da farmaci: salicilati, ibuprofene, acido valproico, amiodarone. La macrovescicolare è la più frequente ed è associata a obesità, insulino-resistenza, diabete, dislipidemia, abuso di alcol e farmaci.
+L: È grave?
+M: Inizialmente non è severa, ma predispone al danno epatocellulare cronico: l'accumulo di lipidi favorisce infiammazione, stress ossidativo, fibrosi e evoluzione verso steatoepatite e cirrosi.
+
+M: Gli acidi grassi sono il principale substrato energetico e circolano nel plasma come acidi grassi liberi legati all'albumina. In laboratorio si dosano dopo precipitazione delle proteine plasmatiche, quantificando la quota lipidica libera residua. A livello epatico attivano vie intracellulari e fattori di trascrizione, tra cui SREBP e PPAR gamma, che favoriscono l'accumulo di trigliceridi, fosfolipidi e altri lipidi, con processi fibrogenici e tossicità epatocellulare.
+
+M: La NAFLD è un accumulo lipidico intraepatocitario superiore al cinque per cento in soggetti senza abuso cronico di alcol o altre cause di steatosi. È generalmente benigna. La NASH è la steatoepatite non alcolica, con o senza fibrosi, e può progredire verso cirrosi, insufficienza epatica ed epatocarcinoma. Nella steatosi semplice non c'è infiammazione significativa; nella steatoepatite c'è, e istologicamente può essere indistinguibile dalla steatoepatite alcolica.
+L: Quanto è diffusa?
+M: È la malattia cronica del fegato più frequente nei Paesi occidentali. In Europa ha una prevalenza del venti-trenta per cento negli adulti, fino al settanta per cento nei diabetici. Si diagnostica più spesso tra i cinquanta e i sessant'anni; la relazione con il sesso non è chiara.
+
+M: I pazienti, soprattutto con NASH, hanno spesso componenti della sindrome metabolica: obesità centrale, ipertensione, dislipidemia, insulino-resistenza. Ma l'associazione con le malattie cardiovascolari sembra indipendente dalla sindrome metabolica. Altre condizioni associate: sindrome dell'ovaio policistico, ipotiroidismo, apnea ostruttiva del sonno, ipopituitarismo e ipogonadismo.
+L: Una nota sul nome?
+M: Una nota della sbobina riferisce che a maggio duemilaventisei la sindrome dell'ovaio policistico è stata rinominata PMOS, sindrome ovarica poliendocrina metabolica, per sottolineare che non è solo un problema ovarico ma endocrino-metabolico sistemico.
+L: Sintomi?
+M: Spesso aspecifici: astenia, malessere, dolore addominale diffuso, riscontro occasionale di modesti aumenti delle transaminasi con steatosi all'imaging. Il quadro tipico di laboratorio è un modesto aumento delle ALT con rapporto AST su ALT inferiore a uno. Ma la specificità delle transaminasi è limitata. La presenza di autoanticorpi ANA e ASMA può suggerire epatopatie autoimmuni.
+
+M: Rispondi: differenza tra steatosi semplice e NASH, e rapporto AST su ALT tipico della NAFLD.
+M: Controllo. La steatosi semplice non ha infiammazione significativa, la NASH sì, con rischio di fibrosi e cirrosi. Nella NAFLD AST su ALT è sotto uno.
+
+M: Dopo aver escluso l'abuso cronico di alcol: pannello sierologico per le epatiti virali, quadro lipidico, metabolismo del ferro con sideremia, ferritina e saturazione della transferrina per escludere emocromatosi, emocromo completo, autoanticorpi ANA e ASMA, esami della coagulazione PT e aPTT, diagnosi sul consumo di alcol e farmaci e diagnosi radiologica.
+L: L'ecografia basta?
+M: L'ecografia addominale evidenzia la steatosi, e anche TAC e risonanza, ma nessuna distingue la NAFL dalla NASH. Servono infiltrazione grassa all'imaging, esclusione di altre cause, assenza di segni di cirrosi e basso rischio di fibrosi avanzata. Se questi criteri non sono soddisfatti serve la biopsia, per la conferma e per stabilire la gravità.
+L: Le note?
+M: L'emocromo è un esame utile che dà tante informazioni diagnostiche. Nei pazienti stabili non in terapia anticoagulante il monitoraggio routinario di PT, INR e aPTT ha utilità limitata, mentre nel paziente non noto o in urgenza serve per la valutazione pre-procedurale e perché alterazioni possono indicare epatopatia non diagnosticata. Il fibrinogeno dà informazioni complementari; il D-dimero si chiede solo per sospetta trombosi venosa profonda o embolia polmonare.
+
+M: L'abuso cronico di alcol può dare steatosi, epatite alcolica, cirrosi ed evoluzione verso epatocarcinoma. Per abuso cronico si intende convenzionalmente più di circa duecentodieci grammi a settimana nell'uomo o centoquaranta nella donna per almeno due anni. Una nota spiega che duecentodieci grammi a settimana equivalgono a circa due litri di vino a settimana, cioè poco più di due-tre unità alcoliche al giorno.
+L: Quanto è diffuso?
+M: Nel mondo occidentale interessa circa il diciotto-venti per cento della popolazione. In circa il novanta per cento di chi abusa cronicamente si sviluppa steatosi, anche dopo poche settimane di assunzione regolare. Circa un terzo evolve verso steatoepatite alcolica, circa il dieci per cento sviluppa cirrosi.
+
+M: La steatosi isolata è asintomatica o con modesta epatomegalia. L'epatite alcolica ha gravità variabile, fino all'ittero. La cirrosi alcolica dà astenia, edemi declivi, disturbi gastrointestinali aspecifici, eritema palmare e segni di ipertensione portale e insufficienza epatica cronica.
+L: Il laboratorio?
+M: Citolisi con aumento delle transaminasi, con AST su ALT maggiore di uno e spesso maggiore di due, per un aumento più marcato dell'AST. Il rapporto sopra due è fortemente suggestivo di eziologia alcolica. L'entità dell'aumento è variabile e non sempre proporzionale alla gravità. La gamma-GT è sensibile ma poco specifica. Altre alterazioni: aumento dell'MCV, cioè macrocitosi, possibile neutropenia, aumento della VES e prolungamento dei tempi di coagulazione, l'INR.
+L: Come si valuta il paziente?
+M: Con anamnesi quantitativa e qualitativa dell'alcol e dei pattern giornalieri e settimanali; esame obiettivo con epatomegalia, spider nevi, ascite, splenomegalia, ginecomastia, ittero, eritemi palmari; pannello con AST, ALT, bilirubina, fosfatasi alcalina, gamma-GT, emocromo, albumina, PT e INR, nessuno dei quali è diagnostico da solo. Poi si escludono altre cause: HBsAg, HBeAg e anti-HCV per le epatiti virali; ferritina e saturazione della transferrina per l'emocromatosi; IgG totali, ANA, ASMA e anti-LKM uno per l'epatite autoimmune. La diagnosi differenziale comprende epatite virale cronica, emocromatosi, cirrosi biliare primitiva, colangite sclerosante primitiva ed epatiti autoimmuni.
+
+M: Prima: NAFLD e NASH, definizione, epidemiologia e laboratorio. Seconda: epatopatia alcolica, soglie di abuso e pattern di laboratorio. Terza: esami da richiedere nel sospetto di epatopatia non alcolica e di epatopatia alcolica.

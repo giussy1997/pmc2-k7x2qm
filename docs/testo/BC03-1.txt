@@ -1,0 +1,38 @@
+EPISODIO BC03-1
+TITOLO Biochimica clinica 3 (1/5): fibrosi epatica e cirrosi, marcatori e score
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 27/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC03-indagini-laboratoristiche-delle-epatopat.pdf, pagine 1-6 del file (tabelle dei marcatori diretti, score, eziologia della cirrosi)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: La fibrosi epatica è un processo di deposizione di tessuto cicatriziale nel fegato. Altera architettura e funzione: si perde parenchima sano, quello che contribuisce a tutte le attività biochimiche e metaboliche del fegato. Ricordiamo che il fegato è il principale organo emuntorio, sintetizza proteine come albumina e fattori della coagulazione, partecipa al ciclo dell'urea e al metabolismo di zuccheri e lipidi, tramite le lipoproteine.
+L: Cosa si deposita?
+M: Collagene di tipo uno, tre, cinque e nove, fibronectina, laminina ed elastina. È una condizione dinamica che si instaura in anni e va valutata e monitorata perché può evolvere in cirrosi.
+L: Perché si innesca?
+M: Gli stimoli infiammatori iniziali possono essere epatiti alcoliche e non, infezioni, malattie autoimmuni, disordini colestatici e metabolici. Causano il rilascio di TNF e citochine infiammatorie, con angiogenesi, attivazione delle cellule stellate e deposizione di materiale fibrotico, quindi irrigidimento epatico e riduzione degli spazi portali. Nella cirrosi invece c'è un vero ribaltamento dell'architettura.
+
+M: La diagnosi si basa soprattutto sull'imaging, ma ci sono marcatori ematici. Marcatori indiretti, che riflettono alterazioni della funzione epatica: AST, ALT, gamma-GT, bilirubina totale, conta piastrinica, parametri della coagulazione cioè INR, PT e alfa due macroglobulina, e aptoglobina.
+L: E i diretti?
+M: Dimostrano l'accumulo di matrice extracellulare: acido ialuronico, laminina, collagene di tipo uno e tre, metalloproteasi e i loro inibitori tissutali, i TIMP, e fibronectina. Sono biomarcatori di sintesi o degradazione del collagene, glicoproteine della matrice, proteoglicani, glicosaminoglicani, e anche citochine e chemochine associate alla fibrogenesi. Presi singoli danno poca informazione, per questo si sono proposti pannelli che li combinano.
+
+M: Il primo è l'APRI, che usa AST e conta piastrinica: si calcola dalla AST rispetto al suo limite superiore di riferimento diviso per le piastrine. Nei pazienti con epatite C un cutoff di zero virgola sette ha sensibilità del settantasette per cento e specificità del settantadue per predire fibrosi significativa; il cutoff di uno ha sensibilità del settantasei e specificità del settantadue per predire cirrosi.
+L: Altri?
+M: L'Hepascore, calcolato da bilirubina totale, gamma-GT, acido ialuronico, alfa due macroglobulina, età e sesso. Il Fibrotest, che combina alfa due macroglobulina, aptoglobina, apolipoproteina A uno, gamma-GT, bilirubina totale e ALT in una formula con buona predittività. E il NAFLD fibrosis score, che integra marcatori indiretti con il BMI e la presenza di diabete. Esistono software e pagine web per calcolarli.
+L: Basta un marcatore per diagnosticare?
+M: No: nessun marcatore è direttamente diagnostico perché mancano di specificità e sensibilità. Si combinano marcatori diretti e indiretti, pannelli, imaging, proteomica e metabolomica ed eventualmente biopsia per stadiare. Il laboratorio contribuisce molto alla valutazione complessiva e alla stratificazione dei pazienti.
+
+M: Rispondi: differenza tra marcatori diretti e indiretti di fibrosi, e un esempio di score.
+M: Controllo. Diretti: matrice extracellulare, per esempio acido ialuronico. Indiretti: funzione epatica, per esempio AST, piastrine. Score: APRI, Hepascore, Fibrotest, NAFLD fibrosis score.
+
+M: La cirrosi è il sovvertimento dell'architettura lobulare. Il primo criterio è Child-Pugh, che si basa su encefalopatia, ascite, bilirubina, albumina e tempo di protrombina. A ognuno si assegna uno, due o tre punti secondo il grado: per esempio l'ascite assente dà un punto, modesta due, moderato-severa tre. Una cirrosi scompensata con punteggio da dieci a quindici ha encefalopatia grave e disfunzione di tutti i marcatori di funzionalità epatica.
+L: E il MELD?
+M: Ha valore predittivo e diagnostico. Comprende formule complesse con albumina, creatinina, bilirubina, e varianti con gli elettroliti come il sodio.
+L: Come nascono questi score?
+M: Da modellizzazioni retrospettive: si analizza una popolazione, per esempio pazienti cirrotici di vari gradi, con correlazioni e si ottiene una formula. Una prima validazione, intrinseca, applica la formula ai pazienti della stessa popolazione, quindi il valore predittivo è altissimo. Serve poi una seconda validazione su nuovi reclutamenti, per confermare o modificare la formula. Esempio che fa il professore: il calcolo del filtrato glomerulare, modellizzato su una popolazione e poi ritoccato nel tempo.
+
+M: Nella cirrosi cambiano tutti i marcatori epatici. Transaminasi con modesta elevazione, con AST più delle ALT. La fosfatasi alcalina aumenta, ma meno che nelle colestasi. La gamma-GT è spesso alterata. La bilirubina varia: nelle cirrosi ben compensate di solito è normale, ma cambia con il decorso. Con la perdita di parenchima si alterano albumina e INR, e c'è trombocitopenia. Soprattutto nelle cirrosi da epatite si osserva ipergammaglobulinemia, senza picco monoclonale.
+L: A cosa serve l'elettroforesi delle sieroproteine?
+M: A riconoscere discrasie cellulari, cioè una componente monoclonale. Non si usa più per dosare le singole proteine: oggi ci sono metodi con anticorpi ricombinanti, ELISA, CLIA, turbidimetria e nefelometria, su multi-analizzatori che fanno un pannello su un solo campione. Resta fondamentale chiedere i dosaggi specifici in base al quesito clinico, per evitare errori e sprechi.
+
+M: Prima: marcatori di fibrosi epatica, diretti e indiretti, e score. Seconda: criteri di Child-Pugh e MELD, e come nascono questi score. Terza: alterazioni di laboratorio nella cirrosi.

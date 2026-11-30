@@ -1,0 +1,42 @@
+EPISODIO BC02-3
+TITOLO Biochimica clinica 2 (3/6): epatite B, virus e marcatori sierologici
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 21/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC02-ittero-parte-2-ed-epatopatie.pdf, pagine 8-10 del file (schema del virione e tabella dei marcatori sierologici)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: L'epatite B è causata da un virus a DNA della famiglia Hepadnaviridae e l'infezione può essere acuta o cronica. È un problema di salute pubblica globale: si stimano duecentoquarantotto milioni di portatori nel mondo. Nel mondo occidentale è abbastanza sotto controllo perché le giovani generazioni sono vaccinate, mentre nei Paesi emergenti resta importante.
+L: Come si trasmette?
+M: Per via sessuale, parenterale o perinatale.
+
+M: Ha un pericapside, con componenti lipidiche derivate dall'ospite, mentre le proteine antigeniche di superficie, HBsAg, sono codificate dal genoma virale. Ci sono proteine funzionali come la DNA polimerasi, che è un bersaglio della terapia antivirale. Poi il capside, o core, formato da una proteina strutturale che funge da antigene del core, HBcAg.
+L: E l'antigene E?
+M: Dallo stesso gene della proteina strutturale, dopo un taglio proteolitico, si genera l'antigene E, HBeAg, che è solubile e rilasciato nel siero. Infine il genoma: DNA circolare a doppio filamento incompleto.
+
+M: L'HBV non è un virus citopatico: non provoca direttamente danno cellulare con la sua proliferazione. La malattia epatica è dovuta soprattutto a meccanismi immunomediati: è la risposta immunitaria contro il virus a danneggiare le cellule.
+L: Incubazione?
+M: Da due a sei mesi, quindi l'esordio è insidioso. All'inizio della fase acuta c'è un'epatite subclinica senza ittero, poi l'epatite itterica, e in alcuni casi un'epatite fulminante, rara e ritenuta dovuta a una massiccia lisi immunomediata degli epatociti infetti.
+L: E la fase cronica?
+M: Può durare anni ed evolvere in cirrosi o carcinoma epatocellulare. Dopo la guarigione dall'infezione acuta l'eradicazione completa è rara: di solito permane una sub-infezione che tende alla cronicizzazione, con malattia e contagiosità per decenni.
+
+M: L'antigene di superficie HBsAg è il segno sierologico dell'infezione e il primo marcatore a comparire. Appare nel siero da una a dieci settimane dopo l'esposizione acuta, prima dei sintomi o dell'aumento dell'ALT, e di solito non è più rilevabile dopo due-quattro mesi, perché la risposta anticorpale porta alla clearance dell'antigene. Se persiste per più di sei mesi è indicazione di cronicizzazione.
+L: E poi?
+M: La scomparsa di HBsAg è seguita dalla comparsa degli anticorpi anti-HBs, che nella maggior parte dei pazienti persistono per tutta la vita e danno immunità a lungo termine.
+
+M: L'antigene core è intracellulare, si esprime negli epatociti infetti e non è rilevabile nel siero. L'anticorpo anti-HBc invece si trova durante tutta l'infezione. Nell'infezione acuta è prevalentemente di classe IgM, poi c'è lo switch verso le IgG.
+
+M: Rispondi: quale marcatore compare per primo, quando si parla di cronicizzazione e cosa indicano le IgM anti-HBc.
+M: Controllo. Compare per primo HBsAg. Cronicizzazione se persiste oltre sei mesi. Le IgM anti-HBc indicano l'infezione acuta.
+
+M: HBeAg è una proteina secretoria, in genere un marcatore di replicazione e di infettività. La sua presenza si associa a livelli elevati di DNA virale nel siero e a più alta trasmissione. La sieroconversione da HBeAg ad anti-HBe avviene precocemente nell'infezione acuta, prima della sieroconversione da HBsAg ad anti-HBs, ed è associata a riduzione del DNA virale e remissione della malattia epatica.
+L: E il DNA virale?
+M: Il dosaggio dell'HBV-DNA con Real Time PCR è uno dei marcatori più sensibili e specifici. La sua presenza indica replicazione. Dopo il recupero dall'epatite acuta di solito scompare dal siero, ma con la PCR può restare rilevabile per molti anni. È rilevabile anche nei pazienti con epatite cronica HBeAg-negativi, ma a livelli di solito più bassi che nei positivi.
+L: A cosa serve clinicamente?
+M: Nell'infezione cronica serve a valutare la replicazione e l'eleggibilità alla terapia antivirale: le indicazioni al trattamento si basano su malattia epatica attiva e alti livelli di HBV-DNA. Si usa anche per valutare la risposta al trattamento.
+
+M: Riassumendo. Diagnosi di epatite B acuta: HBsAg e IgM anti-HBc. All'inizio sono rilevabili marcatori di replicazione, HBeAg e HBV-DNA. Il recupero si accompagna alla scomparsa dell'HBV-DNA, alla sieroconversione da HBeAg ad anti-HBe e poi da HBsAg ad anti-HBs.
+L: Infezione pregressa?
+M: Anti-HBs e IgG anti-HBc. L'immunità da vaccino si riconosce solo dalla presenza di anti-HBs. L'infezione cronica si diagnostica dalla persistenza di HBsAg per più di sei mesi. HBeAg e HBV-DNA sierico si fanno solo dopo la prima fase diagnostica, per stabilire se il paziente è eleggibile alla terapia antivirale.
+
+M: Prima: struttura del virus e antigeni dell'epatite B. Seconda: come si interpretano i marcatori nell'infezione acuta, pregressa, cronica e dopo vaccino. Terza: perché l'HBV non è citopatico e come si genera il danno.

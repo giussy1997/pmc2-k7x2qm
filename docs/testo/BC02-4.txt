@@ -1,0 +1,48 @@
+EPISODIO BC02-4
+TITOLO Biochimica clinica 2 (4/6): epatite C, storia naturale, screening e diagnosi
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 21/05/2026
+DURATA_STIMATA 9 minuti
+PDF_ORIGINALE BC02-ittero-parte-2-ed-epatopatie.pdf, pagine 10-14 del file (decorso dell'infezione acuta e cronica, schema diagnostico)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Il virus dell'epatite C è un virus a RNA a singolo filamento della famiglia Flaviviridae. Si trasmette soprattutto per esposizione a fluidi biologici contaminati: sangue, secrezioni vaginali, sperma. Quindi aghi e siringhe, trasfusioni, piercing, agopunture, interventi odontoiatrici, endoscopia, rapporti sessuali non protetti. C'è anche la via perinatale durante il passaggio nel canale del parto, e l'uso parenterale di sostanze stupefacenti con aghi condivisi.
+L: E le trasfusioni oggi?
+M: La trasmissione è stata frequentemente correlata agli emocomponenti, ma quelli attuali sono molto sicuri grazie a screening ad alta sensibilità, con ricerca anticorpale e Real-Time PCR. L'HCV non è citopatico: il danno epatico è immunomediato.
+
+M: L'infezione acuta è nella maggior parte dei casi paucisintomatica o del tutto subclinica, nell'ottanta-novanta per cento. Quando ci sono sintomi sono aspecifici: ittero, nausea, urine scure, dolore al quadrante superiore destro. Le ALT sono tipicamente da moderate ad alte.
+L: E la cronicizzazione?
+M: È alta: interessa il cinquanta-ottanta per cento degli infetti. Solo il venti-cinquanta per cento guarisce. In pratica circa due terzi dei pazienti sviluppano una forma cronica. I meccanismi della persistenza virale non sono del tutto chiari: contano fattori virali e dell'ospite.
+L: Cosa peggiora la progressione?
+M: Coinfezioni come HIV o altri virus epatici, età di acquisizione sopra i cinquant'anni, alterazioni immunitarie, sesso maschile, etnia caucasica, invecchiamento, steatosi epatica, insulino-resistenza, fattori genetici e fattori epatolesivi come alcol e tossici. Una progressione più favorevole si ha con sesso femminile, giovane età all'infezione, transaminasi normali e assenza di alcol.
+L: Cosa ricorda il professore dell'insulino-resistenza?
+M: Non coincide con l'obesità ma è strettamente correlata perché hanno fattori patogenetici comuni, ed è un indicatore precoce di sindrome metabolica nei pazienti in sovrappeso.
+
+M: Nei primi mesi c'è una finestra sierologica con HCV-RNA e antigeni virali circolanti. Dopo circa tre-quattro mesi compaiono gli anticorpi anti-HCV. Nell'epatite acuta autolimitante l'infezione si risolve, l'RNA scompare e gli anticorpi possono persistere come segno di esposizione pregressa. Nella maggior parte dei casi invece si cronicizza: RNA persistente più anticorpi stabili.
+L: Come evolve?
+M: Circa il venti per cento dei pazienti con epatite cronica evolve in cirrosi. Nei cirrotici il rischio annuale di trasformazione neoplastica è circa il quattro per cento, con carcinoma epatocellulare, oppure si arriva a insufficienza epatica avanzata.
+
+M: Rispondi: percentuale di cronicizzazione dell'epatite C e rischio annuo di carcinoma nei cirrotici.
+M: Controllo. Cronicizza il cinquanta-ottanta per cento. Nel cirrotico il rischio è circa il quattro per cento all'anno.
+
+M: Anche se oggi esistono terapie molto efficaci, l'epatite C resta una patologia infettiva grave per l'alta tendenza alla cronicizzazione. Regione Lombardia ha avviato da tre anni un programma di screening rivolto soprattutto agli over cinquanta: nei prelievi di routine si propone il dosaggio degli anticorpi anti-HCV. Ha identificato molte infezioni croniche asintomatiche non diagnosticate e permette l'accesso precoce a terapie e a protocolli sperimentali.
+L: Il professore commenta lo screening in generale?
+M: Sì, in una nota: sottolinea l'importanza della medicina preventiva e degli screening su scala nazionale. Ricorda l'efficacia degli screening per il carcinoma mammario, per il colon-retto e per l'epatite virale, con buon rapporto costo-beneficio. È più critico sullo screening del carcinoma prostatico, per i limiti del PSA e della risonanza prostatica, con rischio di ipermedicalizzazione e sovradiagnosi. E ribadisce il ruolo del medico nel promuovere l'adesione agli screening.
+
+M: Le transaminasi possono aumentare anche molto, ma di solito non raggiungono i livelli altissimi di altre epatiti acute, e nell'infezione acuta variano ampiamente in tempi brevi, a differenza della cronica, dove sono spesso elevate ma stabili. Nei pazienti sintomatici iniziano a salire poco prima dei sintomi e prima che gli anticorpi siano rilevabili. Non tutti i pazienti hanno transaminasi alte alla presentazione, e la bilirubina totale può superare tre milligrammi per decilitro.
+L: Come si diagnostica?
+M: Principalmente con l'RNA virale in PCR, che di solito si positivizza dopo venti giorni e persiste per otto-dieci settimane: è il gold standard per sensibilità e precocità. Gli anticorpi anti-HCV diventano rilevabili solo dopo circa dodici settimane.
+L: Come si interpretano insieme?
+M: Anticorpi e RNA positivi: infezione cronica. RNA positivo senza anticorpi: infezione acuta precoce. Solo anticorpi positivi con RNA negativo: infezione pregressa risolta, ma non esclude una reinfezione. Entrambi negativi: nessun contatto, quindi suscettibilità.
+L: E se l'RNA è dubbio?
+M: Monitoraggio seriale: rivalutazione a quattro settimane; se positivo è un'infezione acuta, se resta negativo si controlla a sedici e a ventiquattro settimane per escluderla del tutto. Lo stesso protocollo si usa per la sorveglianza sanitaria: quando un operatore si punge o si taglia, parte automaticamente per vedere se il paziente è portatore.
+L: E i test ELISA?
+M: Rilevano gli anticorpi, diventano positivi già a otto settimane dall'esposizione e la maggior parte dei pazienti sieroconverte da due a sei mesi dopo. La positività anticorpale non distingue acuta da cronica.
+
+M: L'infezione cronica progredisce lentamente e può non dare malattia evidente. Il cinque-trenta per cento sviluppa cirrosi in venti-trent'anni, con rischio di emorragie varicose, ascite, encefalopatia e carcinoma epatocellulare, anche se molti cirrotici compensati restano stabili per anni.
+L: Come sono le ALT?
+M: Molto variabili nel tempo: fino a un terzo dei pazienti le ha normali, circa due terzi lievi aumenti, e solo il venticinque per cento supera due volte il limite superiore. C'è scarsa correlazione tra transaminasi e istologia. I livelli virali restano di solito costanti. Segni di cirrosi: aumento di bilirubina, ipoalbuminemia, calo delle piastrine.
+L: E l'alfa-fetoproteina?
+M: Può essere lievemente aumentata nell'infezione cronica senza implicare carcinoma o cirrosi: fino al quarantatré per cento dei cirrotici senza carcinoma ha un AFP tra dieci e cento nanogrammi per millilitro. Un AFP alto però richiede imaging del fegato per escludere il carcinoma.
+
+M: Prima: storia naturale dell'epatite C e fattori di progressione. Seconda: come si diagnostica e come si interpretano anticorpi e RNA. Terza: perché lo screening è utile e a chi è rivolto.

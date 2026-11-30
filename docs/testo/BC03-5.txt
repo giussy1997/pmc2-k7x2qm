@@ -1,0 +1,46 @@
+EPISODIO BC03-5
+TITOLO Biochimica clinica 3 (5/5): diagnosi di laboratorio dei disordini del GH, test di stimolo e di soppressione
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 27/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC03-indagini-laboratoristiche-delle-epatopat.pdf, pagine 19-22 del file (tabelle dei test di stimolo e delle terapie)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Con il GH alto si orienta la diagnosi verso l'acromegalia. L'aumento è facile da riconoscere, mentre dimostrare un difetto è più difficile perché, soprattutto nell'adulto, spesso è indosabile. In più il GH è rilasciato in modo pulsatile: un test in un solo momento della giornata di solito non è indicativo.
+L: Come si prelevano?
+M: Il campione si raccoglie al mattino, a digiuno, con il paziente in clinostatismo e a riposo da trenta minuti, perché esercizio e stress aumentano e cambiano i livelli.
+
+M: Dà un'idea dei valori medi di GH nella giornata: il GH è pulsatile, l'IGF-1 è più stabile. I valori dipendono da età e sesso. Si può chiedere insieme agli altri ormoni ipofisari, come PRL, FSH o LH, per supportare la diagnosi di disordini ipofisari. I metodi più usati sono radioimmunologici e con traccianti chemiluminescenti.
+L: Come si interpreta?
+M: Livelli normali indicano con alta probabilità assenza di anomalie del GH, ma va visto il contesto: alcune persone hanno IGF-1 normale con GHD. Se è ridotto, è probabile un GHD, ma ci sono altre cause di riduzione: deficit nutrizionali come l'anoressia nervosa, malattie croniche renali o epatiche, produzione di forme inattive di GH e alte dosi di estrogeni. Livelli elevati indicano di solito aumento di GH. In pubertà e gravidanza è normale avere GH e IGF-1 aumentati; altrimenti sono molto spesso dovuti a tumori ipofisari.
+L: A cosa serve nel follow-up?
+M: Nel monitoraggio dei tumori GH-secernenti. Dopo la rimozione chirurgica, se l'IGF-1 è ancora elevato l'intervento potrebbe non essere stato pienamente efficace. Concentrazioni decrescenti durante terapie farmacologiche o radioterapia indicano che il trattamento abbassa la produzione. Nel lungo termine un aumento può indicare una recidiva.
+
+M: Sono molto informativi. Si preleva un campione dopo digiuno di dieci-dodici ore, si somministra sotto supervisione medica una sostanza che stimola il rilascio dell'ormone e si fa un prelievo seriato.
+L: Qual è il test principale?
+M: Il test di ipoglicemia indotta da insulina, l'ITT, considerato il gold standard. Con l'ipoglicemia, sani e pazienti hanno un picco di GH entro sessanta minuti che dura un paio d'ore. Nel difetto di secrezione dell'adulto il picco è inferiore a cinque nanogrammi per millilitro, un valore molto basso. È molto sensibile, ma poco standardizzabile e poco riproducibile.
+L: Altri test?
+M: Il test al glucagone, i test con arginina o clonidina, e un test potenziato con GHRH più arginina: il GHRH stimola sintesi e rilascio di GH e l'arginina ne potenzia l'effetto inibendo il rilascio ipotalamico di somatostatina.
+
+M: Serve per diagnosticare l'eccesso di GH e per controllare i pazienti in terapia. Si usa il carico orale di glucosio. Dopo digiuno di dieci-dodici ore: prelievo basale, poi settantacinque grammi di glucosio in trecento millilitri d'acqua, poi prelievi a trenta, sessanta, novanta e centoventi minuti. Il glucosio attiva la secrezione di somatostatina, che inibisce il GH.
+L: Risultati?
+M: Nei sani, dopo un'ora il GH è inferiore a un nanogrammo per millilitro. Nell'ipersecrezione i livelli non scendono mai sotto uno.
+
+M: Rispondi: quale test conferma l'eccesso di GH e con quale soglia, e quale test conferma il deficit.
+M: Controllo. L'eccesso: OGTT con GH non soppresso sotto un nanogrammo per millilitro. Il deficit: test di stimolo, per esempio l'ITT con picco sotto cinque.
+
+M: Nel bambino la diagnosi si basa su criteri auxologici, cioè ritardo di statura, di dentizione e di sviluppo, oltre a clinica e laboratorio. Esistono varianti normali: persone che crescono meno perché producono fisiologicamente meno GH. Un bambino è di bassa statura sotto il terzo percentile o sotto due deviazioni standard.
+L: Soglia di laboratorio?
+M: Con sospetto di difetto di GH, la diagnosi è classicamente posta quando il GH non supera il valore di dieci dopo due stimoli farmacologici. Il difetto si diagnostica solo con test di stimolo.
+L: E nell'adulto?
+M: Non è semplice perché i sintomi sono aspecifici. Vanno indagati gli adulti con almeno una di queste condizioni: pregresso intervento ipofisario, tumori o granulomi della regione ipotalamo-ipofisaria, irradiazione cranica, evidenza radiologica di lesione ipofisaria, trauma cranico, GHD insorto nell'infanzia, ridotti livelli di IGF-1, che è la condizione più rara.
+
+M: La diagnosi è spesso tardiva, circa dieci anni dopo i primi sintomi, perché le alterazioni sono lentissime. Con il sospetto clinico, si conferma con GH basale elevato, IGF-1 elevato e mancata soppressione del GH sotto un nanogrammo a una e due ore da settantacinque grammi di glucosio.
+L: Come è la secrezione?
+M: Resta episodica, ma con picchi aumentati per numero, durata e ampiezza. Il GH basale è sempre dosabile: per la diagnosi serve il riscontro ripetuto, in più prelievi, di GH basale sopra cinque nanogrammi per millilitro. L'IGF-1 è l'esame di laboratorio più sensibile perché è sempre elevato.
+L: E dopo?
+M: La diagnosi di localizzazione con TAC e risonanza per l'adenoma ipofisario, e il dosaggio delle altre tropine: PRL, TSH, ACTH, LH, FSH. Per esempio, nel venticinque per cento dei pazienti aumenta la prolattina. Se si sospetta secrezione ectopica di GH o GHRH da un tumore extracranico, si cerca con radiografia del torace, ecografia addominale e così via. Essendo una malattia sistemica, si valutano le complicanze, soprattutto cardiovascolari.
+
+M: Il professore non ha trattato le terapie: nella sbobina sono riportate dalle slide, in tre tabelle, per il GHD del bambino, il GHD dell'adulto e l'acromegalia. Vanno studiate sul materiale.
+
+M: Prima: come si interpreta l'IGF-1 e a cosa serve nel follow-up. Seconda: test di stimolo e di soppressione del GH. Terza: diagnosi di acromegalia e di GHD nell'adulto.

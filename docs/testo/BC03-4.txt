@@ -1,0 +1,44 @@
+EPISODIO BC03-4
+TITOLO Biochimica clinica 3 (4/5): ipofisi, ormone della crescita e IGF-1, deficit e acromegalia
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 27/05/2026
+DURATA_STIMATA 10 minuti
+PDF_ORIGINALE BC03-indagini-laboratoristiche-delle-epatopat.pdf, pagine 14-19 del file (schema degli ormoni ipofisari e delle azioni del GH)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Una digressione del professore. L'endocrinologia dipende fortemente dal laboratorio: la diagnosi di diabete è pressoché totalmente di laboratorio, con almeno tre prelievi a distanza di tempo in condizioni standardizzate. L'emoglobina glicata ha il vantaggio di indicare un'alterazione dell'omeostasi glicemica per più di cento giorni.
+L: Perché i criteri si stringono?
+M: Perché il diabete, soprattutto di tipo due, è ormai una pandemia mondiale: i criteri sono più rigidi per intervenire prima. Lo stesso per il cutoff di duecento del colesterolo, abbassato negli anni con miglioramento della salute globale.
+
+M: Si distinguono ipofisi anteriore, o adenoipofisi, e posteriore, o neuroipofisi. L'adenoipofisi produce sei ormoni: ormone della crescita GH, prolattina, ormone adrenocorticotropo ACTH, ormone luteinizzante LH, follicolo-stimolante FSH e tireostimolante TSH. Ognuno ha un organo bersaglio specifico. L'ipofisi secerne un ormone che stimola un organo bersaglio, ed è retroinibita da quell'ormone o da altri con un feedback negativo.
+
+M: Il GH è formato da centonovantuno aminoacidi ed è secreto dall'adenoipofisi. La secrezione è pulsatile, ogni quattro ore circa, con picchi frequenti e intensi nella prima fase del sonno, e circa il settanta per cento della secrezione giornaliera avviene durante il sonno.
+L: Chi lo regola?
+M: Ormoni stimolanti, il GHRH, e inibitori, la somatostatina. Anche dopamina, serotonina, acetilcolina, steroidi sessuali e oppioidi endogeni stimolano. La noradrenalina ha un doppio effetto: aumenta il GH con la via alfa-adrenergica e lo inibisce con i recettori beta. Il bersaglio che chiude il feedback negativo è l'IGF-1.
+L: Con l'età?
+M: La secrezione è inversamente correlata all'età: alta nel bambino e in pubertà, poi cala. Nel cinquanta per cento circa degli adulti sani e nella maggior parte degli anziani il GH è indosabile con i metodi immunometrici standard. È più alto nelle donne e aumenta con esercizio fisico, stress, traumi e sepsi.
+
+M: L'emivita è di venti-venticinque minuti. È metabolizzato soprattutto dal fegato e un po' dal rene. La funzione principale è promuovere la crescita somatica e tissutale. Molti effetti acuti sono insulino-simili. Agisce direttamente su un recettore, molto espresso in fegato e cartilagine, e indirettamente tramite l'IGF-1, la cui sintesi stimola soprattutto nel fegato.
+L: Cosa fa nei vari tessuti?
+M: Aumenta la sintesi proteica, attiva la lipolisi, antagonizza l'insulina e favorisce l'insulino-resistenza. Nel fegato aumenta IGF-1, gluconeogenesi e insulino-resistenza. Nel tessuto adiposo favorisce lipolisi, resistenza all'insulina e fibrosi. Nel muscolo aumenta sintesi proteica, produzione locale di IGF-1 e insulino-resistenza. Nell'ippocampo regola la funzione sinaptica, la neuroplasticità e la memoria, con effetto neuroprotettivo. Nell'ipotalamo aumenta il senso di fame, la termogenesi, la neuroinfiammazione. Inoltre causa ritenzione di sodio, potassio e acqua.
+
+M: Una volta in circolo l'IGF-1 agisce come un ormone con recettori quasi ubiquitari, ma è prodotto anche nei tessuti bersaglio, soprattutto la cartilagine, dove agisce in modo autocrino e paracrino. I livelli aumentano in pubertà, con picco intorno ai sedici anni, e calano fino all'ottanta per cento negli anziani. Nelle donne sono in genere più alti.
+L: Cosa lo altera?
+M: Poiché il GH è il principale regolatore, ipopituitarismo o deficit dei recettori del GHRH o del GH riducono l'IGF-1. Nell'obeso il GH è molto ridotto, come nel deficit grave, ma l'IGF-1 resta conservato: cambia la soglia del feedback. Nel digiuno prolungato, nell'anoressia nervosa e nella malnutrizione cronica, il GH aumenta e l'IGF-1 cala.
+
+M: Rispondi: perché si misura l'IGF-1 e non solo il GH, e cosa succede all'asse GH, IGF-1 nel digiuno.
+M: Controllo. Il GH è pulsatile, l'IGF-1 è stabile e riflette la media. Nel digiuno aumenta il GH e cala l'IGF-1.
+
+M: Il GHD è una carenza patologica di GH: nel bambino riduce la crescita, nell'adulto aumenta il grasso e riduce la massa muscolare, con mancanza di energia e difficoltà di concentrazione. Nel bambino i segni sono bassa statura, tratti infantili persistenti, ritardo della dentizione, micropene e aumento del grasso sottocutaneo su fianchi e addome.
+L: Cause?
+M: Congenite: malformazioni strutturali del cervello, mutazioni dell'asse ipotalamo-ipofisario o del recettore del GHRH, insensibilità periferica al GH, con GH normale o alto, IGF-1 ridotto e a volte ridotte proteine leganti il GH, le GHBP. Acquisite: adenomi ipofisari, e meno frequentemente irradiazione cranica, trauma, infezioni del sistema nervoso e sarcoidosi. Il deficit può essere isolato o combinato con altre tropine, in genere per mutazioni dei fattori di trascrizione Pit-1 e Prop-1.
+
+M: Nell'adulto il difetto è spesso secondario a chirurgia ipofisaria, tumori e radioterapia, oppure a un difetto dell'età evolutiva. Nell'insufficienza ipofisaria acquisita la perdita di riserva di GH precede gli altri deficit, nell'ordine GH, LH e FSH, TSH e infine ACTH. Non c'è un quadro caratteristico: aumento del grasso, riduzione della massa muscolare e della densità ossea con osteopenia, e peggioramento delle prestazioni fisiche. I difetti dell'adulto sono subdoli e lenti.
+L: E l'eccesso?
+M: L'acromegalia è una sindrome cronica da ipersecrezione di GH nell'adulto. Nel giovane in crescita dà gigantismo. Nell'adulto le diafisi non possono più allungarsi, quindi aumentano i volumi di ossa, tessuti molli e parti distali: ingrossamento di mani e piedi, lingua, prognatismo con malocclusione, cambiamento dei tratti del volto, che il professore chiama facies acromegalica, e organomegalia con alterazione funzionale.
+L: Prognosi?
+M: Mortalità tre volte superiore alla popolazione generale per malattie cardiovascolari, cerebrovascolari e respiratorie. Inizia di solito prima dei quarant'anni ma si riconosce anche dieci anni dopo, per i pochi sintomi iniziali.
+L: Cause?
+M: Nel novantacinque per cento un adenoma ipofisario secernente GH. Casi rarissimi di ipersecrezione di GHRH, intracranica o extracranica, più spesso carcinoidi bronchiali, e casi di secrezione ectopica di GH da tumori pancreatici, ovarici, polmonari o ematologici.
+
+M: Prima: regolazione e azioni del GH. Seconda: IGF-1, significato e variazioni. Terza: deficit di GH nel bambino e nell'adulto, e acromegalia.

@@ -1,0 +1,42 @@
+EPISODIO BC02-2
+TITOLO Biochimica clinica 2 (2/6): epatopatie ereditarie, introduzione alle epatiti, epatite A
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 21/05/2026
+DURATA_STIMATA 8 minuti
+PDF_ORIGINALE BC02-ittero-parte-2-ed-epatopatie.pdf, pagine 4-8 del file
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Le principali malattie epatiche di origine genetica sono tre: emocromatosi ereditaria, deficit di alfa uno antitripsina e morbo di Wilson.
+
+M: È molto comune negli individui caucasici, circa uno su duecentocinquanta, ed è per lo più asintomatica all'esordio. L'età tipica è dopo i quarant'anni nei maschi e tra i cinquanta e i sessant'anni nelle femmine. È caratterizzata da deposito di ferro negli organi parenchimatosi.
+L: Qual è la forma più frequente?
+M: Il tipo uno, causato da mutazioni del gene HFE, la cui proteina è importante per la gestione del ferro. Nei caucasici la mutazione puntiforme più comune è C282Y, cioè la sostituzione di una cisteina con una tirosina in posizione 282. Si accumula ferro in modo incontrollato per due motivi: aumentato assorbimento intestinale e perdita di regolazione dell'assorbimento in relazione ai depositi.
+L: Sintomi?
+M: Anormalità dei test epatici, debolezza e letargia, iperpigmentazione cutanea con cute bronzea, diabete mellito, artralgia, impotenza nei maschi e anormalità elettrocardiografiche.
+L: E la diagnosi?
+M: Saturazione della transferrina, cioè ferro su TIBC, sopra il quarantacinque per cento. Ferritina molto alta, sopra mille microgrammi per litro. Test genetico, poco sensibile nei pazienti italiani. Biopsia epatica, che mostra l'accumulo di ferro ed è il gold standard. Attenzione: la sideremia non è diagnostica.
+
+M: L'alfa uno antitripsina è una serpina, cioè un inibitore delle serin-proteasi, soprattutto delle elastasi, con cui forma complessi irreversibili che la inattivano. È sintetizzata nel fegato e in piccole quantità nei monociti. È una proteina di fase acuta, probabilmente modulata dall'interleuchina sei.
+L: Cosa causa il deficit?
+M: Danno polmonare ed epatopatia: nel fegato si accumula una forma anomala della proteina, con aggregati insolubili negli epatociti. In laboratorio si vede una diminuzione della banda alfa uno all'elettroforesi sierica, che però non è diagnostica. Nell'eterozigosi si ha uno sdoppiamento.
+
+M: Rispondi: criteri diagnostici dell'emocromatosi e perché la sideremia non basta.
+M: Controllo. Saturazione della transferrina sopra il quarantacinque per cento, ferritina sopra mille, biopsia come gold standard. La sideremia non è diagnostica.
+
+M: È un difetto del metabolismo di escrezione del rame. Lo screening si fa con il dosaggio della ceruloplasmina sierica, ridotta nell'ottantacinque per cento dei pazienti.
+L: Altri test?
+M: Ceruloplasmina insieme alla ricerca di anemia emolitica Coombs-negativa. Rame sierico ed escrezione urinaria di rame, sopra cento microgrammi nelle ventiquattro ore. Esame oculare per cercare attorno alla pupilla l'anello di Kayser-Fleischer, bluastro, per accumulo di rame. Biopsia epatica per i livelli epatici di rame. Conferma genetica.
+
+M: Le epatiti sono un vasto gruppo di malattie caratterizzate da infiammazione del fegato. Cause: infezioni da virus epatotropi, la forma più frequente, abuso di alcol, farmaci, sostanze stupefacenti e alterazioni del sistema immunitario, cioè le epatiti autoimmuni. Possono essere acute o croniche, e cronica significa durata oltre sei mesi.
+L: I virus principali?
+M: I virus epatotropi hanno un forte tropismo per il fegato, sede principale della replicazione. Sono A, B, C, D ed E. Esistono anche virus non specifici del fegato che possono comunque causare epatite acuta, e alcune epatiti virali sono legate a risposte immunomediate. Prima dell'obbligo vaccinale per l'epatite B, negli anni ottanta, l'epatite B era la più importante malattia a trasmissione sessuale, più dell'HIV. L'epatite C è legata soprattutto allo scambio di emocomponenti.
+
+M: È causata da un virus a RNA della famiglia Picornaviridae. Si trasmette per via oro-fecale, con cibi o acqua contaminati o per contatto con persone infette. Fattore di rischio importante: i viaggi in aree ad alta endemia. In Italia l'endemicità oggi è medio-bassa, grazie ai miglioramenti igienici e socioeconomici.
+L: Come si manifesta?
+M: Il virus si replica nel citoplasma degli epatociti e il danno è il risultato della risposta immunitaria dell'ospite. L'incubazione è in media ventotto giorni, da quindici a cinquanta. Più del settanta per cento degli adulti infetti ha una malattia sintomatica, con nausea, vomito, anoressia, febbre, malessere e dolore addominale.
+L: Gli esami?
+M: Aumento dell'ALT, della bilirubina, in modo modesto, e della fosfatasi alcalina. L'ALT sale prima della bilirubina e raggiunge il picco circa un mese dopo l'esposizione. La bilirubina cala entro due settimane dal picco. Il recupero biochimico-clinico completo si ha entro due o tre mesi nell'ottantacinque per cento dei pazienti, e il recupero completo entro sei mesi in quasi tutti.
+L: Cronicizza?
+M: No: tranne nei casi molto gravi è autolimitante e i guariti sono immuni a vita. La diagnosi si basa sulle IgM anti-HAV, che hanno il picco più o meno insieme all'ALT. Dopo qualche settimana calano e aumentano le IgG anti-HAV, responsabili dell'autolimitazione e dell'immunità.
+
+M: Prima: emocromatosi ereditaria, genetica, clinica e diagnosi. Seconda: deficit di alfa uno antitripsina e morbo di Wilson, come si cercano. Terza: epatite A, trasmissione, decorso e diagnosi.

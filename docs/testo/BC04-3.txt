@@ -1,0 +1,48 @@
+EPISODIO BC04-3
+TITOLO Biochimica clinica 4 (3/7): SIADH, test di deprivazione idrica, copeptina, terapia
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 28/05/2026
+DURATA_STIMATA 10 minuti
+PDF_ORIGINALE BC04-indagini-laboratoristiche-delle-patolog.pdf, pagine 9-16 del file (nomogramma del test di deprivazione, algoritmo della copeptina)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: La SIADH è un raro disordine con livelli di ADH inappropriatamente elevati, iposmolalità plasmatica e iperosmolalità urinaria, per un'alterazione dell'osmoregolazione. È una frequente causa di iponatriemia nell'adulto, cioè sodio sotto centotrentacinque millimoli per litro.
+L: Cause?
+M: Neuroipofisaria o ectopica; la ectopica è la più frequente ed è dovuta a neoplasie. Nella forma neuroipofisaria: disordini neurologici o neurochirurgici, cioè infezioni come meningiti, encefaliti, ascessi, AIDS, herpes; cause vascolari come trombosi, emorragia subaracnoidea o subdurale, arterite temporale; psicosi, idrocefalo, cause post-chirurgiche, sindrome di Guillain-Barré. Farmaci: morfina, carbamazepina, antidepressivi triciclici, fenotiazine, aloperidolo, inibitori della ricaptazione della serotonina, MDMA o ecstasy, ciclofosfamide, FANS. Malattie polmonari: tubercolosi, polmoniti, asma, atelettasia, pneumotorace, HIV.
+L: Ectopica?
+M: Microcitoma polmonare, tumori nasofaringei, gastrointestinali e pancreatici, del tratto genitourinario, mesotelioma, linfomi e sarcomi. Infine amplificazione degli effetti dell'ADH a livello recettoriale da farmaci, come ciclofosfamide e clorpropamide.
+
+M: Il professore fa un inciso. L'abuso di sostanze comprende l'abuso di molti farmaci: psicotropi, antidepressivi, benzodiazepine, ansiolitici, facilmente reperibili. Una circolare recente del Ministero della Salute segnala un uso inappropriato di FANS e di paracetamolo nei giovani, con casi gravi in Italia e in Europa. Già a cinquecento milligrammi il paracetamolo ha un effetto sistemico importante, e se associato ad alcolici l'effetto può essere disastroso per fegato e rene.
+
+M: Più ADH significa più riassorbimento di acqua libera nel nefrone distale. Ne derivano ipervolemia extracellulare, aumento del peptide natriuretico atriale, ridotta attività reninica plasmatica e maggiore escrezione urinaria di sodio, che bilancia l'ipervolemia ma aggrava l'iponatriemia.
+L: Conseguenze?
+M: L'iponatriemia aumenta il volume intracellulare in tutti gli organi, cervello compreso. Se si sviluppa lentamente i pazienti non hanno manifestazioni chiare, per i meccanismi di compenso; se il sodio scende bruscamente si hanno gravi manifestazioni neurologiche.
+L: Un consiglio sugli elettroliti?
+M: Il professore dice che gli elettroliti classici, sodio, potassio, calcio e cloro, non si negano a nessuno, ma la maggior parte delle richieste ambulatoriali serve a poco, perché un paziente in buone condizioni difficilmente ha alterazioni gravi di potassio o sodio. Ha più senso chiedere il calcio. Costano poco, ma vanno richiesti con criteri che giustifichino un sospetto di disturbo elettrolitico.
+
+M: Esame delle urine delle ventiquattro ore: volume, con poliuria sopra due virgola cinque litri al giorno; osmolarità urinaria normale trecento-ottocento milliosmoli per chilo; peso specifico da mille cinque a mille venti.
+L: E l'ADH plasmatico?
+M: Va sempre valutato rispetto all'osmolalità plasmatica e urinaria. Con buona idratazione è tra uno virgola cinque e sei picogrammi per millilitro; con introito libero di liquidi si sopprime fino al limite di sensibilità. Il dosaggio è molto complesso: basso peso molecolare, circa un kilodalton, emivita brevissima, legame alle piastrine oltre il novanta per cento, instabilità in vitro e sensibilità alla centrifugazione ad alta velocità. L'osmolalità plasmatica normale è duecentottantacinque-duecentonovantacinque.
+
+M: Privazione di acqua per sette-quattordici ore, monitorando ogni ora peso corporeo, osmolalità plasmatica o natriemia, volume urinario e osmolalità urinaria. Si interrompe con calo ponderale sopra il cinque per cento o osmolalità plasmatica sopra o uguale a trecento.
+L: Come si legge?
+M: Se alla fine le urine non si concentrano, il paziente ha un grave diabete insipido ipofisario o nefrogenico. Per distinguere si dà desmopressina e si ripete l'osmolalità urinaria ogni ora per due ore: un aumento sopra trecento indica diabete insipido ipofisario grave, nessuna variazione indica nefrogenico. Il professore ha letto anche il nomogramma che permette di arrivare alla forma specifica.
+L: E se le urine si concentrano?
+M: Dalle slide: se le urine si concentrano prima che osmolalità o natriemia superino i limiti, per distinguere polidipsia primaria, diabete insipido ipofisario parziale e nefrogenico parziale si aggiunge il dosaggio dell'ADH durante infusione di soluzione salina ipertonica al tre per cento a zero virgola zero cinque millilitri per chilo al minuto. Osmolalità o natriemia ogni trenta minuti; quando superano il limite, di solito dopo sessanta-novanta minuti, si dosa l'ADH e si termina. Si interpreta con un nomogramma.
+
+M: Rispondi: quando si interrompe il test di deprivazione e come si distingue ipofisario da nefrogenico.
+M: Controllo. Calo ponderale sopra cinque per cento o osmolalità sopra trecento. Con desmopressina le urine si concentrano nell'ipofisario e non cambiano nel nefrogenico.
+
+M: È usata da poco per la diagnosi differenziale. È una glicoproteina che origina dalla pre-pro-vasopressina, formata da ADH, neurofisina due e copeptina, sintetizzata nei neuroni paraventricolari e tagliata durante il trasporto assonale. Immagazzinate nei granuli della neuroipofisi, vengono secrete in quantità equimolare. La funzione biologica è poco chiara: forse aiuta la corretta conformazione dell'ADH.
+L: Perché è meglio dell'ADH?
+M: Emivita più lunga e maggiore stabilità preanalitica: il campione si conserva almeno sette giorni a temperatura ambiente e quattordici a quattro gradi. Dosaggio immunometrico.
+L: L'algoritmo?
+M: Dalle slide. La copeptina rende superfluo il test di deprivazione nel diabete insipido nefrogenico. Dopo deprivazione di otto ore, copeptina sotto due virgola sei picomoli per litro indica diabete insipido centrale completo. Con copeptina basale sotto ventuno virgola quattro, senza deprivazione, si valuta la risposta a uno stimolo osmotico che porti il sodio sopra centoquarantasette, per esempio la salina al tre per cento: dopo lo stimolo, valori sotto quattro virgola nove suggeriscono un centrale parziale, valori da quattro virgola nove in su una polidipsia primaria. L'algoritmo di Timper è un'evoluzione di quello di Fenske, basato sul rapporto copeptina su sodio.
+
+M: Il diabete insipido si sospetta con minzione frequente, enuresi, nicturia o sete persistente. Si fa l'esame delle urine delle ventiquattro ore: volume sopra due virgola cinque litri è poliuria. Escluse le cause comuni, farmaci antidiuretici e diabete mellito, si valuta con deprivazione idrica o copeptina. Poi la risonanza per tumori, infezioni, emorragie, infarti e idrocefalo.
+L: Terapia?
+M: Il centrale non complicato si tratta con desmopressina, che agisce sui recettori dell'ADH e riduce il flusso urinario in modo dose-dipendente. Il nefrogenico con diuretico tiazidico e o amiloride e dieta povera di sodio.
+L: E la SIADH?
+M: La diagnosi è per esclusione: iponatriemia ipotonica con euvolemia, cioè assenza di tachicardia e secchezza delle mucose o di edemi e ascite. Altri esami: incapacità di eliminare un carico d'acqua, mentre il normale ne elimina oltre l'ottanta per cento in quattro ore con osmolalità urinaria sotto cento; e ipouricemia, per l'espansione di volume e per l'effetto dell'ADH che aumenta la clearance dell'acido urico. Terapia in base alla causa: iponatriemia con salina ipertonica al tre per cento, anche con diuretici dell'ansa; per il trattamento a permanenza la prima scelta è la restrizione di liquidi.
+
+M: Prima: SIADH, cause, fisiopatologia e diagnosi. Seconda: test di deprivazione idrica e interpretazione. Terza: copeptina, vantaggi e algoritmo.

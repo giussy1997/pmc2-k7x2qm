@@ -1,0 +1,42 @@
+EPISODIO BC04-6
+TITOLO Biochimica clinica 4 (6/7): dosaggio di cortisolo, aldosterone e renina, test di soppressione e algoritmi diagnostici
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 28/05/2026
+DURATA_STIMATA 10 minuti
+PDF_ORIGINALE BC04-indagini-laboratoristiche-delle-patolog.pdf, pagine 26-31 del file (algoritmo diagnostico della sindrome di Cushing)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Nelle patologie corticosurrenali contano esame obiettivo e anamnesi, ma un ruolo fondamentale è del laboratorio. Il cortisolo si dosa nel siero, nelle urine e nella saliva. Nel sangue il novanta per cento è legato a proteine e il dieci per cento è libero, quindi la cortisolemia totale dipende da CBG e albumina. Alterazioni di queste proteine, per esempio nella compromissione della sintesi epatica o nella sindrome nefritica, alterano la cortisolemia totale. Allora si calcola l'indice di cortisolo libero, cortisolo totale su CBG, o formule più accurate che includono l'albumina.
+L: Quando si preleva?
+M: Al mattino, tra le otto e le nove, per il picco fisiologico: dieci-venti microgrammi per decilitro. Alle sedici tre-dieci, e un'ora dopo il sonno meno di cinque.
+
+M: Il cortisolo libero urinario nelle ventiquattro ore indica la produzione globale e risente meno del ritmo circadiano. Si verifica la validità della raccolta con la creatinina urinaria.
+L: E il salivare?
+M: Ha acquisito importanza crescente: è un surrogato del cortisolo libero sierico, con cui è in equilibrio, e non dipende dalle proteine di trasporto né dalla velocità di produzione della saliva. Si usano tecniche immunometriche o più spesso spettrometria di massa, con raccolta su tamponcino. Può essere alterato anche quando il cortisolo libero urinario è normale o poco aumentato in un Cushing. È anche screening per insufficienza surrenalica: sotto uno virgola cinque microgrammi per litro alta probabilità di patologia, sopra sei virgola due la si esclude con buona probabilità.
+
+M: Si dosano insieme al potassio, perché sono correlati. Per la natura circadiana non basta un solo prelievo; l'aldosterone varia con la postura, aumenta in piedi, e con la dieta, aumenta con eccesso di potassio. Prima del prelievo il paziente resta in piedi o supino almeno quindici-trenta minuti. Normali: cinque-dieci nanogrammi per decilitro in clinostatismo, sotto venti in ortostatismo.
+L: Come si misura la renina?
+M: Con l'attività plasmatica, la PRA: due provette con lo stesso plasma incubate un'ora, una a trentasette gradi e una a quattro. Si misura l'angiotensina uno e la differenza è la PRA. Valori: zero virgola cinque-due virgola cinque nanogrammi per millilitro all'ora in clinostatismo, due-quattro in ortostatismo. In alternativa la renina attiva diretta, con minore variabilità tra laboratori.
+L: Precauzioni?
+M: La renina è labile: provetta preraffreddata, centrifuga a quattro gradi, plasma separato rapidamente e congelato a meno venti. Il prelievo dopo almeno due ore di ortostatismo o clinostatismo; meglio il clinostatismo per standardizzare.
+
+M: Rispondi: perché l'indice di cortisolo libero e quali sono i vantaggi del salivare.
+M: Controllo. La cortisolemia totale dipende dalle proteine di trasporto; il salivare riflette il libero e non dipende da CBG né dal flusso salivare.
+
+M: Il sospetto clinico si conferma con cortisolo urinario delle ventiquattro ore, cortisolo salivare notturno con autoprelievo a mezzanotte, o test di soppressione con desametasone, notturno o di due giorni. Poi si dosa l'ACTH.
+L: Come si interpreta?
+M: ACTH sotto dieci picogrammi per millilitro con ipercortisolismo manifesto: forma ACTH-indipendente surrenalica, e si fa TAC o risonanza. Gli adenomi sono sotto sei centimetri e omogenei, i carcinomi più grandi e irregolari; il DHEA solfato è aumentato nel carcinoma e ridotto nell'adenoma. Tra dieci e venti: test di stimolazione con CRH. Sopra venti: forma ACTH-dipendente, e con valori tra trenta e cinquanta sono più frequenti l'adenoma ipofisario o la disfunzione dell'asse.
+L: Come si distingue Cushing da ectopico?
+M: Con desametasone ad alte dosi e poi risonanza. Con ACTH sopra venti si fanno desametasone ad alte dosi, test al CRH e risonanza. Se discordanti, cioè risonanza negativa ma test endocrini suggestivi, cateterismo venoso ipofisario selettivo. Se concordanti, malattia di Cushing confermata.
+
+M: Il desametasone sopprime l'asse ipotalamo-ipofisario nei sani. A basse dosi, overnight: un milligrammo per os tra le ventitré e mezzanotte; nel sano la cortisolemia alle otto è sotto uno virgola otto microgrammi per decilitro, nell'ipercortisolismo sopra. Test di due giorni: zero virgola cinque milligrammi ogni sei ore per due giorni; nel sano cortisolemia sotto uno virgola otto e cortisoluria ridotta di oltre il cinquanta per cento; nell'ipercortisolismo non c'è soppressione.
+L: Alte dosi?
+M: Otto milligrammi, overnight o in due giorni. Distinguono la malattia di Cushing dall'ACTH ectopico e dai tumori surrenalici. Nella malattia di Cushing l'asse è ancora sopprimibile: cortisolemia ridotta di oltre il cinquanta per cento. Nei tumori surrenalici e nell'ectopico la secrezione è autonoma, senza variazioni significative.
+
+M: Lo screening è raccomandato in: ipertensione marcata sopra centocinquanta su cento in tre giorni diversi; ipertensione sopra centoquaranta su novanta resistente a tre farmaci incluso un diuretico; pressione controllata con quattro o più farmaci; ipertensione con ipokaliemia; con apnee notturne; con storia familiare di ipertensione precoce o evento cerebrovascolare prima dei quarant'anni; con un parente di primo grado con iperaldosteronismo primitivo.
+L: Test?
+M: Carico orale di sodio, infusione salina, soppressione con fludrocortisone, test al captopril e test al losartan.
+L: Il secondario?
+M: Aldosterone e PRA elevati con ipopotassiemia suggeriscono il secondario, e la PRA elevata lo distingue dal primitivo. La scintigrafia renale con captopril diagnostica l'ipertensione nefrovascolare; TAC e risonanza servono per i tumori secernenti renina.
+
+M: Prima: dosaggio del cortisolo, siero, urine, saliva. Seconda: algoritmo diagnostico della sindrome di Cushing e test al desametasone. Terza: aldosterone e renina, preparazione del paziente e screening dell'iperaldosteronismo.

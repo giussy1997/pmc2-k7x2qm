@@ -1,0 +1,36 @@
+EPISODIO BC04-5
+TITOLO Biochimica clinica 4 (5/7): insufficienza surrenalica, sindrome di Cushing, iperaldosteronismo
+MODULO Biochimica clinica
+DOCENTE Prof. Leoni, 28/05/2026
+DURATA_STIMATA 10 minuti
+PDF_ORIGINALE BC04-indagini-laboratoristiche-delle-patolog.pdf, pagine 20-26 del file (quadri clinici e algoritmi diagnostici)
+VOCI M = Marta (spiega) | L = Luca (domande dello studente)
+
+M: Ridotta o assente funzione della corteccia surrenalica. Primitivo, se il surrene non produce abbastanza ormoni. Secondario, per patologie ipotalamo-ipofisarie con alterata produzione di ACTH. La riduzione del cortisolo dà ipotensione, shock, ipoglicemia, astenia e vomito. La riduzione del DHEA riguarda soprattutto le donne, con amenorrea o irregolarità mestruali, meno pelo pubico e calo della libido.
+L: Acuto e cronico?
+M: La forma acuta è gravissima, con shock ipovolemico. La cronica è la malattia di Addison, da progressiva distruzione della corticale: astenia, calo ponderale, ipotensione, ipoglicemia, anemia, depressione e iperpigmentazione cutanea. È poco riconoscibile all'inizio, relativamente rara, più frequente tra i trenta e i quarant'anni. Nella maggior parte dei casi è una distruzione autoimmune con atrofia della corticale; meno spesso tubercolosi. Spesso ci sono anticorpi anti-surrene, anche se non è chiaro se siano solo marcatori o partecipino al danno.
+L: Associazioni?
+M: In circa il cinquanta per cento dei casi fa parte delle sindromi poliendocrine autoimmuni, con ipogonadismo, tiroidite di Hashimoto, vitiligine, ipoparatiroidismo, anemia perniciosa e celiachia.
+
+M: Si dosa il cortisolo sierico totale basale o salivare e l'indice di cortisolo libero. Cortisolo sotto cinque microgrammi per decilitro, indice libero sotto dodici o salivare sotto uno virgola cinque microgrammi per litro, con ACTH almeno doppio del limite superiore, sono fortemente suggestivi di insufficienza primitiva.
+L: Test di conferma?
+M: Il test di stimolazione rapida con ACTH. Prima il cortisolo basale: sotto ottanta nanomoli per litro l'insufficienza è verosimile; tra ottanta e quattrocento è indeterminato; sopra quattrocento la funzione è presumibilmente normale. Se indeterminato, si dà ACTH duecentocinquanta microgrammi e si misura il cortisolo a trenta-sessanta minuti: sopra quattrocento è normale; altrimenti si dosa l'ACTH.
+L: E l'ACTH?
+M: Sopra i limiti, insufficienza primitiva; molto basso o inappropriatamente normale, secondaria o terziaria. Nel sano il cortisolo aumenta molto; nell'iposurrenalismo il picco resta sotto diciotto-venti microgrammi per decilitro. L'aldosterone è ridotto nelle forme primitive e di solito normale nelle secondarie. Il metodo di riferimento è la spettrometria di massa, anche se i test immunometrici sono più diffusi.
+
+M: Rispondi: come si distingue insufficienza primitiva da secondaria con ACTH e aldosterone.
+M: Controllo. Primitiva: ACTH alto, aldosterone ridotto. Secondaria: ACTH basso o inappropriatamente normale, aldosterone normale.
+
+M: È l'esposizione cronica a eccesso di cortisolo, endogena, da tumori ipofisari o extraipofisari, o esogena, per esempio terapia cronica con corticosteroidi. Le forme endogene si distinguono in ACTH-dipendenti e ACTH-indipendenti.
+L: Cause?
+M: La più caratteristica ACTH-dipendente è la malattia di Cushing: nel novanta per cento un adenoma ipofisario, nel dieci per cento iperplasia delle cellule ACTH-secernenti. Più raramente secrezione ectopica di ACTH o CRH da tumori non ipofisari, soprattutto carcinoma polmonare a piccole cellule e alcuni carcinomi del timo. La forma ipofisaria è circa il sessanta-settanta per cento del totale. Le forme ACTH-indipendenti sono neoplasie surrenali, di solito monolaterali e in circa metà dei casi maligne.
+L: Clinica?
+M: Molto variabile. I casi gravi: debolezza muscolare per ipotrofia, strie rubre, obesità centripeta, faccia a luna piena, gibbo a dorso di bufalo. Il Cushing classico è raro; la difficoltà è riconoscere i casi iniziali. Altri sintomi: osteoporosi, irsutismo, acne, ipertensione con edemi e insufficienza cardiaca, amenorrea, impotenza, disturbi emotivi e psicosi. Esistono forme cicliche. E c'è la sindrome pseudo-Cushing, con ipercortisolismo fisiologico: obesità, etilismo cronico, gravidanza, esercizio cronico, anoressia nervosa e depressione possono mimare il quadro, e si cura correggendo la causa.
+
+M: Elevata produzione di aldosterone, primitiva per aumentata produzione nella corticale o secondaria a stimoli extra-surrenalici. L'aldosterone fa riassorbire sodio con ritenzione idrica, espansione del volume extracellulare e ipertensione, ed eliminare potassio e idrogenioni, con ipopotassiemia.
+L: Primario?
+M: Ipersecrezione indipendente dal sistema renina-angiotensina. La causa più frequente è un adenoma surrenalico, di solito unilaterale: la sindrome di Conn. Aldosterone alto e renina ridotta, con ipertensione, ipernatriemia, ipopotassiemia e alcalosi metabolica.
+L: Secondario?
+M: Attivazione del sistema renina-angiotensina: stenosi dell'arteria renale, scompenso cardiaco congestizio, cirrosi, sindrome nefritica. Aumentano sia aldosterone sia renina, ed è la renina a distinguere dal primario. Ipertensione, ipopotassiemia e alcalosi possono esserci in entrambi.
+
+M: Prima: malattia di Addison, clinica e diagnosi. Seconda: sindrome di Cushing, cause e quadro clinico, pseudo-Cushing. Terza: differenza tra iperaldosteronismo primario e secondario.
